@@ -15,7 +15,7 @@ Problem 2:
 **Table of Content**
 
 0. Contract
-1. Sprint
+1. [Sprint1](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1)
 * MS1
 * MS2
 * MS3
