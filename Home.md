@@ -16,7 +16,7 @@ Problem 2:
 
 0. Contract
 1. Sprint
-* * MS1
-* * MS2
-* * MS3
-* * MS4
+* MS1
+* MS2
+* MS3
+* MS4
