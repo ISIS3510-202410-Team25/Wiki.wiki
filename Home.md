@@ -2,7 +2,7 @@ Team 24
 * Leonidal Villamil - l.villamil@uniandes.edu.co - [Leonidal Villamil](https://github.com/l-villamil)
 * Juan Rodriguez - j.rodriguezo@uniandes.edu.co - [Juan Rodriguez](https://github.com/Juanes1516)
 * Santiago Diaz - s.diazm1@uniandes.edu.co - [Santiago Diaz](https://github.com/sdiazm1)
-* Luis Felipe Dussan - lf.dussan@uniandes.edu.co - [Luis Felipe](https://github.com/)
+* Luis Felipe Dussan - lf.dussan@uniandes.edu.co - [Luis Felipe](https://github.com/luisfelipedussan)
 * Juan Antonio Galdo - j.galdo@uniandes.edu.co - [Juan Galdo](https://github.com/JGaldo-beep)
 * Nicolás Londoño Cuéllar - n.londonoc@uniandes.edu.co - [Nicolas Londoño](https://github.com/Darkoyd)
 
