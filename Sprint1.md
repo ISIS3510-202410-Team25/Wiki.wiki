@@ -32,15 +32,17 @@ The purpose of this report is to provide a comprehensive summary of insights gat
 
 **University grastronomy offer**
 
-* "What":
-* "How":
-* "Why":
+Scenario 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
+
+* "What": They're looking for vegetarian food inside the university.
+* "How": There are many restaurants on campus, so students often feel disappointed when they don't find what they expected. Additionally, this search takes up a significant amount of their time.
+* "Why": The special diet is the main reason which restricts where they can eat.
 
 **Food waste in Bogotá**
 
-* "What":Situation: The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
-* "How": The interviewee suggests that offering significant discounts on unsold items could be a viable solution.
-* "Why": To prevent food waste and create a win-win situation where customers can purchase quality products at reduced prices while the restaurant recovers some costs and reduces waste.
+* "What":
+* "How":
+* "Why":
 
 **Clothes in Bogotá (reuse)**
 
