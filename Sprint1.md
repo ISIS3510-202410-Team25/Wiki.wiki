@@ -1,7 +1,13 @@
 # MS1
 
 # MS2
-## Individual interviews
+
+## List of problems selected
+1. Recyclable and reusable materials at the University
+2. University grastronomy offer
+3. Food waste in Bogotá
+4. Clothes in Bogotá (reuse)
+### Individual interviews
 
 | Name          | Link        |
 | ------------------  | ---------------------- |
@@ -13,8 +19,36 @@
 | Ejemplo6 | [Enlace6](url6) |
 
 ## Summary Report
+### Introduction
+The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, we collected audio clips from each interview and compiled them into a single 5-minute audio file. You can access it through this [link]()
 
-## Journey maps
+### "What", "How", "Why" methodology
+
+**Recyclable and reusable materials at the University**
+
+* "What":
+* "How":
+* "Why":
+
+**University grastronomy offer**
+
+* "What":
+* "How":
+* "Why":
+
+**Food waste in Bogotá**
+
+* "What":
+* "How":
+* "Why":
+
+**Clothes in Bogotá (reuse)**
+
+* "What":
+* "How":
+* "Why":
+
+### Journey maps
 
 # MS3
 
