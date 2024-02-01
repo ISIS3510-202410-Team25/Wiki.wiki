@@ -38,9 +38,9 @@ The purpose of this report is to provide a comprehensive summary of insights gat
 
 **Food waste in Bogotá**
 
-* "What":
-* "How":
-* "Why":
+* "What":Situation: The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
+* "How": The interviewee suggests that offering significant discounts on unsold items could be a viable solution.
+* "Why": To prevent food waste and create a win-win situation where customers can purchase quality products at reduced prices while the restaurant recovers some costs and reduces waste.
 
 **Clothes in Bogotá (reuse)**
 
