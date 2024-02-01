@@ -3,7 +3,7 @@
 # MS2
 ## Individual interviews
 
-|| Nombre || Enlace ||
+| Nombre | Enlace |
 | Santiago Díaz | [Food Waste in Bogota](https://uniandes-my.sharepoint.com/:v:/g/personal/s_diazm1_uniandes_edu_co/EWuNmUSJePBBgkcOSi6uzBgB2sEcAjFAeYbIxTiX1H8K8Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3FhlSv) |
 | Ejemplo2 | [Enlace2](url2) |
 | Ejemplo3 | [Enlace3](url3) |
