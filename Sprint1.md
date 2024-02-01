@@ -32,11 +32,29 @@ The purpose of this report is to provide a comprehensive summary of insights gat
 
 **University grastronomy offer**
 
-Scenario 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
+Insight 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
 
 * "What": They're looking for vegetarian food inside the university.
 * "How": There are many restaurants on campus, so students often feel disappointed when they don't find what they expected. Additionally, this search takes up a significant amount of their time.
 * "Why": The special diet is the main reason which restricts where they can eat.
+
+Insight 2: Students often complain about long waiting times and crowded dining areas during peak hours.
+
+* "What": During peak hours between classes, they experience long wait times due to a lack of information about the status of coffee shops or restaurants.
+* "How": They feel stressed, leading them to decide not to make a purchase, hoping to have more time later.
+* "Why": They lack information about restaurants and coffee shops.
+
+Insight 3: Students struggle to find accurate and up-to-date information about menu changes and daily specials.
+
+* "What": They prefer to ask about good prices through direct communication, but sometimes they don't receive satisfactory recommendations because food could be expensive.
+* "How": They feel frustrated about the prices, especially for healthy food, as it is too expensive and not what they expected.
+* "Why": They lack information about lunch offers and promotions.
+
+Insight 4: Students highlight the need for budged-friendly choices that align with their financial constraints.
+
+* "What": Students opt for the "Corrientazo" meal because it's cheaper, but it could be unhealthy.
+* "How": They feel indifferent and prefer to have lunch off-campus.
+* "Why": They are uninformed about the 'Corrientazo' meal on campus.
 
 **Food waste in Bogotá**
 
