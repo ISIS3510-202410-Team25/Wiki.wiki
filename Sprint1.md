@@ -19,8 +19,8 @@
 | Nicolás Londoño Cuellar | [Recyclable and reusable materials at the university](https://uniandes-my.sharepoint.com/:u:/g/personal/n_londonoc_uniandes_edu_co/ETfy5VJ7l1ZKnp9s3e8fU5wBspzYEiyO2oVqH5GuKFSL2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PdNGtZ) |
 
 ## Summary Report
-## Introduction
-The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews were aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, audio clips were collected from each interview and compiled them into a single 5-minute audio file. You can access it through this [link]()
+### Introduction
+The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews were aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, audio clips were collected from each interview and compiled them into a single 5-minute audio file. You can access it through this [link](https://uniandes-my.sharepoint.com/:u:/r/personal/j_galdo_uniandes_edu_co/Documents/[summary_interview.wav](https://uniandes-my.sharepoint.com/:u:/r/personal/j_galdo_uniandes_edu_co/Documents/summary_interview.wav?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8Ke4kG)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8Ke4kG)
 
 ### "What", "How", "Why" methodology
 
@@ -148,7 +148,7 @@ Insight 8: Residents express a growing concern about the environmental impact of
 
 ## **Clothes in Bogotá (reuse)**
 
-Insight 9: Fast Fashion relies on price but has bad quality
+Insight 1: Fast Fashion relies on price but has bad quality
 
 * "What": The fast fashion industry has a double-edged sword because it is cheap, but this affordability comes at the expense of poor quality. The low-cost nature of fast fashion makes it accessible to a wide consumer base, but the downside is that the products often do not last long, leading to a cycle of frequent replacements.
 
@@ -156,7 +156,7 @@ Insight 9: Fast Fashion relies on price but has bad quality
 
 * "Why": The fast fashion industry's emphasis on rapid production and quick turnover is driven by the desire to stay ahead of ever-changing fashion trends and maintain a constant flow of new products in stores. This business model prioritizes quantity over quality, encouraging a disposable mindset among consumers. 
 
-Insight 10: There is a general vision of environmental awareness nowadays, being negative for the fast fashion industry
+Insight 2: There is a general vision of environmental awareness nowadays, being negative for the fast fashion industry
 
 * "What": There is a growing global awareness and concern about environmental issues, this being a movement stronger in the newest generations
 
@@ -165,7 +165,7 @@ Insight 10: There is a general vision of environmental awareness nowadays, being
 * "Why": As environmental awareness and concerns about climate change intensify globally, consumers are becoming more conscious of the ecological footprint associated with their purchasing decisions.
 
 
-Insight 11: Due to the fast fashion industry's pollution and ethical problems, consumers are willing to move to better solutions like reuse clothes
+Insight 3: Due to the fast fashion industry's pollution and ethical problems, consumers are willing to move to better solutions like reuse clothes
 
 * "What": Consumers are increasingly inclined to shift towards more sustainable practices, particularly the reuse of clothing, as a response to the environmental pollution and ethical concerns associated with the fast fashion industry. This involves a growing interest in second-hand and vintage clothing markets.
 
@@ -173,7 +173,7 @@ Insight 11: Due to the fast fashion industry's pollution and ethical problems, c
 
 * "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labour, have led consumers to reconsider their consumption habits. 
 
-Insight 12: Consumers are increasingly using apps to buy and sell reused clothes, indicating a desire to participate in the circular economy. However, the current trend shows that these platforms predominantly cater to women's fashion.
+Insight 4: Consumers are increasingly using apps to buy and sell reused clothes, indicating a desire to participate in the circular economy. However, the current trend shows that these platforms predominantly cater to women's fashion.
 
 * "What": People are willing to use technological solutions, particularly apps, to actively engage in the circular economy by trading pre-owned clothing items.
 
@@ -182,7 +182,7 @@ Insight 12: Consumers are increasingly using apps to buy and sell reused clothes
 
 * "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centred around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
 
-# ### Journey maps
+### Journey maps
 
 # MS3
 
