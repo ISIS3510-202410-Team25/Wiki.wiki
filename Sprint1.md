@@ -111,12 +111,14 @@ Insight 11: Due to the fast fashion industry's pollution and ethical problems, c
 
 * "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labor, have led consumers to reconsider their consumption habits. 
 
-Insight 12: There are apps where you can buy and sell reuse clothes, but is centered only for women.
+Insight 12: Consumers are increasingly using apps to buy and sell reused clothes, indicating a desire to participate in the circular economy. However, the current trend shows that these platforms predominantly cater to women's fashion.
 
-* "What": There is people who is willing to use technological solutions to improve their participation in circular economy
-* "How": 
+* "What": People are willing to use techonological solutions, particularly apps, to actively engage in the circular economy by trading pre-owned clothing items.
 
-* "Why": 
+* "How": With a technological solution like an app, since it helps to connect people who are interested in buying and selling second hand clothes. 
+
+
+* "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centered around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
 
 ### Journey maps
 
