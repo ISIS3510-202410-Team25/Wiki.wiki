@@ -187,7 +187,7 @@ Insight 4: Consumers are increasingly using apps to buy and sell reused clothes,
 
 
 ### brainstorming process
-![image 1](https://uniandes-my.sharepoint.com/:i:/g/personal/l_villamil_uniandes_edu_co/EXilFl7O38NIjFJW6sJtv6EBypU6G4KbE6AgOPjfFi6QWg?e=FWVsoN)
+[brainstormin image](https://uniandes-my.sharepoint.com/:i:/g/personal/l_villamil_uniandes_edu_co/EXilFl7O38NIjFJW6sJtv6EBypU6G4KbE6AgOPjfFi6QWg?e=YpJeum)
 
 # MS3
 
