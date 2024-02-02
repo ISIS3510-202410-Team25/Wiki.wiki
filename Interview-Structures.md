@@ -13,34 +13,36 @@ Informed consent:
 * Please state your name, age, major, and where you live.
 This first question belongs to the general curiosity phase. It is a closed question to get the basic information and demographics of the interviewee.
 
-* How often do you eat out near the Universidad de los Andes’ campus?
+Questions
+
+1. How often do you eat out near the Universidad de los Andes’ campus?
 This question belongs to the general curiosity phase. It is a closed question to understand how often people would use the solution, or even if it is a real problem for the users:
 
-* Do you frequently eat at the same restaurants or are you interested in trying new food and restaurants?
+2. Do you frequently eat at the same restaurants or are you interested in trying new food and restaurants?
 This question belongs to the general curiosity phase. Is it an open question to obtain information about the user’s context.
 
-* What factors influence your decision when choosing a restaurant near the campus?
+3. What factors influence your decision when choosing a restaurant near the campus?
 This question belongs to the general curiosity phase. It is an open question to obtain information about the thinking process of the user when selecting a restaurant.
 
-* What would you like to know about nearby restaurants before deciding where to eat?
+4. What would you like to know about nearby restaurants before deciding where to eat?
 This question belongs to the general curiosity phase. It is an open question to obtain information about the important factors or prioritates of the user.
  
-* Where do you get this information?
+5. Where do you get this information?
 This question belongs to the focused curiosity phase. It is a probing question to dive into how the users select a restaurant. 
 
-* Do you think is difficult to find food options near campus? If so, what is the biggest challenge?
+6. Do you think is difficult to find food options near campus? If so, what is the biggest challenge?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the pain points the user experiences.
  
-* How do you usually find out about new nearby restaurants and their menus?
+7. How do you usually find out about new nearby restaurants and their menus?
 This question belongs to the general curiosity phase. It is an open question to know how the user receives information in the context of the problem.
 
-* How much time do you spend selecting a restaurant to eat?
+8. How much time do you spend selecting a restaurant to eat?
 This question belongs to the focused curiosity phase. It is a probing question to know if the time is a pain point for the user.
 
-* Have you had any negative experiences trying to find food options near the campus? Could you share that experience?
+9. Have you had any negative experiences trying to find food options near the campus? Could you share that experience?
 This question belongs to the general curiosity phase. It is an open question to dive into the user's experience and identify his behavior and actions.
 
-* What did you feel when this negative experience occurred, and what was your first reaction?
+10. What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
 
 ## Food Waste in Bogotá (Juan Esteban)
