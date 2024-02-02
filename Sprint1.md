@@ -122,25 +122,24 @@ Insight 4: Innovative Solutions for Unsold Inventory: Addressing Food Waste Thro
 * "Why": To prevent food waste and create a win-win situation where customers can purchase quality products at reduced prices while the restaurant recovers some costs and reduces waste.
 
 
-Insight 5: Many residents in Bogotá express dissatisfaction with the lack of accessibility to affordable and diverse food options, leading to increased food wastage.
-
+Insight 5: Dissatisfaction with the lack of accessibility to affordable and diverse food options.
 * "What:" Residents find it challenging to access affordable and varied food choices within the city.
 * "How:" Limited options in certain neighbourhoods contribute to individuals discarding food due to dissatisfaction with available selections.
 * "Why" Unequal distribution of diverse food sources result in residents discarding food that doesn't meet their needs.
 
-Insight 6: Residents often encounter difficulties in managing biodegradable food items due to inadequate information.
+Insight 6: Difficulties in managing biodegradable food items.
 
 * "What:" There's a noticeable lack of visibility regarding the freshness of biodegradable items in local markets and grocery stores.
 * "How:" Residents struggle to determine the freshness of produce and perishables.
 * "Why:" Inconsistent information about the shelf life of products contribute to confusion and unnecessary food waste.
 
-Insight 7: The absence of a centralized system for food donation in Bogotá contributes to significant food wastage.
+Insight 7: The absence of system for food donation in Bogotá.
 
 * "What:" Not used food from restaurants, markets, and events often goes unused and is discarded.
 * "How:" There is no established mechanism for efficiently redistributing excess food to local charities or community members in need.
 * "Why:" The lack of a structured food donation program results doesnt help with reducing overall food wastage across the city.
 
-Insight 8: Residents express a growing concern about the environmental impact of excessive single-use packaging in Bogotá.
+Insight 8: Excessive single-use packaging in Bogotá.
 
 * "What:" There is awareness about the environmental consequences of disposable packaging.
 * "How:" Residents observe a reliance on single-use containers and packaging materials, contributing to environmental pollution.
