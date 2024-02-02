@@ -103,6 +103,14 @@ Insight 10: There is a general vision of environmental awareness nowadays, being
 * "Why": As environmental awareness and concerns about climate change intensify globally, consumers are becoming more conscious of the ecological footprint associated with their purchasing decisions.
 ### Journey maps
 
+Insight 11: Due to the fast fashion industry pollution and ethic problems, consumers are willing to move to better solutions like reuse clothes
+
+* "What": 
+
+* "How": 
+
+* "Why": 
+
 # MS3
 
 # MS4
