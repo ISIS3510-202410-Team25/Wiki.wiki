@@ -7,7 +7,7 @@ This is the interview structure for the University gastronomic offer problem. Th
 START
 Hello, my name is Leonidas Villamil, I am a student of systems and computing engineering at Universidad de los Andes. The purpose of the interview is to better understand the gastronomic offer problem at the university, and to understand the student’s context and needs related to the topic.
 
-Informed consent:
+Informed consent
 * Do you allow this interview to be recorded and to be shared with other students and teachers of the course Construccion de aplicaciones moviles for educational purposes?
 
 * Please state your name, age, major, and where you live.
@@ -44,6 +44,39 @@ This question belongs to the general curiosity phase. It is an open question to 
 
 10. What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
+
+## Gastronomy Offer (Juan Antonio Galdo)
+
+### Interview goals
+
+* We want to understand common challenges people face when they’re looking for gastronomy variety
+* We want to identify frustration people experience when they can’t find what they’re looking for and what they do in that case.
+
+### Interview questions
+
+**General**
+
+This is an introductory questions to gather the thoughts of students about the gastronomy offerings and personal information.
+
+1. Could you provide your name, occupation and place of residence?
+2. How would you describe the current gastronomy options available on campus?
+3. Can you provide an overview of the different types of dining facilities and services offered at the university?
+
+**Student preferences**
+
+These questions lead students to think about their preferences and their opinions on the variety of food available for special dietary needs.
+
+1. What types of food options do you believe are most popular among students?
+2. In terms of variety, how diverse is the current gastronomy offer at the university?
+3. How does the university accommodate students with special dietary needs or preferences?
+
+**Feedback**
+
+These questions prompt students to consider channels such as Instagram for obtaining feedback about dining facilities.
+
+1. What feedback channels are currently in place for students to express their opinions on the gastronomy offer?
+2. How does the university ensure that gastronomy options are accessible to all students, including those with diverse cultural backgrounds?
+3. Would you like to receive personalized suggestions while staying at the university?
 
 ## Food Waste in Bogotá (Juan Esteban)
 
