@@ -103,13 +103,13 @@ Insight 10: There is a general vision of environmental awareness nowadays, being
 * "Why": As environmental awareness and concerns about climate change intensify globally, consumers are becoming more conscious of the ecological footprint associated with their purchasing decisions.
 ### Journey maps
 
-Insight 11: Due to the fast fashion industry pollution and ethic problems, consumers are willing to move to better solutions like reuse clothes
+Insight 11: Due to the fast fashion industry's pollution and ethical problems, consumers are willing to move to better solutions like reuse clothes
 
-* "What": 
+* "What": Consumers are increasingly inclined to shift towards more sustainable practices, particularly the reuse of clothing, as a response to the environmental pollution and ethical concerns associated with the fast fashion industry. This involves a growing interest in second-hand and vintage clothing markets.
 
-* "How": 
+* "How":The rise of reuse clothing involves purchasing second-hand items, participating in clothing swaps, and supporting initiatives that promote the circular economy. 
 
-* "Why": 
+* "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labor, have led consumers to reconsider their consumption habits. 
 
 # MS3
 
