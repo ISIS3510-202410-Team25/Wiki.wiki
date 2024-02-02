@@ -19,7 +19,7 @@
 | Ejemplo6 | [Enlace6](url6) |
 
 ## Summary Report
-### Introduction
+## ### Introduction
 The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, we collected audio clips from each interview and compiled them into a single 5-minute audio file. You can access it through this [link]()
 
 ### "What", "How", "Why" methodology
@@ -30,7 +30,7 @@ The purpose of this report is to provide a comprehensive summary of insights gat
 * "How":
 * "Why":
 
-**University grastronomy offer**
+## **University grastronomy offer**
 
 Insight 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
 
@@ -77,7 +77,7 @@ Insight 8:  Proximity to campus is a primary consideration for students when cho
 * "Why": the closed distance means less time and energy spent.
 
 
-**Food waste in Bogotá**
+## **Food waste in Bogotá**
 
 Insight 1: Minimizing Waste Through Distribution: Reducing Excess Pastries and Cakes
 * "What": The restaurant frequently has unsold pastries and cakes at the end of the day.
@@ -124,7 +124,7 @@ Insight 8: Residents express a growing concern about the environmental impact of
 * "How:" Residents observe a reliance on single-use containers and packaging materials, contributing to environmental pollution.
 * "Why:" The absence of eco-friendly packaging alternatives and limited awareness about sustainable practices hinders efforts to minimize the environmental footprint associated with food consumption throughout Bogotá.
 
-**Clothes in Bogotá (reuse)**
+## **Clothes in Bogotá (reuse)**
 
 Insight 9: Fast Fashion relies on price but has bad quality
 
@@ -160,7 +160,7 @@ Insight 12: Consumers are increasingly using apps to buy and sell reused clothes
 
 * "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centered around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
 
-### Journey maps
+# ### Journey maps
 
 # MS3
 
