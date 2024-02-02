@@ -185,6 +185,9 @@ Insight 4: Consumers are increasingly using apps to buy and sell reused clothes,
 
 ### Journey maps
 
+
+### BrainStroming process
+
 # MS3
 
 # MS4
