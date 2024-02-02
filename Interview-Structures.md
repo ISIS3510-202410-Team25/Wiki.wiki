@@ -135,6 +135,25 @@ waste.
 • Purpose: Thank the interviewee for their time, gather any additional comments, and 
 express interest in future interactions related to the development of the application
 
+## Food Waste in Bogotá (Santiago Diaz)
+
+We wanted to have another point of view about this topic, that's why we use the same structure of Juan Esteban.
+
+Questions:
+1. Name, what was her career, consent about been recorded: Introduce the student and ask her permission to record it.
+
+2. What do you think about the waste food in our city? : Try to understand what people normaly think about this problematic.
+
+3. which places do you think its more common to see a big amount of food waste: Identify which are the critical zones that can be affected by the problem
+
+4. What do you think about using mobile applications to try to solve this problem? : Get informed about the help that something technological can provide to solve a more kind of a physical problem.
+
+5. Which kind of features the app should have in order for you to download it? : We want to see what aspect the app has to have to download and use it, something that its not optional.
+
+6. Tell us which other feature can the app have that our competitors may not use. : Try to see what the people want in this kind of apps, apart from the regular actions.
+
+7. Do you think there is any other alternative that can work to solve the problem? : Get other point of view or any other idea that can be take into account. Mainly to see other possibility.
+
 ## Clothes in Bogotá (Luis Felipe Dussán)
 
 Hello everyone, my name Luis Felipe Dussán, I am a student at Universidad de los Andes, I study computer engineering and this is an interview for the subject moviles
@@ -160,3 +179,5 @@ This will helps us now the segment we are asking this questions, and asking for 
 8. So. You talked about, some solutions like maybe an application. We're looking forward to making this happen. So are you, are you user of any form of buying and selling clothing, secondhand clothes, clothes and if s the case. What obstacles have you faced when buying or selling secondhand clothes? 
 
 9. OK. Thank you, Uh. And last question is: If we develop this application. What would you look for in it? Imagine yourself as a user buying clothes. And as a Seller.
+
+
