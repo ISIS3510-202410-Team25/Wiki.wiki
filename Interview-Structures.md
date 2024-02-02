@@ -137,7 +137,8 @@ express interest in future interactions related to the development of the applic
 
 ## Food Waste in Bogotá (Santiago Diaz)
 
-We wanted to have another point of view about this topic, that's why we use the same structure of Juan Esteban.
+Interview Structure: Reducing Food Waste in Restaurants and Pastry Shops  
+Purpose of the Interview: To explore other people's point of view or experience with the food waste, mainly in Bogota, to think about an accuare potential solutions like the use of a mobile application.
 
 Questions:
 1. Name, what was her career, consent about been recorded: Introduce the student and ask her permission to record it.
