@@ -90,11 +90,13 @@ waste.
 • Purpose: Thank the interviewee for their time, gather any additional comments, and 
 express interest in future interactions related to the development of the application
 
-INTERVIEW STRUCTURE (Luis Felipe Dussán)Clothes Reuse
+# INTERVIEW STRUCTURE (Luis Felipe Dussán)Clothes Reuse
 
 Hello everyone, my name Luis Felipe Dussán, I am a student at Universidad de los Andes, I study computer engineering and this is an interview for the subject moviles
 
 0.	Juanita do you allow me to record this interview? Can you introduce yourself?
+***
+
 
 This will helps us now the segment we are asking this questions, and asking for her consent 
 
