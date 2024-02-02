@@ -1,4 +1,6 @@
-# INTERVIEW STRUCTURE (Leonidas Villamil)
+# INTERVIEW STRUCTURES
+
+## Gastronomy Offer (Leonidas Villamil)
 
 This is the interview structure for the University gastronomic offer problem. This interview has 10 questions each question is annotated with the corresponding phase of questioning it belongs to and the type. Additionally, a short description of the objective of the question.
 
@@ -42,7 +44,7 @@ This question belongs to the general curiosity phase. It is an open question to 
 -       What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
 
-# Food Waste in Bogotá ( Juan Esteban)
+## Food Waste in Bogotá (Juan Esteban)
 
 Interview Structure: Reducing Food Waste in Restaurants and Pastry Shops
 Purpose of the Interview: To explore the interviewee's experience in the food and pastry industry, 
@@ -90,7 +92,7 @@ waste.
 • Purpose: Thank the interviewee for their time, gather any additional comments, and 
 express interest in future interactions related to the development of the application
 
-# INTERVIEW STRUCTURE (Luis Felipe Dussán)Clothes Reuse
+## Clothes in Bogotá (Luis Felipe Dussán)
 
 Hello everyone, my name Luis Felipe Dussán, I am a student at Universidad de los Andes, I study computer engineering and this is an interview for the subject moviles
 
