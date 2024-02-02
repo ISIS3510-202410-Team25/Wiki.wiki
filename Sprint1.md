@@ -15,7 +15,7 @@
 | Juan Antonio Galdo | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:f:/g/personal/j_galdo_uniandes_edu_co/EqQGOuBJZ0xOm67xT4pei80BiRzM3CO0N81ro1ecmCvtfg?e=ZqzFTZ) |
 | Juan Esteban Rodríguez | [Food Waste](https://uniandes-my.sharepoint.com/:u:/g/personal/j_rodriguezo_uniandes_edu_co/EZllTtez-qlEun5d69ZgNRgB6fpqvphsf0M9I3GQqevFmg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tSMcdS) |
 | Leonidas Villamil | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:v:/g/personal/l_villamil_uniandes_edu_co/EYaQTUCOkMZNoQAINZjpUp0BgDzH6BpVSUKszAr9phy7mA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7kxYtG) |
-| Ejemplo5 | [Enlace5](url5) |
+| Luis Felipe Dussán  | [Enlace5](url5) |
 | Ejemplo6 | [Enlace6](url6) |
 
 ## Summary Report
@@ -79,15 +79,20 @@ Insight 8:  Proximity to campus is a primary consideration for students when cho
 
 **Food waste in Bogotá**
 
-* "What":
-* "How":
+Insight 9: 
+* "What": 
+* "How": 
 * "Why":
 
 **Clothes in Bogotá (reuse)**
 
-* "What":
-* "How":
-* "Why":
+Insight 9: Fast Fashion relies on price but has bad quality
+
+* "What": The fast fashion industry has a double-edged sword because it is cheap, but this affordability comes at the expense of poor quality. The low-cost nature of fast fashion makes it accessible to a wide consumer base, but the downside is that the products often do not last long, leading to a cycle of frequent replacements.
+
+* "How": Fast fashion achieves its low prices through various cost-cutting measures, such as using inexpensive materials, exploiting cheap labor, and minimizing production time. These shortcuts result in clothing items that may look trendy and affordable at first glance but lack the durability and craftsmanship found in higher-quality garments. Consequently, consumers find themselves purchasing new items more frequently due to wear and tear or changing fashion trends.
+
+* "Why": The fast fashion industry's emphasis on rapid production and quick turnover is driven by the desire to stay ahead of ever-changing fashion trends and maintain a constant flow of new products in stores. This business model prioritizes quantity over quality, encouraging a disposable mindset among consumers. 
 
 ### Journey maps
 
