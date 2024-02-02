@@ -16,21 +16,43 @@
 | Juan Esteban Rodríguez | [Food Waste](https://uniandes-my.sharepoint.com/:f:/r/personal/j_rodriguezo_uniandes_edu_co/Documents/GrabacionEntrevistaMoviles?csf=1&web=1&e=oZcGLD) |
 | Leonidas Villamil | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:v:/g/personal/l_villamil_uniandes_edu_co/EYaQTUCOkMZNoQAINZjpUp0BgDzH6BpVSUKszAr9phy7mA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7kxYtG) |
 | Luis Felipe Dussán  | [Clothes Reuse](https://uniandes-my.sharepoint.com/:u:/r/personal/lf_dussan_uniandes_edu_co/Documents/[entrevistaReuseClothesCompleta.mp3](https://uniandes-my.sharepoint.com/:u:/r/personal/lf_dussan_uniandes_edu_co/Documents/entrevistaReuseClothesCompleta.mp3?csf=1&web=1&e=9rIVLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=9rIVLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Ejemplo6 | [Enlace6](url6) |
+| Nicolás Londoño Cuellar | [Recyclable and reusable materials at the university](https://uniandes-my.sharepoint.com/:u:/g/personal/n_londonoc_uniandes_edu_co/ETfy5VJ7l1ZKnp9s3e8fU5wBspzYEiyO2oVqH5GuKFSL2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PdNGtZ) |
 
 ## Summary Report
-## ### Introduction
-The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, we collected audio clips from each interview and compiled them into a single 5-minute audio file. You can access it through this [link]()
+## Introduction
+The purpose of this report is to provide a comprehensive summary of insights gathered through interviews regarding problems that students face every single day. The interviews were aimed to understand student preferences, challenges, and opportunities related to some difficult situations such as gastronomy offer, food waste, and so on. Additionally, audio clips were collected from each interview and compiled them into a single 5-minute audio file. You can access it through this [link]()
 
 ### "What", "How", "Why" methodology
 
 **Recyclable and reusable materials at the University**
 
-* "What":
-* "How":
-* "Why":
+Insight 1: Students express concern regarding waste management and recycling in the premises of the university.
 
-## **University grastronomy offer**
+* "What": Students find important the use of resources and how to use them even after their intended lifecycle is over.
+* "How": Some student recur to cooperating with each other, yet there is no widespread management throughout the campus
+* "Why": There is currently no general solution that the students find effective and comfortable.
+
+Insight 2: Localized solutions fall short
+
+* "What": Local solutions, such as material scraps on the workshops only benefit those who have access to said workshops.
+* "How": Students feel like more can be done.
+* "Why": Often than not, these solutions are not usually use to its fullest.
+
+Insight 3: There are larger initiatives in place, yet their reach is not enough.
+
+* "What": More widespread solutions don't seem to get enough traction.
+* "How": Although mayor announcements are made regarding these initiatives, they do not grab enough attention.
+* "Why": It's up to speculation why this happens, but it mainly seems that it's an issue with education towards recycling and reusing.
+
+
+Insight 4: More education and communication is required.
+
+* "What": Students that are passionate about recycling feel that their efforts need to be more widespread.
+* "How": More campaigns and activism are required, according to students.
+* "Why": It's up to speculation why this happens, but it mainly seems that it's an issue with education towards recycling and reusing.
+
+
+## **University's gastronomic offer**
 
 Insight 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
 
@@ -66,14 +88,14 @@ Insight 6:  Given students' busy schedules, convenience is key.
 * "How": they look in a hurry, and very stressed
 * "Why": the have busy schedules and can't sit down and have a meal
 
-Insight 7: Students prioratize their food choices based on types of food, but struggle to select one
+Insight 7: Students prioritize their food choices based on types of food, but struggle to select one
 * "What": Students are deciding between restaurants that offer the same kind of food
 * "How": they look at the prices of the plates and how busy the restaurant is
-* "Why": students know what they wsant to eat but not where.
+* "Why": students know what they wasn't to eat but not where.
 
 Insight 8:  Proximity to campus is a primary consideration for students when choosing restaurants
 * "What": students seek restaurants inside the campus or very closed.
-* "How": students are eating insede the campus restaurants.
+* "How": students are eating inside the campus restaurants.
 * "Why": the closed distance means less time and energy spent.
 
 
@@ -85,17 +107,17 @@ Insight 1: Minimizing Waste Through Distribution: Reducing Excess Pastries and C
 * "Why": To reduce food waste and maintain customer satisfaction by ensuring products are consumed rather than wasted.
 
 Insight 2: Embracing Technological Advancements: Exploring Mobile App Integration for Delivery Services
-* "What":  The restaurant is considering the adoption of a mobile application for food delivery.
-* "How": The restaurant hasn't used such apps before but recognizes the potential benefits of modern technology in increasing sales.
-* "Why": To explore new avenues for expanding their customer base and improving convenience for customers.
+* "What":  The restaurants are considering the adoption of a mobile application for food delivery.
+* "How": The restaurants haven't used such apps before but recognize the potential benefits of modern technology for increasing sales.
+* "Why": To explore new ways for expanding their customer base and improving convenience for customers.
 
 Insight 3: Efficient Event Planning and Management: Maximizing Food Utilization for Occasions
 * "What": The restaurant occasionally hosts events where food needs to be prepared in advance.
-* "How": Food for events is prepared in advance and packed for attendees, with any leftovers given to those who ordered but didn't attend.
+* "How": Food for events get prepared in advance and packed for attendees, with any leftovers given to those who ordered but didn't attend.
 * "Why": To ensure timely service during events and minimize food waste by distributing excess food to customers.
 
 Insight 4: Innovative Solutions for Unsold Inventory: Addressing Food Waste Through Discount Strategies
-* "What":The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
+* "What": The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
 * "How": The interviewee suggests that offering significant discounts on unsold items could be a viable solution.
 * "Why": To prevent food waste and create a win-win situation where customers can purchase quality products at reduced prices while the restaurant recovers some costs and reduces waste.
 
@@ -103,14 +125,14 @@ Insight 4: Innovative Solutions for Unsold Inventory: Addressing Food Waste Thro
 Insight 5: Many residents in Bogotá express dissatisfaction with the lack of accessibility to affordable and diverse food options, leading to increased food wastage.
 
 * "What:" Residents find it challenging to access affordable and varied food choices within the city.
-* "How:" Limited options in certain neighborhoods and economic constraints contribute to individuals discarding food due to dissatisfaction with available selections.
+* "How:" Limited options in certain neighbourhoods and economic constraints contribute to individuals discarding food due to dissatisfaction with available selections.
 * "Why" Unequal distribution of diverse food sources and economic disparities result in residents discarding food that doesn't meet their preferences or dietary needs.
 
 Insight 6: Residents often encounter difficulties in managing perishable food items due to inadequate information on freshness.
 
 * "What:" There's a noticeable lack of visibility regarding the freshness of perishable items in local markets and grocery stores.
 * "How:" Residents struggle to determine the freshness of produce and perishables, leading to premature disposal.
-* "Why:" Inconsistent or absent labeling and information about the shelf life of products contribute to confusion and unnecessary food waste.
+* "Why:" Inconsistent or absent labelling and information about the shelf life of products contribute to confusion and unnecessary food waste.
 
 Insight 7: The absence of a centralized system for food donation in Bogotá contributes to significant food wastage.
 
@@ -130,7 +152,7 @@ Insight 9: Fast Fashion relies on price but has bad quality
 
 * "What": The fast fashion industry has a double-edged sword because it is cheap, but this affordability comes at the expense of poor quality. The low-cost nature of fast fashion makes it accessible to a wide consumer base, but the downside is that the products often do not last long, leading to a cycle of frequent replacements.
 
-* "How": Fast fashion achieves its low prices through various cost-cutting measures, such as using inexpensive materials, exploiting cheap labor, and minimizing production time. These shortcuts result in clothing items that may look trendy and affordable at first glance but lack the durability and craftsmanship found in higher-quality garments. Consequently, consumers find themselves purchasing new items more frequently due to wear and tear or changing fashion trends.
+* "How": Fast fashion achieves its low prices through various cost-cutting measures, such as using inexpensive materials, exploiting cheap labour, and minimizing production time. These shortcuts result in clothing items that may look trendy and affordable at first glance but lack the durability and craftsmanship found in higher-quality garments. Consequently, consumers find themselves purchasing new items more frequently due to wear and tear or changing fashion trends.
 
 * "Why": The fast fashion industry's emphasis on rapid production and quick turnover is driven by the desire to stay ahead of ever-changing fashion trends and maintain a constant flow of new products in stores. This business model prioritizes quantity over quality, encouraging a disposable mindset among consumers. 
 
@@ -138,7 +160,7 @@ Insight 10: There is a general vision of environmental awareness nowadays, being
 
 * "What": There is a growing global awareness and concern about environmental issues, this being a movement stronger in the newest generations
 
-* "How": The negative perception of the fast fashion industry in terms of environmental impact is fueled by practices such as overconsumption, excessive water usage, pollution, and the generation of significant textile waste. 
+* "How": The negative perception of the fast fashion industry in terms of environmental impact is fuelled by practices such as overconsumption, excessive water usage, pollution, and the generation of significant textile waste. 
 
 * "Why": As environmental awareness and concerns about climate change intensify globally, consumers are becoming more conscious of the ecological footprint associated with their purchasing decisions.
 
@@ -147,18 +169,18 @@ Insight 11: Due to the fast fashion industry's pollution and ethical problems, c
 
 * "What": Consumers are increasingly inclined to shift towards more sustainable practices, particularly the reuse of clothing, as a response to the environmental pollution and ethical concerns associated with the fast fashion industry. This involves a growing interest in second-hand and vintage clothing markets.
 
-* "How":The rise of reuse clothing involves purchasing second-hand items, participating in clothing swaps, and supporting initiatives that promote the circular economy. 
+* "How": The rise of reuse clothing involves purchasing second-hand items, participating in clothing swaps, and supporting initiatives that promote the circular economy. 
 
-* "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labor, have led consumers to reconsider their consumption habits. 
+* "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labour, have led consumers to reconsider their consumption habits. 
 
 Insight 12: Consumers are increasingly using apps to buy and sell reused clothes, indicating a desire to participate in the circular economy. However, the current trend shows that these platforms predominantly cater to women's fashion.
 
-* "What": People are willing to use techonological solutions, particularly apps, to actively engage in the circular economy by trading pre-owned clothing items.
+* "What": People are willing to use technological solutions, particularly apps, to actively engage in the circular economy by trading pre-owned clothing items.
 
 * "How": With a technological solution like an app, since it helps to connect people who are interested in buying and selling second hand clothes. 
 
 
-* "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centered around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
+* "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centred around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
 
 # ### Journey maps
 
