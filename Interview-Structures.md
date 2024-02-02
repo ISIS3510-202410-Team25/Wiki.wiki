@@ -1,5 +1,3 @@
-# INTERVIEW STRUCTURES
-
 ## Gastronomy Offer (Leonidas Villamil)
 
 This is the interview structure for the University gastronomic offer problem. This interview has 10 questions each question is annotated with the corresponding phase of questioning it belongs to and the type. Additionally, a short description of the objective of the question.
