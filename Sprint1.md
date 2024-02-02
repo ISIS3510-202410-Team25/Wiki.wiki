@@ -56,6 +56,27 @@ Insight 4: Students highlight the need for budged-friendly choices that align wi
 * "How": They feel indifferent and prefer to have lunch off-campus.
 * "Why": They are uninformed about the 'Corrientazo' meal on campus.
 
+Insight 5: Students struggle to find new restaurants and different kind of food.
+* "What": Students are trying to find a new and different place to eat out.
+* "How": they look tired and stressed.
+* "Why": they don't know any other method to try new food.
+
+Insight 6:  Given students' busy schedules, convenience is key.
+* "What": Students are trying to find a restaurant to get a quick meal
+* "How": they look in a hurry, and very stressed
+* "Why": the have busy schedules and can't sit down and have a meal
+
+Insight 7: Students prioratize their food choices based on types of food, but struggle to select one
+* "What": Students are deciding between restaurants that offer the same kind of food
+* "How": they look at the prices of the plates and how busy the restaurant is
+* "Why": students know what they wsant to eat but not where.
+
+Insight 8:  Proximity to campus is a primary consideration for students when choosing restaurants
+* "What": students seek restaurants inside the campus or very closed.
+* "How": students are eating insede the campus restaurants.
+* "Why": the closed distance means less time and energy spent.
+
+
 **Food waste in Bogotá**
 
 * "What":
