@@ -111,6 +111,13 @@ Insight 11: Due to the fast fashion industry's pollution and ethical problems, c
 
 * "Why": Because the environmental footprint of the fast fashion industry and the bad quality, including pollution, excessive waste, and exploitation of labor, have led consumers to reconsider their consumption habits. 
 
+Insight 12: There are apps where you can buy and sell reuse clothes, but is centered only for women.
+
+* "What": There is people who is willing to use technological solutions to improve their participation in circular economy
+* "How": 
+
+* "Why": 
+
 ### Journey maps
 
 # MS3
