@@ -79,7 +79,7 @@ Insight 8:  Proximity to campus is a primary consideration for students when cho
 
 **Food waste in Bogotá**
 
-Insight 9: 
+Insight : 
 * "What": 
 * "How": 
 * "Why":
@@ -93,6 +93,14 @@ Insight 9: Fast Fashion relies on price but has bad quality
 * "How": Fast fashion achieves its low prices through various cost-cutting measures, such as using inexpensive materials, exploiting cheap labor, and minimizing production time. These shortcuts result in clothing items that may look trendy and affordable at first glance but lack the durability and craftsmanship found in higher-quality garments. Consequently, consumers find themselves purchasing new items more frequently due to wear and tear or changing fashion trends.
 
 * "Why": The fast fashion industry's emphasis on rapid production and quick turnover is driven by the desire to stay ahead of ever-changing fashion trends and maintain a constant flow of new products in stores. This business model prioritizes quantity over quality, encouraging a disposable mindset among consumers. 
+
+Insight 10: There is a general vision of environmental awareness nowadays, being negative for the fast fashion industry
+
+* "What": There is a growing global awareness and concern about environmental issues, this being a movement stronger in the newest generations, including the detrimental impact of the fast fashion industry. Consumers are increasingly informed about the environmental consequences of excessive clothing production, resource exploitation, and the disposal of cheap, low-quality garments.
+
+* "How": The negative perception of the fast fashion industry in terms of environmental impact is fueled by practices such as overconsumption, excessive water usage, pollution, and the generation of significant textile waste. Fast fashion brands often prioritize speed and low costs over sustainable practices, contributing to deforestation, chemical pollution, and greenhouse gas emissions throughout the supply chain. Additionally, the disposable nature of fast fashion encourages a culture of throwaway clothing, exacerbating environmental harm.
+
+* "Why": As environmental awareness and concerns about climate change intensify globally, consumers are becoming more conscious of the ecological footprint associated with their purchasing decisions. The fast fashion industry's unsustainable practices and their environmental repercussions have led to a shift in consumer attitudes. Individuals are increasingly opting for sustainable and eco-friendly alternatives, seeking brands that prioritize ethical sourcing, environmentally friendly production processes, and durability. The negative environmental impact of the fast fashion industry has not only influenced consumer choices but has also led to calls for industry-wide reforms and regulations to promote greater sustainability in fashion practices. This shift in consumer sentiment is prompting some fast fashion brands to reevaluate and adopt more environmentally friendly practices to remain relevant in an evolving market.
 
 ### Journey maps
 
