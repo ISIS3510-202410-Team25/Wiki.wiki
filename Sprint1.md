@@ -78,24 +78,23 @@ Insight 8:  Proximity to campus is a primary consideration for students when cho
 
 
 **Food waste in Bogotá**
-
-* "What":
-Insight 1: The restaurant frequently has unsold pastries and cakes at the end of the day.
+Insight 1:
+* "What": The restaurant frequently has unsold pastries and cakes at the end of the day.
 * "How": The restaurant currently prefers distributing unsold items rather than discarding them.
 * "Why": To reduce food waste and maintain customer satisfaction by ensuring products are consumed rather than wasted.
 
-* "What": 
-Insight 2: The restaurant is considering the adoption of a mobile application for food delivery.
+Insight 2:
+* "What":  The restaurant is considering the adoption of a mobile application for food delivery.
 * "How": The restaurant hasn't used such apps before but recognizes the potential benefits of modern technology in increasing sales.
 * "Why": To explore new avenues for expanding their customer base and improving convenience for customers.
 
-* "What": 
-Insight 3: The restaurant occasionally hosts events where food needs to be prepared in advance.
+Insight 3:
+* "What": The restaurant occasionally hosts events where food needs to be prepared in advance.
 * "How": Food for events is prepared in advance and packed for attendees, with any leftovers given to those who ordered but didn't attend.
 * "Why": To ensure timely service during events and minimize food waste by distributing excess food to customers.
 
-* "What":
-Insight 4: The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
+Insight 4: 
+* "What":The interviewee expresses interest in a potential solution for selling unsold products at the end of the day.
 * "How": The interviewee suggests that offering significant discounts on unsold items could be a viable solution.
 * "Why": To prevent food waste and create a win-win situation where customers can purchase quality products at reduced prices while the restaurant recovers some costs and reduces waste.
 
