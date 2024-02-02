@@ -42,7 +42,7 @@ This question belongs to the general curiosity phase. It is an open question to 
 -       What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
 
-Food Waste in Bogotá
+Food Waste in Bogotá ( Juan Esteban)
 
 Interview Structure: Reducing Food Waste in Restaurants and Pastry Shops
 Purpose of the Interview: To explore the interviewee's experience in the food and pastry industry, 
