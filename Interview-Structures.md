@@ -10,6 +10,7 @@ Informed consent
 
 * Please state your name, age, major, and where you live.
 This first question belongs to the general curiosity phase. 
+
 It is a closed question to get the basic information and demographics of the interviewee.
 
 Questions
