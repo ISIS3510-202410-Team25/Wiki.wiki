@@ -13,7 +13,7 @@
 | ------------------  | ---------------------- |
 | Santiago Díaz | [Food Waste in Bogota](https://uniandes-my.sharepoint.com/:v:/g/personal/s_diazm1_uniandes_edu_co/EWuNmUSJePBBgkcOSi6uzBgB2sEcAjFAeYbIxTiX1H8K8Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3FhlSv) |
 | Juan Antonio Galdo | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:f:/g/personal/j_galdo_uniandes_edu_co/EqQGOuBJZ0xOm67xT4pei80BiRzM3CO0N81ro1ecmCvtfg?e=ZqzFTZ) |
-| Juan Esteban Rodríguez | [Food Waste](https://uniandes-my.sharepoint.com/:f:/r/personal/j_rodriguezo_uniandes_edu_co/Documents/GrabacionEntrevistaMoviles?csf=1&web=1&e=oZcGLD)?csf=1&web=1&e=oZcGLD) |
+| Juan Esteban Rodríguez | [Food Waste](https://uniandes-my.sharepoint.com/:f:/r/personal/j_rodriguezo_uniandes_edu_co/Documents/GrabacionEntrevistaMoviles?csf=1&web=1&e=oZcGLD) |
 | Leonidas Villamil | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:v:/g/personal/l_villamil_uniandes_edu_co/EYaQTUCOkMZNoQAINZjpUp0BgDzH6BpVSUKszAr9phy7mA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7kxYtG) |
 | Luis Felipe Dussán  | [Enlace5](url5) |
 | Ejemplo6 | [Enlace6](url6) |
