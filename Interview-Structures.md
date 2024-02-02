@@ -42,3 +42,50 @@ This question belongs to the general curiosity phase. It is an open question to 
 -       What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
 
+Food Waste in Bogotá
+
+Interview Structure: Reducing Food Waste in Restaurants and Pastry Shops
+Purpose of the Interview: To explore the interviewee's experience in the food and pastry industry, 
+understand challenges related to food waste, and assess receptivity towards potential solutions, 
+such as the use of a mobile application.
+
+Questions:
+1. Name, Residence, and Age:
+• Purpose: Get acquainted with the interviewee and establish their context.
+
+2. Experience in the Food Industry:
+• Purpose: Understand the interviewee's professional background and their 
+involvement with restaurants and pastry establishments.
+
+3. Handling Unsold Products:
+• Purpose: Investigate how establishments manage unsold products at the end of 
+the day and their attitude towards food waste.
+
+4. Use of Mobile Applications for Deliveries:
+• Purpose: Explore the interviewee's experience with mobile applications for order 
+delivery and their openness to adopting new technologies.
+
+5. Food Preparation for Events:
+• Purpose: Understand how restaurants prepare and manage food for events and 
+how they handle excesses.
+
+6. Potential Use of Mobile Applications:
+• Purpose: Evaluate the interviewee's willingness to use a mobile application to 
+facilitate the sale of unsold products at the end of the day.
+
+7. Opinion on Alternatives for Selling Unsold Products:
+• Purpose: Gather the interviewee's perspective on potential solutions, such as 
+selling unsold products at reduced prices.
+
+8. Experience with the Current Business Model:
+• Purpose: Explore the feasibility of implementing changes in the business model, 
+such as offering delivery services.
+
+9. Perspective on Implementing New Technologies:
+• Purpose: Obtain the interviewee's opinion on the feasibility and potential impact 
+of implementing new technologies, such as mobile applications, in reducing food 
+waste.
+
+10. Closure and Feedback:
+• Purpose: Thank the interviewee for their time, gather any additional comments, and 
+express interest in future interactions related to the development of the application
