@@ -9,7 +9,8 @@ Informed consent
 * Do you allow this interview to be recorded and to be shared with other students and teachers of the course Construccion de aplicaciones moviles for educational purposes?
 
 * Please state your name, age, major, and where you live.
-This first question belongs to the general curiosity phase. It is a closed question to get the basic information and demographics of the interviewee.
+This first question belongs to the general curiosity phase. 
+It is a closed question to get the basic information and demographics of the interviewee.
 
 Questions
 
