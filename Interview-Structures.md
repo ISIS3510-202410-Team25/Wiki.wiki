@@ -8,40 +8,39 @@ START
 Hello, my name is Leonidas Villamil, I am a student of systems and computing engineering at Universidad de los Andes. The purpose of the interview is to better understand the gastronomic offer problem at the university, and to understand the student’s context and needs related to the topic.
 
 Informed consent:
--       Do you allow this interview to be recorded and to be shared with other students and teachers of the course Construccion de aplicaciones moviles for educational purposes?
- 
- 
--       Please state your name, age, major, and where you live.
+* Do you allow this interview to be recorded and to be shared with other students and teachers of the course Construccion de aplicaciones moviles for educational purposes?
+
+* Please state your name, age, major, and where you live.
 This first question belongs to the general curiosity phase. It is a closed question to get the basic information and demographics of the interviewee.
 
--       How often do you eat out near the Universidad de los Andes’ campus?
+* How often do you eat out near the Universidad de los Andes’ campus?
 This question belongs to the general curiosity phase. It is a closed question to understand how often people would use the solution, or even if it is a real problem for the users:
 
--       Do you frequently eat at the same restaurants or are you interested in trying new food and restaurants?
+* Do you frequently eat at the same restaurants or are you interested in trying new food and restaurants?
 This question belongs to the general curiosity phase. Is it an open question to obtain information about the user’s context.
 
--       What factors influence your decision when choosing a restaurant near the campus?
+* What factors influence your decision when choosing a restaurant near the campus?
 This question belongs to the general curiosity phase. It is an open question to obtain information about the thinking process of the user when selecting a restaurant.
 
--       What would you like to know about nearby restaurants before deciding where to eat?
+* What would you like to know about nearby restaurants before deciding where to eat?
 This question belongs to the general curiosity phase. It is an open question to obtain information about the important factors or prioritates of the user.
  
--       Where do you get this information?
+* Where do you get this information?
 This question belongs to the focused curiosity phase. It is a probing question to dive into how the users select a restaurant. 
 
--       Do you think is difficult to find food options near campus? If so, what is the biggest challenge?
+* Do you think is difficult to find food options near campus? If so, what is the biggest challenge?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the pain points the user experiences.
  
--       How do you usually find out about new nearby restaurants and their menus?
+* How do you usually find out about new nearby restaurants and their menus?
 This question belongs to the general curiosity phase. It is an open question to know how the user receives information in the context of the problem.
 
--	How much time do you spend selecting a restaurant to eat?
+* How much time do you spend selecting a restaurant to eat?
 This question belongs to the focused curiosity phase. It is a probing question to know if the time is a pain point for the user.
 
--       Have you had any negative experiences trying to find food options near the campus? Could you share that experience?
+* Have you had any negative experiences trying to find food options near the campus? Could you share that experience?
 This question belongs to the general curiosity phase. It is an open question to dive into the user's experience and identify his behavior and actions.
 
--       What did you feel when this negative experience occurred, and what was your first reaction?
+* What did you feel when this negative experience occurred, and what was your first reaction?
 This question belongs to the focused curiosity phase. It is a probing question to dive into the user's bad experience. In adittion, to understand his actions and how it make him feel.
 
 ## Food Waste in Bogotá (Juan Esteban)
@@ -96,52 +95,24 @@ express interest in future interactions related to the development of the applic
 
 Hello everyone, my name Luis Felipe Dussán, I am a student at Universidad de los Andes, I study computer engineering and this is an interview for the subject moviles
 
-0.	Juanita do you allow me to record this interview? Can you introduce yourself?
-
-
+0. Juanita do you allow me to record this interview? Can you introduce yourself?
 
 This will helps us now the segment we are asking this questions, and asking for her consent 
-***
 
 1. What is your general perception of the fast fashion industry and how do you think it has affected the way people buy and consume clothes?
 
-***
-
-
 2. In your opinion, how does the mass production of clothing impact the environment and what are the main concerns this raises?
-
-***
 
 3. So we can say that you are concern about the amount of textile waste generated by fast fashion? how do you think this can be effectively addressed? (Checking)
 
-***
-
 4. Have you noticed changes in your fashion consumption habits in relation to environmental awareness and sustainability? Why or why not?
 
-***
-
-
 5. What do you think about the quality of clothing in the fast fashion industry and how it affects the long-term durability of garments?
-***
-
 
 6. What is your experience in repairing and reusing clothing compared to the trend of throwing away and buying new? 
-***
 
-
-
-8. What are some practical actions people can take to reduce their carbon footprints in terms of fashion and clothing consumption?
-***
-
-
+7. What are some practical actions people can take to reduce their carbon footprints in terms of fashion and clothing consumption?
 
 8. So. You talked about, some solutions like maybe an application. We're looking forward to making this happen. So are you, are you user of any form of buying and selling clothing, secondhand clothes, clothes and if s the case. What obstacles have you faced when buying or selling secondhand clothes? 
-***
-
 
 9. OK. Thank you, Uh. And last question is: If we develop this application. What would you look for in it? Imagine yourself as a user buying clothes. And as a Seller.
-***
-
-
-
-
