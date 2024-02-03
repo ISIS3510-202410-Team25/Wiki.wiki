@@ -15,7 +15,7 @@
 | Juan Antonio Galdo | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:f:/g/personal/j_galdo_uniandes_edu_co/EqQGOuBJZ0xOm67xT4pei80BiRzM3CO0N81ro1ecmCvtfg?e=ZqzFTZ) |
 | Juan Esteban Rodríguez | [Food Waste](https://uniandes-my.sharepoint.com/:f:/r/personal/j_rodriguezo_uniandes_edu_co/Documents/GrabacionEntrevistaMoviles?csf=1&web=1&e=oZcGLD) |
 | Leonidas Villamil | [University Gastronomy Offer](https://uniandes-my.sharepoint.com/:f:/g/personal/l_villamil_uniandes_edu_co/EixgNI8MbPJDpxkTLmDc2UMBwE8nPmEVoDaYXJEu0BtB_g?e=KxziOY) |
-| Luis Felipe Dussán  | [Clothes Reuse](https://uniandes-my.sharepoint.com/:u:/r/personal/lf_dussan_uniandes_edu_co/Documents/[entrevistaReuseClothesCompleta.mp3](https://uniandes-my.sharepoint.com/:u:/r/personal/lf_dussan_uniandes_edu_co/Documents/entrevistaReuseClothesCompleta.mp3?csf=1&web=1&e=kMJ8oG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=kMJ8oG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Luis Felipe Dussán  | [Clothes Reuse](https://uniandes-my.sharepoint.com/:f:/g/personal/lf_dussan_uniandes_edu_co/EoKYTrRnm2RPuDhDGjekUesBFVmuFlc4AJgbYwwCBSf49w?e=azVWsn) |
 | Nicolás Londoño Cuellar | [Recyclable and reusable materials at the university](https://uniandes-my.sharepoint.com/:f:/g/personal/n_londonoc_uniandes_edu_co/Er0HKhsKpTlAqa5YcHMx3EkBr-kL01pv02pPX99CilHF7A?e=ZlUFTL) |
 
 ## Summary Report
