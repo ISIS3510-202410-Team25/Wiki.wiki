@@ -2,7 +2,6 @@
 
 This is the interview structure for the University gastronomic offer problem. This interview has 10 questions each question is annotated with the corresponding phase of questioning it belongs to and the type. Additionally, a short description of the objective of the question.
 
-START
 Hello, my name is Leonidas Villamil, I am a student of systems and computing engineering at Universidad de los Andes. The purpose of the interview is to better understand the gastronomic offer problem at the university, and to understand the student’s context and needs related to the topic.
 
 Informed consent
@@ -183,5 +182,19 @@ Purpose of this section : This section of the interview encourages the interview
 8. So. You talked about, some solutions like maybe an application. We're looking forward to making this happen. So are you, are you user of any form of buying and selling clothing, secondhand clothes, clothes and if s the case. What obstacles have you faced when buying or selling secondhand clothes? 
 
 9. OK. Thank you, Uh. And last question is: If we develop this application. What would you look for in it? Imagine yourself as a user buying clothes. And as a Seller.
+
+## Recycling and Reusing Materials
+
+1. Are you passionate/concerned about recycling/reusing?
+2. Why?
+3. In your area and in a professional environment in particular, how are waste and recyclables managed?
+4. How would you describe how Uniandes manages waste and recyclables?
+5. How do you usually gather information regarding recycling and reusing?
+6. Are you comfortable on how the university handles their wastes? If not, why?
+7. Are there channels for students to express concerns regarding this matter?
+8. Are there initiatives in place to promote recycling and reusing?
+9. Are these initiatives, according to you, working? If not, how would you make them better?
+
+
 
 
