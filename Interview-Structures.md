@@ -185,15 +185,24 @@ Purpose of this section : This section of the interview encourages the interview
 
 ## Recycling and Reusing Materials (Nicolás Londoño)
 
+0. Ask for consent
+As per usual, it is required to ask for filming and use permission to the interviewee.
+
 1. Are you passionate/concerned about recycling/reusing?
 2. Why?
 3. In your area and in a professional environment in particular, how are waste and recyclables managed?
+These three questions are used to prod into the interviewee's knowledge regarding the topic, their alternatives and overall grasp on the topic.
 4. How would you describe how Uniandes manages waste and recyclables?
+This question's function is to inquire for in place solutions that are being used at the moment.
 5. How do you usually gather information regarding recycling and reusing?
+An interesting hypothesis for the issue is that students are not informed regarding recycling initiatives.
 6. Are you comfortable on how the university handles their wastes? If not, why?
+It is useful to check if student actually use said solutions.
 7. Are there channels for students to express concerns regarding this matter?
+Students' voice matters, and we desire to know if their voices are heard regarding these topics.
 8. Are there initiatives in place to promote recycling and reusing?
 9. Are these initiatives, according to you, working? If not, how would you make them better?
+These two questions allow us to know how would students do it better, according to them.
 
 
 
