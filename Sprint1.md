@@ -198,6 +198,12 @@ The first step in the brainstorming process was to diverge. In this phase the te
 ### Journey Map for reuse clothes problem
 ![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/4b2734c3-346c-408c-b140-cf3ff74006f2)
 
+[Mural link for journey maps](https://app.mural.co/t/classactivity4104/m/classactivity4104/1706840005305/411fb1f83048160a3a5fc0b18fa79eeef15c0493?sender=ueb95ecc55767d68abc434753)
+
+## Solution Prototype
+
+
+[Figma link of the solution prototype](https://www.figma.com/proto/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?page-id=0%3A1&type=design&node-id=91-21&viewport=110%2C275%2C0.4&t=BkvRowOdLVFxkQaO-1&scaling=scale-down&starting-point-node-id=91%3A21&mode=design)
 
 
 # MS3
