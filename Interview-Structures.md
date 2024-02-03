@@ -163,6 +163,7 @@ Hello everyone, my name Luis Felipe Dussán, I am a student at Universidad de lo
 
 This will helps us now the segment we are asking this questions, and asking for her consent 
 
+Purpose of the Interview: To explore other people's point of view of fast fashion and environmental concern
 1. What is your general perception of the fast fashion industry and how do you think it has affected the way people buy and consume clothes?
 
 2. In your opinion, how does the mass production of clothing impact the environment and what are the main concerns this raises?
@@ -172,6 +173,8 @@ This will helps us now the segment we are asking this questions, and asking for 
 4. Have you noticed changes in your fashion consumption habits in relation to environmental awareness and sustainability? Why or why not?
 
 5. What do you think about the quality of clothing in the fast fashion industry and how it affects the long-term durability of garments?
+
+Purpose of this section : This section of the interview encourages the interviewed to present and think some solutions for the problem of the fast fashion contamination and new ways of reusing clothes
 
 6. What is your experience in repairing and reusing clothing compared to the trend of throwing away and buying new? 
 
