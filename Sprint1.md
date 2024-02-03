@@ -183,7 +183,7 @@ Insight 4: Consumers are increasingly using apps to buy and sell reused clothes,
 
 * "Why": The appeal lies in the efficiency and accessibility of these platforms, aligning with the growing interest in sustainable fashion. While current offerings are centred around women's fashion, there is potential for the industry to diversify and address the broader demand for reused clothing across all genders.
 
-### Journey maps
+
 
 
 ## Brainstorming Process
@@ -193,7 +193,11 @@ Insight 4: Consumers are increasingly using apps to buy and sell reused clothes,
 The first step in the brainstorming process was to diverge. In this phase the team generated a lot of ideas, without some kind of filter, just focused on the problem. The second step was to converge. In this phase the team voted for the favorite ideas and selected four of them. The last phase was to ideate the solution. In this step, the previous ideas were converted into functionalities of the solution.
 
 ## Journey Maps
+###Journey Map for the gastronomy offer problem
 ![Gastronomy_Offer_2024-02-03_01-59-00](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/e4f0ab28-c334-4517-8db3-014d62f7c911)
+### Journey Map for reuse clothes problem
+![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/7923b077-79ca-470f-90e0-721b1f180556)
+
 
 # MS3
 
