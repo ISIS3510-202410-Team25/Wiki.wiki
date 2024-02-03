@@ -54,7 +54,7 @@ Insight 4: More education and communication is required.
 * "Why": It's up to speculation why this happens, but it mainly seems that it's an issue with education towards recycling and reusing.
 
 
-## **University's gastronomic offer**
+ **University's gastronomic offer**
 
 Insight 1: Many students express dissatisfaction with the variety of vegetarian and vegan options in the university's dining facilities.
 
@@ -101,7 +101,7 @@ Insight 8:  Proximity to campus is a primary consideration for students when cho
 * "Why": the closed distance means less time and energy spent.
 
 
-## **Food waste in Bogotá**
+ **Food waste in Bogotá**
 
 Insight 1: Minimizing Waste Through Distribution: Reducing Excess Pastries and Cakes
 * "What": The restaurant frequently has unsold pastries and cakes at the end of the day.
