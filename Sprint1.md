@@ -187,7 +187,8 @@ Insight 4: Consumers are increasingly using apps to buy and sell reused clothes,
 
 
 ## Brainstorming Process
-[brainstorming image](https://uniandes-my.sharepoint.com/:i:/g/personal/l_villamil_uniandes_edu_co/EXilFl7O38NIjFJW6sJtv6EBypU6G4KbE6AgOPjfFi6QWg?e=YpJeum)
+![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/6e2726a0-f41c-4400-9bed-105bbb701a09)
+
 
 The first step in the brainstorming process was to diverge. In this phase the team generated a lot of ideas, without some kind of filter, just focused on the problem. The second step was to converge. In this phase the team voted for the favorite ideas and selected four of them. The last phase was to ideate the solution. In this step, the previous ideas were converted into functionalities of the solution.
 
