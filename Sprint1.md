@@ -205,9 +205,7 @@ Journey maps in app development serve as visual representations of user experien
 
 ## Solution Prototype
 
-### Video of the solution prototype
-
-[Video of the Prototype](https://uniandes-my.sharepoint.com/:f:/g/personal/j_rodriguezo_uniandes_edu_co/Ejl8ZPF1f6ROnh-3pGQTrgABqGXBTU1McC_jHqB_UXfoBg?e=sGQSib)
+[Video of the solution prototype](https://uniandes-my.sharepoint.com/:f:/g/personal/j_rodriguezo_uniandes_edu_co/Ejl8ZPF1f6ROnh-3pGQTrgABqGXBTU1McC_jHqB_UXfoBg?e=sGQSib)
 
 [Figma link of the solution prototype](https://www.figma.com/proto/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?page-id=0%3A1&type=design&node-id=91-21&viewport=110%2C275%2C0.4&t=BkvRowOdLVFxkQaO-1&scaling=scale-down&starting-point-node-id=91%3A21&mode=design)
 
