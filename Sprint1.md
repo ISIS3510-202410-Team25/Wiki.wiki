@@ -196,7 +196,8 @@ The first step in the brainstorming process was to diverge. In this phase the te
 ###Journey Map for the gastronomy offer problem
 ![Gastronomy_Offer_2024-02-03_01-59-00](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/e4f0ab28-c334-4517-8db3-014d62f7c911)
 ### Journey Map for reuse clothes problem
-![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/7923b077-79ca-470f-90e0-721b1f180556)
+![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/4b2734c3-346c-408c-b140-cf3ff74006f2)
+
 
 
 # MS3
