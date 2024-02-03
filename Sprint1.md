@@ -147,7 +147,7 @@ Insight 8: Excessive single-use packaging in Bogotá.
 * "How:" Residents observe a reliance on single-use containers and packaging materials, contributing to environmental pollution.
 * "Why:" The absence of eco-friendly packaging alternatives do not help to minimize the environmental footprint associated with food consumption throughout Bogotá.
 
-## **Clothes in Bogotá (reuse)**
+ **Clothes in Bogotá (reuse)**
 
 Insight 1: Fast Fashion relies on price but has bad quality
 
