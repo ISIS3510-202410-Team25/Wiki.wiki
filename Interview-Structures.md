@@ -183,7 +183,7 @@ Purpose of this section : This section of the interview encourages the interview
 
 9. OK. Thank you, Uh. And last question is: If we develop this application. What would you look for in it? Imagine yourself as a user buying clothes. And as a Seller.
 
-## Recycling and Reusing Materials
+## Recycling and Reusing Materials (Nicolás Londoño)
 
 1. Are you passionate/concerned about recycling/reusing?
 2. Why?
