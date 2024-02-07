@@ -214,4 +214,14 @@ Journey maps in app development serve as visual representations of user experien
 
 # MS3
 
+## Brainstorming process
+
+## Decision process
+
+## Empathy maps
+
+## Personas
+
+## Description of the solution
+
 # MS4
