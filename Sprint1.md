@@ -223,6 +223,10 @@ Journey maps in app development serve as visual representations of user experien
 Juan Esteban Rodríguez Ospino
 ![Untitled_2024-02-09_18-47-13](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1)
 
+Leonidas Villamil 
+
+![Untitled_2024-02-09_21-02-41](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/88955d07-50e6-4eb8-ac43-90ae80eb46cd)
+
 
 ## Personas
 
