@@ -227,6 +227,9 @@ Leonidas Villamil
 
 ![Untitled_2024-02-09_21-03-42](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0)
 
+Luis Felipe Dussán 
+
+![WhatsApp Image 2024-02-09 at 6 35 09 AM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0)
 
 ## Personas
 ![Barista Persona drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f258119d-d848-4ef5-bdc6-446d85b4bd7e)
