@@ -243,4 +243,12 @@ Santiago Díaz Moreno
 
 ## Description of the solution
 
+The solution presented is as follows: Build a mobile app which purpose is to aid university's students, teachers and staff reach out restaurants remotely in order to get an overall better consumer experience.
+
+The app will allow several features including but not limited to: 
+
+* Online ordering and queuing, allowing users to use their time more freely and being notified when their food is ready for pickup, or potential delivery.   
+* Rating and reviewing system, giving the students the ability to leave their perceptions and feedback regarding their food and overall experience in the restaurant. 
+* Restaurant notifications, allowing restaurants to announce discounts, special offers, or news regarding temporal downtime or issues regarding certain products.
+
 # MS4
