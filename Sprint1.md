@@ -238,7 +238,8 @@ Santiago Díaz Moreno
 ## Personas
 ![Barista Persona drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f258119d-d848-4ef5-bdc6-446d85b4bd7e)
 
-![Persona1-Alexa ](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/7d9e6cb6-515c-4e75-a2d6-903426a4c669)
+![Persona1-Alexa  (1)](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/fc8af0e6-8e2d-45e8-918e-c4b0b95be8e3)
+
 
 ## Description of the solution
 
