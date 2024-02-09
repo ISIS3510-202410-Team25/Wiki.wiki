@@ -225,10 +225,11 @@ Juan Esteban Rodríguez Ospino
 
 Leonidas Villamil 
 
-![Untitled_2024-02-09_21-02-41](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/88955d07-50e6-4eb8-ac43-90ae80eb46cd)
+![Untitled_2024-02-09_21-03-42](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0)
 
 
 ## Personas
+![Barista Persona drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f258119d-d848-4ef5-bdc6-446d85b4bd7e)
 
 ## Description of the solution
 
