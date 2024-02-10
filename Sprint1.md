@@ -215,7 +215,7 @@ Journey maps in app development serve as visual representations of user experien
 # MS3
 
 ## Brainstorming process
-
+The objective of the branstorming is to get the most amount of ideas from the group, trying to propose a solution to the problematic. it does not matter how complex or disruptive the idea is. For this process the web app Mural was used. This app allows the members of the team to colaborate in real time. Here the team could use post-its to write down the ideas. this is the first phase in the divergence-converge pattern i.e. divergence in this step the team used the word "and" instead of "but" to avoid restricting the teams' ideas.
 ## Decision process
 
 ## Empathy maps
