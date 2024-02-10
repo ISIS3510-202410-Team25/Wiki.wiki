@@ -224,17 +224,15 @@ Activies we've done in the brainstorming process were:
 * We shared the link of Mural on our WhatsApp group.
 
 ## Decision process
+
+In this process, we emphasize focusing on the problem statement. We reviewed our ideas from the brainstorming process and then proceeded with the following activities:
+
+* Define the problem or challenge in more details.
+* To talk about potential solutions.
+* We conducted a selection process by voting on the best ideas and considering the resources available to implement those solutions
+* Consolidate the ideas into impactful solutions that effectively address the students' problem statement.
+
 For the decision-making process, we utilized a technique where each member of the group was equipped with a voting bag to endorse their preferred ideas from the brainstorming session. This method allowed us to converge on four key ideas that would aid in defining our application.
-
-The 4 main ideas that we selected were:
-*An app that allows you to order online
-*An app that offers Discounts and Happy Hours
-*Do queues online
-*An app to review food and restaurants
-
-Brainstorming and Decision process image
-![Untitled_2024-02-10_02-43-04](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/4e3255b9-ba75-46d5-b75f-2b85e0e3becc)
-
 
 ## Empathy maps
 
