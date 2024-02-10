@@ -221,24 +221,31 @@ Journey maps in app development serve as visual representations of user experien
 ## Empathy maps
 
 Juan Esteban Rodríguez Ospino
-![Untitled_2024-02-09_18-47-13](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1)
+<!--- ![Untitled_2024-02-09_18-47-13](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1) --->
+<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1" height="870"> 
 
 Leonidas Villamil 
 
-![Untitled_2024-02-09_21-03-42](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0)
+<!--- ![Untitled_2024-02-09_21-03-42](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0) --->
+<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0" height="1000">
 
 Luis Felipe Dussán 
 
-![WhatsApp Image 2024-02-09 at 6 35 09 AM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0)
+<!--- ![WhatsApp Image 2024-02-09 at 6 35 09 AM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0) --->
+<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0" height="1150">
 
 Santiago Díaz Moreno
-![Untitled_2024-02-09_22-37-59](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e66594d4-c2b8-41f6-a1d5-795b2a1ac374)
+<!--- ![Untitled_2024-02-09_22-37-59](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e66594d4-c2b8-41f6-a1d5-795b2a1ac374) --->
+<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e66594d4-c2b8-41f6-a1d5-795b2a1ac374" height="760">
 
 
 ## Personas
 ![Barista Persona drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f258119d-d848-4ef5-bdc6-446d85b4bd7e)
 
 ![Persona1-Alexa  (1)](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/fc8af0e6-8e2d-45e8-918e-c4b0b95be8e3)
+
+![Exchange_Program_Student drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/3097449e-5c41-4179-a2eb-25de8dc2b1d6)
+
 
 
 ## Description of the solution
