@@ -224,6 +224,7 @@ Activies we've done in the brainstorming process were:
 * We shared the link of Mural on our WhatsApp group.
 
 ## Decision process
+For the decision-making process, we utilized a technique where each member of the group was equipped with a voting bag to endorse their preferred ideas from the brainstorming session. This method allowed us to converge on four key ideas that would aid in defining our application
 
 ## Empathy maps
 
