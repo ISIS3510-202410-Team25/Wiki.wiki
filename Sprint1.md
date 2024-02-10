@@ -236,23 +236,27 @@ For the decision-making process, we utilized a technique where each member of th
 
 ## Empathy maps
 
-Juan Esteban Rodríguez Ospino
+**Juan Esteban Rodríguez Ospino**
 <!--- ![Untitled_2024-02-09_18-47-13](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1) --->
 <img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/d2eab310-2579-4863-aced-ae162a4d7de1" height="870"> 
 
-Leonidas Villamil 
+**Leonidas Villamil**
 
 <!--- ![Untitled_2024-02-09_21-03-42](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0) --->
 <img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/cad4642e-4195-40c2-95d9-7dcbdfcc1ce0" height="1000">
 
-Luis Felipe Dussán 
+**Luis Felipe Dussán**
 
 <!--- ![WhatsApp Image 2024-02-09 at 6 35 09 AM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0) --->
 <img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0" height="1150">
 
-Santiago Díaz Moreno
+**Santiago Díaz Moreno**
 <!--- ![Untitled_2024-02-10_01-15-35](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e3916b00-7dbe-448a-bdef-9228d8d372a6) --->
 <img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e3916b00-7dbe-448a-bdef-9228d8d372a6" height="700">
+
+**Juan Antonio Galdo**
+
+<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/40e37df8-b06b-4712-b628-7664ec166761" height="1100">
 
 
 
