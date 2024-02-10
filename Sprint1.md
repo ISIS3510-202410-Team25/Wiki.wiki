@@ -235,8 +235,8 @@ Luis Felipe Dussán
 <img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/4d28a2ba-00f0-44c6-b5aa-f517cc4d8bc0" height="1150">
 
 Santiago Díaz Moreno
-<!--- ![Untitled_2024-02-09_22-37-59](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e66594d4-c2b8-41f6-a1d5-795b2a1ac374) --->
-<img src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/e66594d4-c2b8-41f6-a1d5-795b2a1ac374" height="760">
+
+![Untitled_2024-02-10_01-12-43](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/4ca86cbf-e8a2-46ec-b605-a692f78d3bca)
 
 
 ## Personas
