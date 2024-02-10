@@ -229,7 +229,7 @@ In this process, we emphasize focusing on the problem statement. We reviewed our
 
 * Define the problem or challenge in more details.
 * To talk about potential solutions.
-* We conducted a selection process by voting on the best ideas and considering the resources available to implement those solutions
+* We conducted a selection process by voting on the best ideas and considering the resources available to implement those solutions.
 * Consolidate the ideas into impactful solutions that effectively address the students' problem statement.
 
 For the decision-making process, we utilized a technique where each member of the group was equipped with a voting bag to endorse their preferred ideas from the brainstorming session. This method allowed us to converge on four key ideas that would aid in defining our application.
