@@ -281,3 +281,17 @@ The app will allow several features including but not limited to:
 * Restaurant notifications, allowing restaurants to announce discounts, special offers, or news regarding temporal downtime or issues regarding certain products.
 
 # MS4
+
+## Description of the problem
+We select the problem of the gastronomy offer in the university because we think it happens every single day when students can't decide where to eat, they lack information about recommendation and they can't find healthy food easily. Also, they have problems with waiting line in the restaurants.
+
+**Proposed solution**
+We prioritize our users and their experience. Our proposal involves creating an application with various features designed to provide users with comprehensive information about nearby restaurants and facilitate food ordering. Our goal is to empower students by offering a seamless and enjoyable food ordering experience
+
+## Analytic Persona
+
+## Problems-Alternative-Solutions (PAS)
+
+## Context Canvas
+
+## VD Map
