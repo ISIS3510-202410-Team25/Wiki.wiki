@@ -294,4 +294,6 @@ We prioritize our users and their experience. Our proposal involves creating an 
 
 ## Context Canvas
 
+## Type of questions
+
 ## VD Map
