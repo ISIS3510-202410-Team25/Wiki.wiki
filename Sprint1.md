@@ -292,6 +292,15 @@ We prioritize our users and their experience. Our proposal involves creating an 
 
 ## Problems-Alternative-Solutions (PAS)
 
+Luis Felipe Dussán 
+
+## Problem:
+Felipe doesn't bring home made food, he eats near campus almost everyday, he only knows a few places to eat and is tired of eating the same food every week.
+
+## Alternatives: He walks all the campus hills and mountains searching for new restaurants he could enjoy
+
+## Solution: An app which centralizes all the restaurants available near campus ,displaying  prices and menu . 
+
 ## Context Canvas
 
 ## Type of questions
