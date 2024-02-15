@@ -321,4 +321,7 @@ An app which displays restaurants near campus that offer vegan options, also inc
 
 ## Type of questions
 
+Luis Felipe Dussán 
+Type 4: Which are the most visited restaurants per category in the app?
+
 ## VD Map
