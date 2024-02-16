@@ -322,6 +322,18 @@ Juan Antonio Galdo
 - Problem: Maria has to wait in line to order food at the restaurants.
 - Alternative: She goes for lunch early.
 - Solution: Provide Maria with a better way to order food through the app.
+
+Santiago Díaz
+
+### PAS 5
+- Problem: Maria doesn´t have a break time between classes, so she can not go to a restaurant an order.
+- Alternative: She brings her own food or keep hungry until all her classes finishes.
+- Solution: Provide an option to order food through the app so she can just pass by the restaurant and pick up the food.
+
+### PAS 6
+- Problem: Alexa doesn´t have enough money to buy lunch around the university
+- Alternative: She brings her own food or she buys something cheap/small so she would not starve.
+- Solution: Show in the app some special offers or happy hours that the different restaurants provide so she can affor something to have lunch for a better price.
  
 Leonidas Villamil
 
