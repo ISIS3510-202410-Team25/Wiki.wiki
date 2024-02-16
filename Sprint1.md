@@ -307,6 +307,7 @@ An app which which displays all the restaurants available near campus
 Juanita wants to eat near campus, but she is vegan . Is very difficult for her to eat in any restaurant so she feels frustrated for not knowing which restaurants are vegan or not.
 - Alternatives:  She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
 - Solution: An app which includes details about the variety and quality of vegan dishes or restaurants available near campus.
+
 Juan Antonio Galdo
 
 ### PAS 3
@@ -340,9 +341,7 @@ Leonidas Villamil
 
 ### PAS 8
 - Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
-
 - Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
-
 - Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
 ### PAS 9
