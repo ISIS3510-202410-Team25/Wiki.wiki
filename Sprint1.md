@@ -360,10 +360,23 @@ Solution: Develop a dedicated mobile application exclusively listing vegetarian-
 ## Context Canvas
 
 ## Type of questions
+
 ## Type 1:
-What is the version of iOS that out product works?
+- What is the version of iOS that out product works?
+
 ## Type 2: 
-How many clicks does the user do in the app in order to order a product?
+- How many clicks does the user do in the app to order a product?
+- What is the most common payment method?
+- What are the prefered features of the app?
+- Which sections do the users spend most of the time in the app?
+- How long does it take to a user to make an order?
+
+## Type 3:
+- How often does the user apply for the recommendation?
+- Does the GPS works in offline mode?
+- How often does the user pay with QR payment method?
+- Do the offers have more orders than normal products? 
+
 
 Luis Felipe Dussán 
 ## Type 4:
