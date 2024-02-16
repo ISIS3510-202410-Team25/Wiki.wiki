@@ -324,4 +324,8 @@ Luis Felipe Dussán
 ## Type 4:
  Which are the most visited restaurants per category in the app?
 
+Santiago Díaz 
+## Type *:
+What are the user's buying patterns with the recommendations we show them?
+
 ## VD Map
