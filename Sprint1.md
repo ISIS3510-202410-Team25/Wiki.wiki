@@ -323,6 +323,13 @@ Juan Antonio Galdo
 - Alternative: She goes for lunch early.
 - Solution: Provide Maria with a better way to order food through the app.
  
+Leonidas Villamil
+
+### PAS 5
+-Problem: "I need a way to take orders faster for hurried students when they can’t wait on a queue". 
+- Alternative: "I take the fast orders through a window; I must add it to the main queue of orders and deliver the fast one".
+- Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and don’t affect the other clients".
+
 
 ## Context Canvas
 
