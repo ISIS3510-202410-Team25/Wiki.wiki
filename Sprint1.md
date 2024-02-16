@@ -376,9 +376,9 @@ Leonidas Villamil
 - Do the offers have more orders than normal products? 
  
 ## Type 4:
- Which are the most visited restaurants per category in the app?
+- Which are the most visited restaurants per category in the app?
 
 ## Type *:
-What are the user's buying patterns with the recommendations we show them?
+- What are the user's buying patterns with the recommendations we show them?
 
 ## VD Map
