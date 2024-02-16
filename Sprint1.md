@@ -319,6 +319,10 @@ An app which displays restaurants near campus that offer vegan options, also inc
 ## Context Canvas
 
 ## Type of questions
+## Type 1:
+What is the version of iOS that out product works?
+## Type 2: 
+How many clicks does the user do in the app in order to order a product?
 
 Luis Felipe Dussán 
 ## Type 4:
