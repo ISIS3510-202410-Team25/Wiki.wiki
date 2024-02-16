@@ -342,6 +342,20 @@ Leonidas Villamil
 - Alternative: "I take the fast orders through a window; I must add it to the main queue of orders and deliver the fast one".
 - Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and don’t affect the other clients".
 
+### PAS 6
+-Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
+
+-Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
+
+-Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
+
+### PAS 7
+Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
+
+Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media. 
+
+Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
+
 
 ## Context Canvas
 
