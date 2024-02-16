@@ -310,6 +310,7 @@ Juanita wants to eat near campus, but she is vegan . Is very difficult for her t
 i. Juanita spends time researching each restaurant individually to determine if they offer vegan options.
 ii. She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
 iii. Juanita brings her own food from home, limiting her dining choices and missing out on the social aspect of eating out.
+- Solution: An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
 
 ### PAS 3
 - Problem: Pedro lacks information about new restaurant, he always go to the same place almost every time.
@@ -319,8 +320,7 @@ iii. Juanita brings her own food from home, limiting her dining choices and miss
 ### PAS 4
 - Problem:
 - Alternative:
-- Solution:
-An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
+- Solution: 
  
 
 ## Context Canvas
