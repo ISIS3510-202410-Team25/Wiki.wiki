@@ -297,7 +297,6 @@ Luis Felipe Dussán
 ### PAS 1 
 - Problem:
 Felipe doesn't bring home made food, he eats near campus almost everyday, he only knows a few places to eat and is tired of eating the same food every week.
-
 - Alternatives: 
 He walks all the campus hills and mountains searching for new restaurants he could enjoy
 
@@ -312,7 +311,15 @@ i. Juanita spends time researching each restaurant individually to determine if 
 ii. She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
 iii. Juanita brings her own food from home, limiting her dining choices and missing out on the social aspect of eating out.
 
-- Solution: 
+### PAS 3
+- Problem: Pedro lacks information about new restaurant, he always go to the same place almost every time.
+- Alternative: He looks for new restaurant in Instagram.
+- Solution: Provide a better view of new restaurants in the app.
+
+### PAS 4
+- Problem:
+- Alternative:
+- Solution:
 An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
  
 
