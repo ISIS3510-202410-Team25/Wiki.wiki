@@ -337,24 +337,22 @@ Santiago Díaz
  
 Leonidas Villamil
 
-### PAS 5
--Problem: "I need a way to take orders faster for hurried students when they can’t wait on a queue". 
+### PAS 7
+- Problem: "I need a way to take orders faster for hurried students when they can’t wait on a queue". 
 - Alternative: "I take the fast orders through a window; I must add it to the main queue of orders and deliver the fast one".
 - Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and don’t affect the other clients".
 
-### PAS 6
--Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
+### PAS 8
+- Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
 
--Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
+- Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
 
--Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
+- Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
-### PAS 7
-Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
-
-Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media. 
-
-Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
+### PAS 9
+- Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
+- Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media. 
+- Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
 
 
 ## Context Canvas
@@ -376,9 +374,7 @@ Solution: Develop a dedicated mobile application exclusively listing vegetarian-
 - Does the GPS works in offline mode?
 - How often does the user pay with QR payment method?
 - Do the offers have more orders than normal products? 
-
-
-Luis Felipe Dussán 
+ 
 ## Type 4:
  Which are the most visited restaurants per category in the app?
 
