@@ -300,13 +300,16 @@ Felipe doesn't bring home made food, he eats near campus almost everyday, he onl
 - Alternatives: 
 He walks all the campus hills and mountains searching for new restaurants he could enjoy
 - Solution: 
-An app which which displays all the restaurants available near campus 
+An app which centralizes all the restaurants available near campus ,displaying  prices and menu . 
 
 ### PAS 2 
 - Problem:
 Juanita wants to eat near campus, but she is vegan . Is very difficult for her to eat in any restaurant so she feels frustrated for not knowing which restaurants are vegan or not.
-- Alternatives:  She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
-- Solution: An app which includes details about the variety and quality of vegan dishes or restaurants available near campus.
+- Alternatives: 
+i. Juanita spends time researching each restaurant individually to determine if they offer vegan options.
+ii. She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
+iii. Juanita brings her own food from home, limiting her dining choices and missing out on the social aspect of eating out.
+- Solution: An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
 
 Juan Antonio Galdo
 
@@ -340,40 +343,25 @@ Leonidas Villamil
 - Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and don’t affect the other clients".
 
 ### PAS 8
-- Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
-- Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
-- Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
-### PAS 9
-- Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
-- Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media. 
-- Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
+- "I from other country and therefor I don’t know any restaurants near the campus, so I need a way to get information about restaurants". 
+- "I could ask for recommendations to my friends and partners. I could go around seeking for a restaurant I find attractive". 
+- "An app that recommends restaurants near the user location, by filtering through categories". 
 
 
 ## Context Canvas
 
 ## Type of questions
-
 ## Type 1:
-- What is the version of iOS that out product works?
-
+What is the version of iOS that out product works?
 ## Type 2: 
-- How many clicks does the user do in the app to order a product?
-- What is the most common payment method?
-- What are the prefered features of the app?
-- Which sections do the users spend most of the time in the app?
-- How long does it take to a user to make an order?
+How many clicks does the user do in the app in order to order a product?
 
-## Type 3:
-- How often does the user apply for the recommendation?
-- Does the GPS works in offline mode?
-- How often does the user pay with QR payment method?
-- Do the offers have more orders than normal products? 
- 
+Luis Felipe Dussán 
 ## Type 4:
-- Which are the most visited restaurants per category in the app?
+ Which are the most visited restaurants per category in the app?
 
 ## Type *:
-- What are the user's buying patterns with the recommendations we show them?
+What are the user's buying patterns with the recommendations we show them?
 
 ## VD Map
