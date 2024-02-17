@@ -348,6 +348,20 @@ Leonidas Villamil
 - "I could ask for recommendations to my friends and partners. I could go around seeking for a restaurant I find attractive". 
 - "An app that recommends restaurants near the user location, by filtering through categories". 
 
+### PAS 9
+-Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
+
+-Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
+
+-Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
+
+### PAS 10
+-Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
+
+-Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media.
+
+.Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
+
 
 ## Context Canvas
 
