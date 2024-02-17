@@ -373,7 +373,7 @@ Juan Rodriguez
 ## Type 2: 
 - How many clicks does the user do in the app in order to order a product?
 - Which is the favorite payment method in the app?
-- How acurrate is the measurment made by the location sensor?
+- Given an initial location of the user, how far is the restuarant selected?
 - Which features does the user spent more time in the app?
 
 
