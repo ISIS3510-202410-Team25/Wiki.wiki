@@ -292,6 +292,8 @@ We prioritize our users and their experience. Our proposal involves creating an 
 
 ## Problems-Alternative-Solutions (PAS)
 
+The PAS framework serves as a crucial methodology for ensuring effective problem-solving and decision-making throughout the development lifecycle. By clearly defining the problem at hand, the team can understand user needs, technical challenges, and market demands more comprehensively. 
+
 Luis Felipe Dussán 
 
 ### PAS 1 
@@ -366,6 +368,9 @@ Juan Rodriguez
 ![context-canvas](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/d3f869ea-ef7a-4eb3-874c-460fb7e5deae)
 
 ## Business questions
+
+In the mobile app development process, leveraging business questions is essential for understanding and optimizing the dynamics of the mobile ecosystem. By asking pertinent business questions, the team can discern the most viable features to integrate, ascertain the optimal platforms for deployment, and refine monetization strategies. In essence, integrating business questions into the development process enhances the app's competitiveness and its resonance within the mobile ecosystem.
+
 ## Type 1:
 
 - What is the app feature where the app constantly crashes?
