@@ -383,7 +383,6 @@ Juan Rodriguez
 - How many orders the recommened restaurants get in a day?
 - Given a category, how many restaurants are browsed before selecting one for ordering?
 
-Luis Felipe Dussán 
 ## Type 4:
 - What are the geographical locations where many students converge on lunch time?
 
