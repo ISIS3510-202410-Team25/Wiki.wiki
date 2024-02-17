@@ -368,26 +368,26 @@ Juan Rodriguez
 ## Type of questions
 ## Type 1:
 
-What is the app feature where the app constantly crashes?
+- What is the app feature where the app constantly crashes?
 
 ## Type 2: 
-How many clicks does the user do in the app in order to order a product?
-Which is the favorite payment method in the app?
-How acurrate is the measurment made by the location sensor?
-Which features does the user spent more time in the app?
+- How many clicks does the user do in the app in order to order a product?
+- Which is the favorite payment method in the app?
+- How acurrate is the measurment made by the location sensor?
+- Which features does the user spent more time in the app?
 
 
 ## Type 3:
 
-Which filters are usually selected together regarding their preferences?
-How many orders the recommened restaurants get in a day?
-Given a category, how many restaurants are browsed before selecting one for ordering?
+- Which filters are usually selected together regarding their preferences?
+- How many orders the recommened restaurants get in a day?
+- Given a category, how many restaurants are browsed before selecting one for ordering?
 
 Luis Felipe Dussán 
 ## Type 4:
-What are the geographical locations where many students converge on lunch time?
+- What are the geographical locations where many students converge on lunch time?
 
 ## Type *:
-What are the user's buying patterns with the recommendations we show them?
+- What are the user's buying patterns with the recommendations we show them?
 
 ## VD Map
