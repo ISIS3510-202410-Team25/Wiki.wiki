@@ -365,7 +365,7 @@ Juan Rodriguez
 
 ![context-canvas](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/d3f869ea-ef7a-4eb3-874c-460fb7e5deae)
 
-## Type of questions
+## Business questions
 ## Type 1:
 
 - What is the app feature where the app constantly crashes?
