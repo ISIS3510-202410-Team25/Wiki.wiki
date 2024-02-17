@@ -283,45 +283,45 @@ The app will allow several features including but not limited to:
 # MS4
 
 ## Description of the problem
-We select the problem of the gastronomy offer in the university because we think it happens every single day when students can't decide where to eat, they lack information about recommendation and they can't find healthy food easily. Also, they have problems with waiting line in the restaurants.
+We selected the problem of the gastronomic offer in the university because we think it happens every single day when students can't decide where to eat, they lack information about recommendation, and they can't find food offers that adhere to their need or likes easily. Also, they have problems with queuing in the restaurants.
 
 **Proposed solution**
-We prioritize our users and their experience. Our proposal involves creating an application with various features designed to provide users with comprehensive information about nearby restaurants and facilitate food ordering. Our goal is to empower students by offering a seamless and enjoyable food ordering experience
+Our proposal prioritizes our users and their experience by creating an application with various features designed to provide users with comprehensive information about nearby restaurants and facilitate food ordering. Our goal is to empower students by offering a seamless and enjoyable food ordering experience.
 
 ## Analytic Persona
 
-This diagram represents personas within the context of analytics. In the realm of data analytics, creating personas for different types of users helps in understanding their needs, behaviors, and preferences when interacting with analytics tools or systems. So this tool will be fundamental for the team's research of finding new features that can satisfy the user needs. 
+This diagram represents personas within the context of analytics. In the realm of data analytics, creating personas for different types of users helps to understand their needs, behaviours, and preferences when interacting with analytics tools or systems. This tool will be fundamental for the team's research finding new features that can satisfy the user needs. 
 
 ![WhatsApp Image 2024-02-16 at 9 42 49 PM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/91d4e6b5-7180-4733-b072-3adc98c04064)
 
 ## Problems-Alternative-Solutions (PAS)
 
-The PAS framework serves as a crucial methodology for ensuring effective problem-solving and decision-making throughout the development lifecycle. By clearly defining the problem at hand, the team can understand user needs, technical challenges, and market demands more comprehensively. 
+The PAS framework serves as a crucial methodology ensuring effective problem-solving and decision-making throughout the development lifecycle. By clearly defining the problem at hand, the team can understand user needs, technical challenges, and market demands more comprehensively. 
 
 
 
 ### PAS 1 
 - Problem:
-Felipe doesn't bring home made food, he eats near campus almost everyday, he only knows a few places to eat and is tired of eating the same food every week.
+Felipe doesn't bring home-made food, he eats near the campus almost everyday, he only knows a few places to eat and is tired of eating the same food every week.
 - Alternatives: 
-He walks all the campus hills and mountains searching for new restaurants he could enjoy
+He walks around the campus searching for new restaurants he could enjoy.
 - Solution: 
-An app which centralizes all the restaurants available near campus ,displaying  prices and menu . 
+An app which centralizes all the restaurants available near campus, displaying prices and menu. 
 
 ### PAS 2 
 - Problem:
-Juanita wants to eat near campus, but she is vegan . Is very difficult for her to eat in any restaurant so she feels frustrated for not knowing which restaurants are vegan or not.
+Juanita wants to eat near campus, but she is vegan. It's very difficult for her to eat in any restaurant, so she feels frustrated not knowing which restaurants are vegan or not.
 - Alternatives: 
 i. Juanita spends time researching each restaurant individually to determine if they offer vegan options.
-ii. She relies on word of mouth from other vegans on campus to discover vegan-friendly places.
-iii. Juanita brings her own food from home, limiting her dining choices and missing out on the social aspect of eating out.
-- Solution: An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
+ii. She relies on recomendations from other vegans on campus to discover vegan-friendly places.
+iii. Juanita brings her own food from home, limiting her choices and missing out on the social aspect of eating out.
+- Solution: An app which displays restaurants near campus that offer vegan options, and that also includes details about the variety and quality of vegan dishes available. Other vegan users like Juanita, can leave their reviews on the restaurants and the vegan dishes.
 
 
 
 ### PAS 3
-- Problem: Pedro lacks information about new restaurant, he always go to the same place almost every time.
-- Alternative: He looks for new restaurant in Instagram.
+- Problem: Pedro lacks information about new restaurant, he always goes to the same place almost every time.
+- Alternative: He looks for new restaurant on Instagram.
 - Solution: Provide a better view of new restaurants in the app.
 
 ### PAS 4
@@ -330,45 +330,50 @@ iii. Juanita brings her own food from home, limiting her dining choices and miss
 - Solution: Provide Maria with a better way to order food through the app.
 
 
-
 ### PAS 5
-- Problem: Maria doesn´t have a break time between classes, so she can not go to a restaurant an order.
-- Alternative: She brings her own food or keep hungry until all her classes finishes.
-- Solution: Provide an option to order food through the app so she can just pass by the restaurant and pick up the food.
+- Problem: Maria doesn't have a break between classes, so she can not go to a restaurant and order.
+- Alternative: She brings her own food or stay hungry until all of her classes finish.
+- Solution: Provide an option to order food through the app and pick up the food once it's ready to eat.
 
 ### PAS 6
-- Problem: Alexa doesn´t have enough money to buy lunch around the university
-- Alternative: She brings her own food or she buys something cheap/small so she would not starve.
-- Solution: Show in the app some special offers or happy hours that the different restaurants provide so she can affor something to have lunch for a better price.
+- Problem: Alexa doesn't have enough money to buy lunch around the university.
+- Alternative: She brings her own food or she buys something cheap/small.
+- Solution: Show in the app some special offers or happy hours that the different restaurants provide so she can get affordable lunch.
  
-
-
 ### PAS 7
-- Problem: "I need a way to take orders faster for hurried students when they can’t wait on a queue". 
-- Alternative: "I take the fast orders through a window; I must add it to the main queue of orders and deliver the fast one".
-- Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and don’t affect the other clients".
+- Problem: "I need a way to take orders faster for students in a hurry that can't wait on a queue". 
+- Alternative: "I take the fast orders through a window; I must add it to the main queue of orders and deliver the faster ones first".
+- Solution: "An app that allows the barista to get fast orders in advance. This would allow the barista to deliver the orders in time and not affect the other clients".
 
 ### PAS 8
 
-- "I from other country and therefor I don’t know any restaurants near the campus, so I need a way to get information about restaurants". 
-- "I could ask for recommendations to my friends and partners. I could go around seeking for a restaurant I find attractive". 
-- "An app that recommends restaurants near the user location, by filtering through categories". 
-
+- Problem: "I'm from other country and therefore I don't know any restaurants near the campus, so I need a way to get information about restaurants".
+- Alternative: "I could ask for recommendations to my friends and partners. I could go around seeking for a restaurant I find attractive". 
+- Solution: "An app that recommends restaurants near the user's location, and filtering by categories". 
 
 ### PAS 9
-- Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
+- Problem: Camile, an exchange student, faces difficulty finding nearby lunch options near the university.
 - Alternative: Camile can rely on her classmates for recommendations and join them for lunch at places they frequent.
 - Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
 ### PAS 10
 - Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
 - Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media.
-- Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes' campus, providing detailed information on their menus, daily specials, and variety.
+- Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes's campus, providing detailed information on their menus, daily specials, and variety.
 
+### PAS 11
+- Problem: "Peak hours make getting food from good restaurants very tedious and time-consuming."
+- Alternative: "Go to these restaurants earlier or later than usual."
+- Solution: "Provide a queuing service in the app to lower the demand of tables in the restaurants"
+
+### PAS 12
+- Problem: "Students tend to go to the same place to eat since they feel comfortable with the place they eat at"
+- Alternative: "Ask around with other classmates on recommendations similar to the places they currently frequent"
+- Solution: "Allow the app to filter restaurants according to the student's needs, likes or desires regarding food and time constraints."
 
 ## Context Canvas
 
-The context canvas help the team to understand the context in which these Personas will use the app, as it is more specific and provides more information than the clasic system context diagram is perfect for our mobile app. This diagram is organized in three columns, that describe aspects related to the personas, the app, and the backend services required by the app.
+The context canvas help the team understand the context in which these Personas will use the app, as it is more specific and provides more information than the classic system context diagram is perfect for our mobile app. This diagram is organized in three columns, that describe aspects related to the personas, the app, and the backend services required by the app.
 
 ![context-canvas](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/d3f869ea-ef7a-4eb3-874c-460fb7e5deae)
 
@@ -379,18 +384,19 @@ Leveraging business questions is essential for understanding and optimizing the 
 ## Type 1:
 
 - What is the app feature where the app constantly crashes?
+- What is the average number of concurrent users?
 
 ## Type 2: 
 - How many clicks does the user do in the app in order to order a product?
-- Which is the favorite payment method in the app?
-- Given an initial location of the user, how far is the restuarant selected?
-- Which features does the user spent more time in the app?
+- Which is the favourite payment method in the app?
+- Given an initial location of the user, how far is the restaurant selected?
+- Which features did the user spend more time in the app?
 
 
 ## Type 3:
 
 - Which filters are usually selected together regarding their preferences?
-- How many orders the recommened restaurants get in a day?
+- How many orders do the recommended restaurants get in a day?
 - Given a category, how many restaurants are browsed before selecting one for ordering?
 
 ## Type 4:
@@ -400,6 +406,6 @@ Leveraging business questions is essential for understanding and optimizing the 
 - What are the user's buying patterns with the recommendations we show them?
 
 ## VD Map
-The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be excecuted by the user within the app.
+The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
 
 ![VDMap](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/0cf5357a-e2ad-4afe-a323-1a1f9ed11431)
