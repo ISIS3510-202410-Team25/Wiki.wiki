@@ -369,7 +369,7 @@ Juan Rodriguez
 
 ## Business questions
 
-In the mobile app development process, leveraging business questions is essential for understanding and optimizing the dynamics of the mobile ecosystem. By asking pertinent business questions, the team can discern the most viable features to integrate, ascertain the optimal platforms for deployment, and refine monetization strategies. In essence, integrating business questions into the development process enhances the app's competitiveness and its resonance within the mobile ecosystem.
+Leveraging business questions is essential for understanding and optimizing the dynamics of the mobile ecosystem. By asking pertinent business questions, the team can discern the most viable features to integrate, ascertain the optimal platforms for deployment, and refine monetization strategies. In essence, integrating business questions into the development process enhances the app's competitiveness and its resonance within the mobile ecosystem.
 
 ## Type 1:
 
