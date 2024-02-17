@@ -294,7 +294,7 @@ We prioritize our users and their experience. Our proposal involves creating an 
 
 The PAS framework serves as a crucial methodology for ensuring effective problem-solving and decision-making throughout the development lifecycle. By clearly defining the problem at hand, the team can understand user needs, technical challenges, and market demands more comprehensively. 
 
-Luis Felipe Dussán 
+
 
 ### PAS 1 
 - Problem:
@@ -313,7 +313,7 @@ ii. She relies on word of mouth from other vegans on campus to discover vegan-fr
 iii. Juanita brings her own food from home, limiting her dining choices and missing out on the social aspect of eating out.
 - Solution: An app which displays restaurants near campus that offer vegan options, also includes details about the variety and quality of vegan dishes available. Other vegan users like juanita, can leave their review on the restaurant and the vegan dishes
 
-Juan Antonio Galdo
+
 
 ### PAS 3
 - Problem: Pedro lacks information about new restaurant, he always go to the same place almost every time.
@@ -325,7 +325,7 @@ Juan Antonio Galdo
 - Alternative: She goes for lunch early.
 - Solution: Provide Maria with a better way to order food through the app.
 
-Santiago Díaz
+
 
 ### PAS 5
 - Problem: Maria doesn´t have a break time between classes, so she can not go to a restaurant an order.
@@ -337,7 +337,7 @@ Santiago Díaz
 - Alternative: She brings her own food or she buys something cheap/small so she would not starve.
 - Solution: Show in the app some special offers or happy hours that the different restaurants provide so she can affor something to have lunch for a better price.
  
-Leonidas Villamil
+
 
 ### PAS 7
 - Problem: "I need a way to take orders faster for hurried students when they can’t wait on a queue". 
@@ -350,7 +350,6 @@ Leonidas Villamil
 - "I could ask for recommendations to my friends and partners. I could go around seeking for a restaurant I find attractive". 
 - "An app that recommends restaurants near the user location, by filtering through categories". 
 
-Juan Rodriguez
 
 ### PAS 9
 - Problem: Camile, an exchange student, faces difficulty in finding nearby lunch options near the university.
