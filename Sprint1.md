@@ -409,3 +409,7 @@ Leveraging business questions is essential for understanding and optimizing the 
 The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
 
 ![VDMap](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/0cf5357a-e2ad-4afe-a323-1a1f9ed11431)
+
+# FUNCTIONAL SCENARIOS
+
+# QUALITY SCENARIOS
