@@ -413,3 +413,11 @@ The visualization-data map involves the presentation of the app data using aggre
 # FUNCTIONAL SCENARIOS
 
 # QUALITY SCENARIOS
+
+Luis Felipe Dussán 
+
+
+<img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 00 27 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/95de9080-62c3-4c84-80f5-4a83fdfd2d4b">
+
+<img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 01 13 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/76ee6d89-87c3-4327-89a1-337772ac4786">
+
