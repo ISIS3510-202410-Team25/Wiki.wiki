@@ -432,6 +432,8 @@ Luis Felipe Dussán
 |Changes in the context ||
 |System reaction||
 
+Leonidas
+
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name |Low Luminosity Environment for App Usage|
