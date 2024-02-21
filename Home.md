@@ -20,3 +20,4 @@ Problem 2:
 * * [MS2](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms2)
 * * [MS3](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms3)
 * * [MS4](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms4)
+* * [Final Deliverable](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-1-Deliverable)
