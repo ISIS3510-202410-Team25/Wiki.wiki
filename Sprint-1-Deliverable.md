@@ -133,6 +133,16 @@ The visualization-data map involves the presentation of the app data using aggre
 
 # Functional Scenarios
 
+- As a student user, I want to quickly find nearby dining options around the university campus so that I can grab a bite to eat between classes without wasting time. Therefore, I open the app, which automatically detects my location using GPS and displays nearby dining options within a predefined radius.
+
+- As a vegetarian student, I rely on the campus gastronomy app to discover nearby restaurants offering vegetarian options. With the app's filter feature, I can easily refine my search to display only vegetarian-friendly eateries.
+
+- As a restaurant manager, I want to know what my clients say about my restaurant. Thus, I open the app, search for my restaurant, and review the feedback provided by customers.
+
+- As a restaurant manager, I want to add a new product to the restaurant menu. Therefore, I log in as a restaurant user, navigate to my restaurant menu, click on the "add a new product" option, and fill out the form with my product information.
+
+- As a student user, I want to know how good a restaurant is. Thus, I open the app, select the restaurant, and read its reviews and score.
+
 # Quality Scenarios
 
 
