@@ -436,6 +436,14 @@ Luis Felipe Dussán
 | --------- | ------------------------- |
 |Scenario name |Low Luminosity Environment for App Usage|
 |Quality attributes| Accessibility, Usability|
-|App status and context | The user launches the delivery app in a low luminosity environment, such as a dimly lit room or outdoor area at night|
+|App status and context | The user launches the app in a low luminosity environment, such as a dimly lit room or outdoor area at night|
 |Changes in the context| The user experiences difficulty in reading text, identifying buttons, or navigating the app due to low luminosity conditions|
 |System reaction | The app detects the low luminosity environment and adjusts its display settings to enhance visibility and readability for users with varying levels of visual acuity. It offers a high-contrast display mode or a dark theme option to reduce eye strain and improve readability in low light conditions|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario| Sudden Loss of Internet Connectivity|
+|Quality attributes| Eventual Connectivity, Resilience, Usability|
+|App status and context| The user is in the middle of placing an order using the delivery app near the university campus.|
+|Changes in the context| The user's device unexpectedly loses internet connectivity due to network fluctuations or signal interference|
+|System reaction | The app detects the loss of internet connectivity and displays a friendly and informative message informing the user about the issue. It employs offline caching techniques to store critical data locally and allows the user to continue browsing restaurants or reviewing previous orders offline|
