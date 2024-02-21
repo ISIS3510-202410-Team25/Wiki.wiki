@@ -475,3 +475,11 @@ Juan Esteban
 |App status and context| The app is currently displaying nearby gastronomic options around the university campus. |
 |Changes in the context | A foreign student, who does not speak Spanish, tries to utilize the application to explore gastronomic options around the university campus.|
 |System reaction|The application presents a language selection menu upon startup or during the initial setup process. This menu allows the foreign student to choose their preferred language from a list of supported options|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name| User Authentication Failure |
+|Quality attributes|Security, Usability|
+|App status and context| The user attempts to log in to the app using their credentials to access |
+|Changes in the context | The user encounters authentication failure due to various reasons such as entering incorrect credentials|
+|System reaction|The app offers convenient account recovery options such as password reset|
