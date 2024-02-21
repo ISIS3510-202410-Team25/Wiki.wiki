@@ -449,3 +449,20 @@ Leonidas
 |App status and context| The user is in the middle of placing an order using the delivery app near the university campus.|
 |Changes in the context| The user's device unexpectedly loses internet connectivity due to network fluctuations or signal interference|
 |System reaction | The app detects the loss of internet connectivity and displays a friendly and informative message informing the user about the issue. It employs offline caching techniques to store critical data locally and allows the user to continue browsing restaurants or reviewing previous orders offline|
+
+Santiago 
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario| Low Memory Conditions|
+|Quality attributes| Performance, Resilience|
+|App status and context| The user is actively using the app on their smartphone.|
+|Changes in the context| The phone starts running out of memory due to other background processes or apps.|
+|System reaction | The application should intelligently manage memory usage, potentially by releasing resources or optimizing image loading. If memory gets critically low, the app might prompt the user to close other applications or free up space.|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario| High Server Load|
+|Quality attributes| Performance, Scalability|
+|App status and context| The user is actively using the app during peak hours.|
+|Changes in the context| There's a lot of data being pushed to the server, potentially due to high traffic.|
+|System reaction | The application should handle the increased server load, focusing on minimal impact on user experience. This may involve load balancing, optimized database queries, and efficient caching strategies.|
