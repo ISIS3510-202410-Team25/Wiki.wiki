@@ -424,7 +424,7 @@ Luis Felipe Dussán
 <img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 01 13 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/76ee6d89-87c3-4327-89a1-337772ac4786">
 
 
-| Elemento | Descripción |
+| Element | Description|
 | --------- | ------------------------- |
 |Scenario name||
 |Quality attributes||
