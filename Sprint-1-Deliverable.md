@@ -2,11 +2,7 @@
 
 # Quality Scenarios
 
-Luis Felipe Dussán 
 
-<img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 00 27 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/95de9080-62c3-4c84-80f5-4a83fdfd2d4b">
-
-<img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 01 13 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/76ee6d89-87c3-4327-89a1-337772ac4786">
 
 (Template)
 | Element | Description|
@@ -16,6 +12,24 @@ Luis Felipe Dussán
 |App status and context||
 |Changes in the context ||
 |System reaction||
+
+Luis Felipe Dussán 
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name |Slow Network Response|
+|Quality attributes| Responsiveness, Usability|
+|App status and context | The app is in its usual state, running smooothly, providing a visually appealing and responsive user interface.|
+|Changes in the context| The phone notify the user that it has a slow netowork, the user attempts to interact with the app by browsing through restaurant options.|
+|System reaction | The app detects the slow network response and adjusts its behavior. The app provides feedback on the loading progress and may implement asynchronous loading of restaurant data, enhancing usability despite network challenges.|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario| Event Traffic Surge|
+|Quality attributes| Scalability, Resilience|
+|App status and context| The app is running smoothly during regular usage. It´s 11 am no one is having lunch at that time|
+|Changes in the context| It´s 12 pm. The number of concurrent users sharply increases, and the server load rises significantly since its peak time|
+|System reaction | The app's server detects the increased load and dynamically scales resources. Load balancing ensures that all users experience responsive performance.|
 
 Leonidas
 
