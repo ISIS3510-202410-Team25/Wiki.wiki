@@ -224,6 +224,9 @@ Activies we've done in the brainstorming process were:
 * We use [Mural](https://www.mural.co/) for brainstorming and collaborating with each other.
 * We shared the link of Mural on our WhatsApp group.
 
+![BrainStorming](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/7fdc0db0-aa47-4ff3-add5-c069d86caf1d)
+
+
 ## Decision process
 
 In this process, we emphasize focusing on the problem statement. We reviewed our ideas from the brainstorming process and then proceeded with the following activities:
@@ -234,6 +237,8 @@ In this process, we emphasize focusing on the problem statement. We reviewed our
 * Consolidate the ideas into impactful solutions that effectively address the students' problem statement.
 
 For the decision-making process, we utilized a technique where each member of the group was equipped with a voting bag to endorse their preferred ideas from the brainstorming session. This method allowed us to converge on four key ideas that would aid in defining our application.
+
+![dProcess](https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/9073b9ef-303f-4c78-aa34-8984b1d57eb8)
 
 ## Empathy maps
 
