@@ -466,3 +466,12 @@ Santiago
 |App status and context| The user is actively using the app during peak hours.|
 |Changes in the context| There's a lot of data being pushed to the server, potentially due to high traffic.|
 |System reaction | The application should handle the increased server load, focusing on minimal impact on user experience. This may involve load balancing, optimized database queries, and efficient caching strategies.|
+
+Juan Esteban
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name| Foreign Student's Language Barrier|
+|Quality attributes| Accessibility, Internationalization, Usability|
+|App status and context| The app is currently displaying nearby gastronomic options around the university campus. |
+|Changes in the context | A foreign student, who does not speak Spanish, tries to utilize the application to explore gastronomic options around the university campus.|
+|System reaction|The application presents a language selection menu upon startup or during the initial setup process. This menu allows the foreign student to choose their preferred language from a list of supported options|
