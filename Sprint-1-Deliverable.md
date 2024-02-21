@@ -147,7 +147,7 @@ The visualization-data map involves the presentation of the app data using aggre
 
 - As a student user , I want to redeem a coupon. Thus , I open the app , view the displayed coupon offers , select the one y want to redeem, click redeem,  and with this action obtain the coupon code. 
 
-- As a student user, I want to discover nearby restaurants on the app depending on my location.I open the app,  click on the  the restaurant locator feature and the app displays options near my location. 
+- As a student reviewer, I want to share my dining experiences . I open the app, search the restaurant , click on make a review and fill out the text box with my review, the app saves it and publish it . 
 
 # Quality Scenarios
 
