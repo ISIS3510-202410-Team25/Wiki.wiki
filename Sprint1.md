@@ -428,4 +428,7 @@ Luis Felipe Dussán
 | --------- | ------------------------- |
 |Scenario name||
 |Quality attributes||
+|App status and context||
+|Changes in the context ||
+|System reaction||
 
