@@ -423,7 +423,7 @@ Luis Felipe Dussán
 
 <img width="1593" alt="Captura de Pantalla 2024-02-20 a la(s) 11 01 13 a m" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/78167781/76ee6d89-87c3-4327-89a1-337772ac4786">
 
-
+(Template)
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name||
@@ -432,3 +432,10 @@ Luis Felipe Dussán
 |Changes in the context ||
 |System reaction||
 
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name |Low Luminosity Environment for App Usage|
+|Quality attributes| Accessibility, Usability|
+|App status and context | The user launches the delivery app in a low luminosity environment, such as a dimly lit room or outdoor area at night|
+|Changes in the context| The user experiences difficulty in reading text, identifying buttons, or navigating the app due to low luminosity conditions|
+|System reaction | The app detects the low luminosity environment and adjusts its display settings to enhance visibility and readability for users with varying levels of visual acuity. It offers a high-contrast display mode or a dark theme option to reduce eye strain and improve readability in low light conditions|
