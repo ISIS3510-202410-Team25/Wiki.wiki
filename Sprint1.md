@@ -410,9 +410,11 @@ The visualization-data map involves the presentation of the app data using aggre
 
 ![VDMap](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/0cf5357a-e2ad-4afe-a323-1a1f9ed11431)
 
-# FUNCTIONAL SCENARIOS
+# Sprint 1 final delivery
 
-# QUALITY SCENARIOS
+## FUNCTIONAL SCENARIOS
+
+## QUALITY SCENARIOS
 
 Luis Felipe Dussán 
 
