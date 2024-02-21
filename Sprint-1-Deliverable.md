@@ -145,6 +145,8 @@ The visualization-data map involves the presentation of the app data using aggre
 
 - As a student user, I want to purchase a product. Therefore, I open the app, log in, select the desired product and quantity, choose my payment method, and proceed. I will then be redirected to a payment carousel where I can complete the transaction. Finally, I will receive a bill for my purchase.
 
+- As a student user , I want to redeem a coupon. Thus , I open the app , view the displayed coupon offers , select the one y want to redeem, click redeem,  and with this action obtain the coupon code. 
+
 # Quality Scenarios
 
 
