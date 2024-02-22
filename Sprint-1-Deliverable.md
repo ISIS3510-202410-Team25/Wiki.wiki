@@ -149,13 +149,13 @@ The visualization-data map involves the presentation of the app data using aggre
 
 - As a student reviewer, I want to share my dining experiences . I open the app, search the restaurant , click on make a review and fill out the text box with my review, the app saves it and publish it . 
 
-- As a user, I want to use the app. If it is the first time i will register with my email. If it is not the first time the I will log in . Then I will be able to acess all the features of the app
+- As a user, I want to use the app. If it is the first time I will register with my email. If it is not the first time the I will log in . Then I will be able to acess all the features of the app
 
 - As a restaurant manager, I want to add a new offer to the restaurant menu. Therefore, I log in as a restaurant user, navigate to my restaurant menu, click on the "add a new offer" option, choose in which product i want to make the disccount and fill out the form with the offer information.
 
-- 
+- As a student, I want to save my favorite offers for future reference, so I open the app, browse through the list of offers and select the option to save my bookmark favorite offer. The app saved the offer allowing the student to easily access them later.
 
--
+- As a student, I want to be notified when new offers become available near the university, then I enable notifications within the app settings. The app will automatically send notification to the user when appears a new offer of a restaurant.
 
 # Quality Scenarios
 
