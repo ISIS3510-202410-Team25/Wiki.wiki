@@ -169,7 +169,37 @@ The visualization-data map involves the presentation of the app data using aggre
 |Changes in the context ||
 |System reaction||
 
-Luis Felipe Dussán 
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name|Payment Processing Failure|
+|Quality attributes|Reliability, Availability, Performance|
+|App status and context|During peak hours, when users attempt to complete their orders and proceed to payment, the app's payment gateway becomes unavailable due to high traffic|
+|Changes in the context |The app experiences a surge in sudden increase activity, leading to increased load on the payment gateway. Concurrent transactions overwhelm the gateway, causing it to become slow in processing payments|
+|System reaction|The app displays an error message informing users that the payment gateway is currently unavailable and advises them to try again later|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name|Inventory Management Error|
+|Quality attributes|Accuracy, Reliability, Availability|
+|App status and context|Users browse the app's menu and select items to order. However, due to a failure in the inventory management system, the app fails to reflect the real-time availability of items in stock|
+|Changes in the context |Inventory data stored in the app's database becomes out of sync with the actual inventory levels in the store or warehouse|
+|System reaction|The app displays a message indicating that the selected item is currently unavailable and suggests alternative options to the user. It also notifies the store manager to investigate and resolve the inventory sync issue|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name|Location Services Error|
+|Quality attributes|Accuracy, Reliability, Usability|
+|App status and context|Users rely on the app's GPS location feature to determine their current location and find nearby restaurants for pickup. However, the app provides inaccurate location data, leading to incorrect location of the restaurants|
+|Changes in the context |The app may experience difficulties in obtaining accurate GPS signals due to factors such as poor satellite coverage, signal interference, or errors in location detection algorithms|
+|System reaction|The app prompts users to manually enter their location from a list of nearby landmarks|
+
+| Element | Description|
+| --------- | ------------------------- |
+|Scenario name|Notification Error|
+|Quality attributes|Reliability, Timeliness, Interactivity|
+|App status and context|Users do not receive push notifications from the app, or they receive duplicate notifications, notifications at inappropriate times, or notifications with incorrect content|
+|Changes in the context |The app's push notification service experiences technical issues, such as server downtime|
+|System reaction|The app displays an error message indicating the notification malfunction and advises users to check their notification settings|
 
 | Element | Description|
 | --------- | ------------------------- |
@@ -187,8 +217,6 @@ Luis Felipe Dussán
 |Changes in the context| It´s 12 pm. The number of concurrent users sharply increases, and the server load rises significantly since its peak time|
 |System reaction | The app's server detects the increased load and dynamically scales resources. Load balancing ensures that all users experience responsive performance.|
 
-Leonidas
-
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name |Low Luminosity Environment for App Usage|
@@ -205,7 +233,6 @@ Leonidas
 |Changes in the context| The user's device unexpectedly loses internet connectivity due to network fluctuations or signal interference|
 |System reaction | The app detects the loss of internet connectivity and displays a friendly and informative message informing the user about the issue. It employs offline caching techniques to store critical data locally and allows the user to continue browsing restaurants or reviewing previous orders offline|
 
-Santiago 
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario| Low Memory Conditions|
@@ -222,7 +249,6 @@ Santiago
 |Changes in the context| There's a lot of data being pushed to the server, potentially due to high traffic.|
 |System reaction | The application should handle the increased server load, focusing on minimal impact on user experience. This may involve load balancing, optimized database queries, and efficient caching strategies.|
 
-Juan Esteban
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name| Foreign Student's Language Barrier|
