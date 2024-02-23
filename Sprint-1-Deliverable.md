@@ -108,7 +108,9 @@ This diagram represents personas within the context of analytics. In the realm o
 **Type 1:**
 
 - What is the app feature where the app constantly crashes?
+This question directly relates to crashes and stability issues. There is a specific feature within the app that might be causing crashes. We ask it to know which are this crash or crashes in the app. The answer to that questions is giving us this specific response related to crashes .
 - What are the most commonly used device models and operating system versions among app users? (check before sending)
+This question is related to device-related statistics. For us is important to know  the most commonly used devices and operating system versions among users.
 
 **Type 2:**
 - How many clicks does the user do in the app in order to order a product?
