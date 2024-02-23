@@ -65,9 +65,9 @@ iii. Juanita brings her own food from home, limiting her choices and missing out
 - Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
 **PAS 10**
-- Problem: Juanes, who adheres to a vegetarian diet, struggles to find suitable food options near his campus.
-- Alternative: Explore local eateries' vegetarian offerings through traditional means like asking around or searching on social media.
-- Solution: Develop a dedicated mobile application exclusively listing vegetarian-friendly restaurants and cafes near Juanes's campus, providing detailed information on their menus, daily specials, and variety.
+Problem: Diego often forgets to bring cash to pay at smaller local food places.
+Alternative: Diego borrows money from friends or goes to ATMs before deciding to eat out.
+Solution: Implement a digital payment feature in the app, enabling users to pay for their meals using various online payment methods, eliminating the need for cash transactions.
 
 **PAS 11**
 - Problem: "Peak hours make getting food from good restaurants very tedious and time-consuming."
