@@ -108,25 +108,41 @@ This diagram represents personas within the context of analytics. In the realm o
 **Type 1:**
 
 - What is the app feature where the app constantly crashes?
+
 This question directly relates to crashes and stability issues. There is a specific feature within the app that might be causing crashes. We ask it to know which are this crash or crashes in the app. The answer to that questions is giving us this specific response related to crashes .
+
 - What are the most commonly used device models and operating system versions among app users? (check before sending)
+
 This question is related to device-related statistics. For us is important to know  the most commonly used devices and operating system versions among users.
 
 **Type 2:**
 - How many clicks does the user do in the app in order to order a product?
+
 This question gives us the efficiency and ease of use. A lower number of clicks to complete a task, such as ordering a product or redeeming a coupon, indicates a more user-friendly process. If there's a large amount of clicks, we must improve the user experience. 
 - Which is the favourite payment method in the app?
- Offering a variety of payment options and prioritizing the most popular ones enhances convenience for users. 
+
+Offering a variety of payment options and prioritizing the most popular ones enhances convenience for users. 
+
 - Given an initial location of the user, how far is the restaurant selected?
+
 This contributes to a positive user experience by reducing uncertainties and enhancing the overall convenience of using the app. If it is too far and because of this reason the user feels frustrated, we need to improve this aspect. 
+
 - Which features did the user spend more time in the app?
 This insight allows for more targeted improvements and enhancements, making the app more engaging and satisfying for users. 
 
 **Type 3:**
 
 - Which filters are usually selected together regarding their preferences?
+
+Understanding which filters are commonly selected together provides insights into user expectations and how they navigate the app. If we don't see a correlation on some filters , we might consider deleting them . 
+
 - How many orders do the recommended restaurants get in a day?
+
+This data can influence decisions about refining the recommendation system or adjusting the visibility of recommended restaurants to enhance user engagement and drive more orders.
+
 - Given a category, how many restaurants are browsed before selecting one for ordering?
+
+This information can guide us to decisions about how to present restaurant options, we can consider the design of the user interface with another point of view,  prompting the addition of features that make the browsing experience more efficient. 
 
 **Type 4:**
 - What are the geographical locations where many students converge on lunch time?
