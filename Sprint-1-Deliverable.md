@@ -103,69 +103,68 @@ This diagram represents personas within the context of analytics. In the realm o
 
 ![WhatsApp Image 2024-02-16 at 9 42 49 PM](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/91d4e6b5-7180-4733-b072-3adc98c04064)
 
-# Business Questions
+# Business questions
 
-**Type 1:**
+Leveraging business questions is essential for understanding and optimizing the dynamics of the mobile ecosystem. By asking pertinent business questions, the team can discern the most viable features to integrate, ascertain the optimal platforms for deployment, and refine monetization strategies. In essence, integrating business questions into the development process enhances the app's competitiveness and its resonance within the mobile ecosystem.
 
-- What is the app feature where the app constantly crashes?
+## Type 1: "App's telemetry: Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc."
 
-This question directly relates to crashes and stability issues. There is a specific feature within the app that might be causing crashes. We ask it to know which are this crash or crashes in the app. The answer to that questions is giving us this specific response related to crashes .
+- What is the app feature that consistently causes crashes?
+This question is crucial for Type 1 as it helps identify stability issues in the application. It allows developers to diagnose and address technical issues that may negatively impact user experience and overall application functionality.
 
-- What are the most commonly used device models and operating system versions among app users? (check before sending)
+- What is the average number of concurrent users?
+By measuring the average number of concurrent users, we can better understand system load and the application's ability to handle a high volume of simultaneous users. This metric is essential for optimizing application performance and scalability.
 
-This question is related to device-related statistics. For us is important to know  the most commonly used devices and operating system versions among users.
+- How long does it take to process the payment method?
+This question provides critical insights into the performance of the payment system within the application. It helps identify bottlenecks and excessive wait times, which are crucial for ensuring fast and seamless transactions for users.
 
-**Type 2:**
-- How many clicks does the user do in the app in order to order a product?
+- What is the average number of app downloads per month?
+Measuring the average number of app downloads per month helps evaluate the popularity and adoption of the application over time. This metric is important for understanding the growth and trend of the application's user base.
 
-This question gives us the efficiency and ease of use. A lower number of clicks to complete a task, such as ordering a product or redeeming a coupon, indicates a more user-friendly process. If there's a large amount of clicks, we must improve the user experience. 
-- Which is the favourite payment method in the app?
+## Type 2: "Direct user experience improvement: questions that focus on improving user experience in the daily usage/interaction."
+- How many clicks does the user make in the app to order a product?
+This question provides insights into the usability and efficiency of the purchasing process within the application. It helps identify potential points of friction and streamline navigation flow to enhance user experience.
 
-Offering a variety of payment options and prioritizing the most popular ones enhances convenience for users. 
+- What is the favorite payment method in the app?
+Knowing the users' favorite payment method helps personalize the payment experience and offer options aligned with user preferences, which can improve user satisfaction and increase conversions.
 
-- Given an initial location of the user, how far is the restaurant selected?
+- Given an initial user location, how far is the selected restaurant?
+This question provides valuable information about the accessibility and convenience of selected restaurants for users. It helps improve user experience by recommending restaurants that are close to their current location.
 
-This contributes to a positive user experience by reducing uncertainties and enhancing the overall convenience of using the app. If it is too far and because of this reason the user feels frustrated, we need to improve this aspect. 
+- Which features did the user spend more time on in the app?
+By identifying the features users spend the most time on, we can better understand their preferences and priorities. This allows developers to focus efforts on improving and optimizing the most valued features.
 
-- Which features did the user spend more time in the app?
-
-This insight allows for more targeted improvements and enhancements, making the app more engaging and satisfying for users. 
-
-**Type 3:**
+## Type 3: "Features analysis: questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one."
 
 - Which filters are usually selected together regarding their preferences?
+This question helps better understand user preferences when filtering results in the application. It aids in personalizing the user experience and offering more relevant and accurate recommendations.
 
-Understanding which filters are commonly selected together provides insights into user expectations and how they navigate the app. If we don't see a correlation on some filters , we might consider deleting them . 
-
-- How many orders do the recommended restaurants get in a day?
-
-This data can influence decisions about refining the recommendation system or adjusting the visibility of recommended restaurants to enhance user engagement and drive more orders.
+- How many orders do recommended restaurants get in a day?
+By measuring the number of orders received by recommended restaurants daily, we can assess the popularity and effectiveness of the application's recommendations. This helps improve the relevance and quality of recommendations provided to users.
 
 - Given a category, how many restaurants are browsed before selecting one for ordering?
+This question provides insights into user browsing behavior within the application. It helps identify search patterns and user preferences, allowing for improved presentation and organization of search results.
 
-This information can guide us to decisions about how to present restaurant options, we can consider the design of the user interface with another point of view,  prompting the addition of features that make the browsing experience more efficient. 
+- How frequently do users reorder the same food or choose the same restaurant?
+By understanding how often users reorder the same food or choose the same restaurant, we can better understand their purchasing habits and preferences. This allows for personalized recommendations and promotions to increase user loyalty.
 
-- How is the distance between users who use the least use payment method , compared to the average?
+## Type 4: "Benefits from data: questions that helps the business to understand how they can make profit or take advantage from its data with third party companies."
+- What are the geographical locations where many students converge at lunchtime?
+This question provides information about user behavior patterns based on their geographic location. It helps identify areas of high activity and demand, which can influence marketing strategies and application expansion.
 
-**Type 4:**
-- What are the geographical locations where many students converge on lunch time?
+- How often do users pay with Nequi payment method?
+By measuring the frequency with which users use the Nequi payment method, we can assess the popularity and acceptance of this method among users. This helps optimize payment options and offer a more convenient and secure shopping experience.
 
-By analyzing this information, businesses can get insights for their marketing efforts, such as advertising or promotions, in these specific areas. Additionally, this data can be valuable for forming partnerships with local businesses or third-party companies who are willing to buy this information. 
-
-- What is the average number of concurrent users? (not sure is type 4)
-
-High concurrent user numbers may attract advertisers or collaborations seeking exposure to a significant user base, potentially generating revenue or other advantages.
-
-- How are the user's eating patterns? (check before sending)
-
-By analyzing patterns such as popular meal times, preferred cuisines, or ordering frequency, businesses can guide their services and marketing strategies. This data can be valuable for artnerships with food suppliers, delivery services, or third party companies interested. 
-
-**Type '2/3/*' :**
+## Type *: "questions that are meant to answer more than one topic from the other four types."
 - What are the user's buying patterns with the recommendations we show them?
+This question allows us to better understand user purchasing patterns and the effectiveness of recommendations provided by the application. It helps improve the relevance and personalization of recommendations to increase conversions and user satisfaction.
 
-This information helps in tailoring recommendations to better align with user preferences, enhancing the user experience by offering more relevant and personalized suggestions.
+- What is the experience of users with the map location of restaurants?
+By evaluating user experience with the restaurant map location feature, we can identify areas for improvement and optimization. This allows us to enhance the usability and functionality of the map feature to provide a more satisfying user experience.
 
-If buying patterns reveal emerging trends or preferences, we can consider implementing new features that align with these patterns. For example, if students consistently show interest in a particular type of product, we can think of  a new feature highlighting or expanding that category.  
+- How often do users select filters in the search section?
+By measuring the frequency with which users select filters in the search section, we can better understand their preferences and needs when searching for products or services in the application. This helps optimize search functionality and improve the user experience.
+ 
 
 
 # Visualization-data Map
