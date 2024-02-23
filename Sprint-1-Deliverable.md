@@ -137,23 +137,23 @@ By identifying the features users spend the most time on, we can better understa
 ## Type 3: "Features analysis: questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one."
 
 - Which filters are usually selected together regarding their preferences?
-This question helps better understand user preferences when filtering results in the application. It aids in personalizing the user experience and offering more relevant and accurate recommendations.
+This question helps better understand user preferences when filtering results in the application. It aids in personalizing the user experience and offering more relevant and accurate recommendations.This information can guide the implementation of new filter options or the enhancement of existing ones to better align with user preferences.
 
 - How many orders do recommended restaurants get in a day?
 By measuring the number of orders received by recommended restaurants daily, we can assess the popularity and effectiveness of the application's recommendations. This helps improve the relevance and quality of recommendations provided to users.
 
 - Given a category, how many restaurants are browsed before selecting one for ordering?
-This question provides insights into user browsing behavior within the application. It helps identify search patterns and user preferences, allowing for improved presentation and organization of search results.
+ If users are browsing through numerous options before making a selection, it may indicate a need for improvements in categorization, sorting, or additional features to help users narrow down their choices more efficiently.
 
 - How frequently do users reorder the same food or choose the same restaurant?
-By understanding how often users reorder the same food or choose the same restaurant, we can better understand their purchasing habits and preferences. This allows for personalized recommendations and promotions to increase user loyalty.
+If users frequently reorder the same food or choose the same restaurant, we can consider developing features that make this process more easy. This might include a quick reorder option, personalized recommendations, or loyalty programs tailored to users' preferred choices.
 
 ## Type 4: "Benefits from data: questions that helps the business to understand how they can make profit or take advantage from its data with third party companies."
 - What are the geographical locations where many students converge at lunchtime?
 This question provides information about user behavior patterns based on their geographic location. It helps identify areas of high activity and demand, which can influence marketing strategies and application expansion.
 
 - How often do users pay with Nequi payment method?
-By measuring the frequency with which users use the Nequi payment method, we can assess the popularity and acceptance of this method among users. This helps optimize payment options and offer a more convenient and secure shopping experience.
+By measuring the frequency with which users use the Nequi payment method, we can assess the popularity and acceptance of this method among users. This helps optimize payment options and offer a more convenient and secure shopping experience. Also this information could be of interest to payment companies. 
 
 ## Type *: "questions that are meant to answer more than one topic from the other four types."
 - What are the user's buying patterns with the recommendations we show them?
