@@ -65,9 +65,9 @@ iii. Juanita brings her own food from home, limiting her choices and missing out
 - Solution: Create a mobile application designed to help individuals like Camile discover nearby meal options around the university.
 
 **PAS 10**
-Problem: Diego often forgets to bring cash to pay at smaller local food places.
-Alternative: Diego borrows money from friends or goes to ATMs before deciding to eat out.
-Solution: Implement a digital payment feature in the app, enabling users to pay for their meals using various online payment methods, eliminating the need for cash transactions.
+- Problem: Diego often forgets to bring cash to pay at smaller local food places.
+- Alternative: Diego borrows money from friends or goes to ATMs before deciding to eat out.
+- Solution: Implement a digital payment feature in the app, enabling users to pay for their meals using various online payment methods, eliminating the need for cash transactions.
 
 **PAS 11**
 - Problem: "Peak hours make getting food from good restaurants very tedious and time-consuming."
