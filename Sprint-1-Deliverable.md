@@ -91,7 +91,7 @@ The context canvas help the team understand the context in which these Personas 
 
 ![Barista Persona drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f258119d-d848-4ef5-bdc6-446d85b4bd7e)
 
-![Persona1-Alexa  (1)](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/fc8af0e6-8e2d-45e8-918e-c4b0b95be8e3)
+![Persona1-Alexa-fixed](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/bd144f25-da5a-411e-9301-547f3eadb766)
 
 ![Exchange_Program_Student drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/3097449e-5c41-4179-a2eb-25de8dc2b1d6)
 
