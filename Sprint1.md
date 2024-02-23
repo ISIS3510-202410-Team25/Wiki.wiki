@@ -390,6 +390,8 @@ Leveraging business questions is essential for understanding and optimizing the 
 
 - What is the app feature where the app constantly crashes?
 - What is the average number of concurrent users?
++ How much time does it take to process the payment method?
++ What is the average number of app downloads per month?
 
 ## Type 2: 
 - How many clicks does the user do in the app in order to order a product?
@@ -397,18 +399,21 @@ Leveraging business questions is essential for understanding and optimizing the 
 - Given an initial location of the user, how far is the restaurant selected?
 - Which features did the user spend more time in the app?
 
-
 ## Type 3:
 
 - Which filters are usually selected together regarding their preferences?
 - How many orders do the recommended restaurants get in a day?
 - Given a category, how many restaurants are browsed before selecting one for ordering?
++ How frequently do users reorder the same food or choose the same restaurant?
 
 ## Type 4:
 - What are the geographical locations where many students converge on lunch time?
++ How often do users pay with Nequi payment method?
 
 ## Type *:
 - What are the user's buying patterns with the recommendations we show them?
++ What is the experience of users with the map location of restaurants?
++ How often do users select filter on the search section?
 
 ## VD Map
 The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
