@@ -106,7 +106,6 @@ This diagram represents personas within the context of analytics. In the realm o
 **Type 1:**
 
 - What is the app feature where the app constantly crashes?
-- What is the average number of concurrent users?
 
 **Type 2:**
 - How many clicks does the user do in the app in order to order a product?
@@ -122,6 +121,7 @@ This diagram represents personas within the context of analytics. In the realm o
 
 **Type 4:**
 - What are the geographical locations where many students converge on lunch time?
+- What is the average number of concurrent users?
 
 **Type '*':**
 - What are the user's buying patterns with the recommendations we show them?
