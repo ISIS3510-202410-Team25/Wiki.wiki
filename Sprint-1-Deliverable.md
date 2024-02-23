@@ -114,9 +114,13 @@ This question is related to device-related statistics. For us is important to kn
 
 **Type 2:**
 - How many clicks does the user do in the app in order to order a product?
+This question gives us the efficiency and ease of use. A lower number of clicks to complete a task, such as ordering a product or redeeming a coupon, indicates a more user-friendly process. If there's a large amount of clicks, we must improve the user experience. 
 - Which is the favourite payment method in the app?
+ Offering a variety of payment options and prioritizing the most popular ones enhances convenience for users. 
 - Given an initial location of the user, how far is the restaurant selected?
+This contributes to a positive user experience by reducing uncertainties and enhancing the overall convenience of using the app. If it is too far and because of this reason the user feels frustrated, we need to improve this aspect. 
 - Which features did the user spend more time in the app?
+This insight allows for more targeted improvements and enhancements, making the app more engaging and satisfying for users. 
 
 **Type 3:**
 
