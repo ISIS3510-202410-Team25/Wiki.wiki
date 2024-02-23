@@ -83,6 +83,8 @@ iii. Juanita brings her own food from home, limiting her choices and missing out
 
 The context canvas help the team understand the context in which these Personas will use the app, as it is more specific and provides more information than the classic system context diagram is perfect for our mobile app. This diagram is organized in three columns, that describe aspects related to the personas, the app, and the backend services required by the app.
 
+(upload new version)
+
 ![context-canvas](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/d3f869ea-ef7a-4eb3-874c-460fb7e5deae)
 
 # Personas and Analytic Persona
