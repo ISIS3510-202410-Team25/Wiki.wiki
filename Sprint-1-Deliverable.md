@@ -128,6 +128,7 @@ Offering a variety of payment options and prioritizing the most popular ones enh
 This contributes to a positive user experience by reducing uncertainties and enhancing the overall convenience of using the app. If it is too far and because of this reason the user feels frustrated, we need to improve this aspect. 
 
 - Which features did the user spend more time in the app?
+
 This insight allows for more targeted improvements and enhancements, making the app more engaging and satisfying for users. 
 
 **Type 3:**
@@ -143,6 +144,8 @@ This data can influence decisions about refining the recommendation system or ad
 - Given a category, how many restaurants are browsed before selecting one for ordering?
 
 This information can guide us to decisions about how to present restaurant options, we can consider the design of the user interface with another point of view,  prompting the addition of features that make the browsing experience more efficient. 
+
+- How is the distance between users who use the least use payment method , compared to the average?
 
 **Type 4:**
 - What are the geographical locations where many students converge on lunch time?
