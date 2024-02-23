@@ -388,32 +388,61 @@ Leveraging business questions is essential for understanding and optimizing the 
 
 ## Type 1:
 
-- What is the app feature where the app constantly crashes?
+- What is the app feature that consistently causes crashes?
+This question is crucial for Type 1 as it helps identify stability issues in the application. It allows developers to diagnose and address technical issues that may negatively impact user experience and overall application functionality.
+
 - What is the average number of concurrent users?
-+ How much time does it take to process the payment method?
-+ What is the average number of app downloads per month?
+By measuring the average number of concurrent users, we can better understand system load and the application's ability to handle a high volume of simultaneous users. This metric is essential for optimizing application performance and scalability.
+
+- How long does it take to process the payment method?
+This question provides critical insights into the performance of the payment system within the application. It helps identify bottlenecks and excessive wait times, which are crucial for ensuring fast and seamless transactions for users.
+
+- What is the average number of app downloads per month?
+Measuring the average number of app downloads per month helps evaluate the popularity and adoption of the application over time. This metric is important for understanding the growth and trend of the application's user base.
 
 ## Type 2: 
-- How many clicks does the user do in the app in order to order a product?
-- Which is the favourite payment method in the app?
-- Given an initial location of the user, how far is the restaurant selected?
-- Which features did the user spend more time in the app?
+- How many clicks does the user make in the app to order a product?
+This question provides insights into the usability and efficiency of the purchasing process within the application. It helps identify potential points of friction and streamline navigation flow to enhance user experience.
+
+- What is the favorite payment method in the app?
+Knowing the users' favorite payment method helps personalize the payment experience and offer options aligned with user preferences, which can improve user satisfaction and increase conversions.
+
+- Given an initial user location, how far is the selected restaurant?
+This question provides valuable information about the accessibility and convenience of selected restaurants for users. It helps improve user experience by recommending restaurants that are close to their current location.
+
+- Which features did the user spend more time on in the app?
+By identifying the features users spend the most time on, we can better understand their preferences and priorities. This allows developers to focus efforts on improving and optimizing the most valued features.
 
 ## Type 3:
 
 - Which filters are usually selected together regarding their preferences?
-- How many orders do the recommended restaurants get in a day?
+This question helps better understand user preferences when filtering results in the application. It aids in personalizing the user experience and offering more relevant and accurate recommendations.
+
+- How many orders do recommended restaurants get in a day?
+By measuring the number of orders received by recommended restaurants daily, we can assess the popularity and effectiveness of the application's recommendations. This helps improve the relevance and quality of recommendations provided to users.
+
 - Given a category, how many restaurants are browsed before selecting one for ordering?
-+ How frequently do users reorder the same food or choose the same restaurant?
+This question provides insights into user browsing behavior within the application. It helps identify search patterns and user preferences, allowing for improved presentation and organization of search results.
+
+- How frequently do users reorder the same food or choose the same restaurant?
+By understanding how often users reorder the same food or choose the same restaurant, we can better understand their purchasing habits and preferences. This allows for personalized recommendations and promotions to increase user loyalty.
 
 ## Type 4:
-- What are the geographical locations where many students converge on lunch time?
-+ How often do users pay with Nequi payment method?
+- What are the geographical locations where many students converge at lunchtime?
+This question provides information about user behavior patterns based on their geographic location. It helps identify areas of high activity and demand, which can influence marketing strategies and application expansion.
+
+- How often do users pay with Nequi payment method?
+By measuring the frequency with which users use the Nequi payment method, we can assess the popularity and acceptance of this method among users. This helps optimize payment options and offer a more convenient and secure shopping experience.
 
 ## Type *:
 - What are the user's buying patterns with the recommendations we show them?
-+ What is the experience of users with the map location of restaurants?
-+ How often do users select filter on the search section?
+This question allows us to better understand user purchasing patterns and the effectiveness of recommendations provided by the application. It helps improve the relevance and personalization of recommendations to increase conversions and user satisfaction.
+
+- What is the experience of users with the map location of restaurants?
+By evaluating user experience with the restaurant map location feature, we can identify areas for improvement and optimization. This allows us to enhance the usability and functionality of the map feature to provide a more satisfying user experience.
+
+- How often do users select filters in the search section?
+By measuring the frequency with which users select filters in the search section, we can better understand their preferences and needs when searching for products or services in the application. This helps optimize search functionality and improve the user experience.
 
 ## VD Map
 The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
