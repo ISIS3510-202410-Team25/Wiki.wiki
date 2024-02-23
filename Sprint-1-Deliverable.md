@@ -123,7 +123,7 @@ This diagram represents personas within the context of analytics. In the realm o
 **Type 4:**
 - What are the geographical locations where many students converge on lunch time?
 
-**Type *:**
+**Type '*':**
 - What are the user's buying patterns with the recommendations we show them?
 
 # Visualization-data Map
