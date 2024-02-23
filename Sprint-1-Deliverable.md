@@ -83,9 +83,9 @@ iii. Juanita brings her own food from home, limiting her choices and missing out
 
 The context canvas help the team understand the context in which these Personas will use the app, as it is more specific and provides more information than the classic system context diagram is perfect for our mobile app. This diagram is organized in three columns, that describe aspects related to the personas, the app, and the backend services required by the app.
 
-(upload new version)
+![context-canvas drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/f8b7cfa9-6974-4526-a3a3-ff59620c8bdf)
 
-![context-canvas](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/d3f869ea-ef7a-4eb3-874c-460fb7e5deae)
+
 
 # Personas and Analytic Persona
 
@@ -133,7 +133,8 @@ This diagram represents personas within the context of analytics. In the realm o
 # Visualization-data Map
 The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
 
-![VDMap](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/0cf5357a-e2ad-4afe-a323-1a1f9ed11431)
+![VD MAP drawio](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69703123/99dec402-2fea-4bff-95cb-a2a40993d58b)
+
 
 # Functional Scenarios
 
