@@ -254,11 +254,11 @@ The visualization-data map involves the presentation of the app data using aggre
 ## 6
 | Element | Description|
 | --------- | ------------------------- |
-|Scenario| Event Traffic Surge|
-|Quality attributes| Scalability, Resilience|
-|App status and context| The app is running smoothly during regular usage. It´s 11 am no one is having lunch at that time|
-|Changes in the context| It´s 12 pm. The number of concurrent users sharply increases, and the server load rises significantly since its peak time|
-|System reaction | The app's server detects the increased load and dynamically scales resources. Load balancing ensures that all users experience responsive performance.|
+|Scenario| Smooth Backend Updates|
+|Quality attributes| Availability|
+|App status and context| The app relies on backend services for its functionalities like user authentication and data processing.|
+|Changes in the context| Backend services require updates for new features or fixes, which can potentially disrupt app availability.|
+|System reaction | The app updates its backend services seamlessly, minimizing disruption to users. It employs gradual deployment techniques and monitors for issues, ensuring continuous availability|
 ## 7
 | Element | Description|
 | --------- | ------------------------- |
