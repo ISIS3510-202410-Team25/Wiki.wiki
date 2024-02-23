@@ -211,7 +211,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context||
 |Changes in the context ||
 |System reaction||
-
+## 1
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name|Payment Processing Failure|
@@ -219,7 +219,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context|During peak hours, when users attempt to complete their orders and proceed to payment, the app's payment gateway becomes unavailable due to high traffic|
 |Changes in the context |The app experiences a surge in sudden increase activity, leading to increased load on the payment gateway. Concurrent transactions overwhelm the gateway, causing it to become slow in processing payments|
 |System reaction|The app displays an error message informing users that the payment gateway is currently unavailable and advises them to try again later|
-
+## 2
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name|Inventory Management Error|
@@ -227,7 +227,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context|Users browse the app's menu and select items to order. However, due to a failure in the inventory management system, the app fails to reflect the real-time availability of items in stock|
 |Changes in the context |Inventory data stored in the app's database becomes out of sync with the actual inventory levels in the store or warehouse|
 |System reaction|The app displays a message indicating that the selected item is currently unavailable and suggests alternative options to the user. It also notifies the store manager to investigate and resolve the inventory sync issue|
-
+## 3
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name|Location Services Error|
@@ -235,7 +235,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context|Users rely on the app's GPS location feature to determine their current location and find nearby restaurants for pickup. However, the app provides inaccurate location data, leading to incorrect location of the restaurants|
 |Changes in the context |The app may experience difficulties in obtaining accurate GPS signals due to factors such as poor satellite coverage, signal interference, or errors in location detection algorithms|
 |System reaction|The app prompts users to manually enter their location from a list of nearby landmarks|
-
+## 4
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name|Notification Error|
@@ -243,7 +243,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context|Users do not receive push notifications from the app, or they receive duplicate notifications, notifications at inappropriate times, or notifications with incorrect content|
 |Changes in the context |The app's push notification service experiences technical issues, such as server downtime|
 |System reaction|The app displays an error message indicating the notification malfunction and advises users to check their notification settings|
-
+## 5
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name |Slow Network Response|
@@ -251,7 +251,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context | The app is in its usual state, running smooothly, providing a visually appealing and responsive user interface.|
 |Changes in the context| The phone notify the user that it has a slow netowork, the user attempts to interact with the app by browsing through restaurant options.|
 |System reaction | The app detects the slow network response and adjusts its behavior. The app provides feedback on the loading progress and may implement asynchronous loading of restaurant data, enhancing usability despite network challenges.|
-
+## 6
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario| Event Traffic Surge|
@@ -259,7 +259,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The app is running smoothly during regular usage. It´s 11 am no one is having lunch at that time|
 |Changes in the context| It´s 12 pm. The number of concurrent users sharply increases, and the server load rises significantly since its peak time|
 |System reaction | The app's server detects the increased load and dynamically scales resources. Load balancing ensures that all users experience responsive performance.|
-
+## 7
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name |Low Luminosity Environment for App Usage|
@@ -267,7 +267,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context | The user launches the app in a low luminosity environment, such as a dimly lit room or outdoor area at night|
 |Changes in the context| The user experiences difficulty in reading text, identifying buttons, or navigating the app due to low luminosity conditions|
 |System reaction | The app detects the low luminosity environment and adjusts its display settings to enhance visibility and readability for users with varying levels of visual acuity. It offers a high-contrast display mode or a dark theme option to reduce eye strain and improve readability in low light conditions|
-
+## 8
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario| Sudden Loss of Internet Connectivity|
@@ -275,7 +275,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The user is in the middle of placing an order using the delivery app near the university campus.|
 |Changes in the context| The user's device unexpectedly loses internet connectivity due to network fluctuations or signal interference|
 |System reaction | The app detects the loss of internet connectivity and displays a friendly and informative message informing the user about the issue. It employs offline caching techniques to store critical data locally and allows the user to continue browsing restaurants or reviewing previous orders offline|
-
+## 9
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario| Low Memory Conditions|
@@ -283,7 +283,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The user is actively using the app on their smartphone.|
 |Changes in the context| The phone starts running out of memory due to other background processes or apps.|
 |System reaction | The application should intelligently manage memory usage, potentially by releasing resources or optimizing image loading. If memory gets critically low, the app might prompt the user to close other applications or free up space.|
-
+## 10
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario| High Server Load|
@@ -291,7 +291,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The user is actively using the app during peak hours.|
 |Changes in the context| There's a lot of data being pushed to the server, potentially due to high traffic.|
 |System reaction | The application should handle the increased server load, focusing on minimal impact on user experience. This may involve load balancing, optimized database queries, and efficient caching strategies.|
-
+## 11
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name| Foreign Student's Language Barrier|
@@ -299,7 +299,7 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The app is currently displaying nearby gastronomic options around the university campus. |
 |Changes in the context | A foreign student, who does not speak Spanish, tries to utilize the application to explore gastronomic options around the university campus.|
 |System reaction|The application presents a language selection menu upon startup or during the initial setup process. This menu allows the foreign student to choose their preferred language from a list of supported options|
-
+## 12
 | Element | Description|
 | --------- | ------------------------- |
 |Scenario name| User Authentication Failure |
