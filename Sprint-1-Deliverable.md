@@ -146,11 +146,20 @@ This information can guide us to decisions about how to present restaurant optio
 
 **Type 4:**
 - What are the geographical locations where many students converge on lunch time?
+
+By analyzing this information, businesses can get insights for their marketing efforts, such as advertising or promotions, in these specific areas. Additionally, this data can be valuable for forming partnerships with local businesses or third-party companies who are willing to buy this information. 
+
 - What is the average number of concurrent users? (not sure is type 4)
+
+High concurrent user numbers may attract advertisers or collaborations seeking exposure to a significant user base, potentially generating revenue or other advantages.
+
 - How are the user's eating patterns? (check before sending)
+
+By analyzing patterns such as popular meal times, preferred cuisines, or ordering frequency, businesses can guide their services and marketing strategies. This data can be valuable for artnerships with food suppliers, delivery services, or third party companies interested. 
 
 **Type '*':**
 - What are the user's buying patterns with the recommendations we show them?
+
 
 # Visualization-data Map
 The visualization-data map involves the presentation of the app data using aggregated/generated information, data, data source or data base itself showed in different nodes. This will help the team to understand how the data travels during different process that will be executed by the user within the app.
