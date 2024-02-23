@@ -157,8 +157,12 @@ High concurrent user numbers may attract advertisers or collaborations seeking e
 
 By analyzing patterns such as popular meal times, preferred cuisines, or ordering frequency, businesses can guide their services and marketing strategies. This data can be valuable for artnerships with food suppliers, delivery services, or third party companies interested. 
 
-**Type '*':**
+**Type '2/3/*' :**
 - What are the user's buying patterns with the recommendations we show them?
+
+This information helps in tailoring recommendations to better align with user preferences, enhancing the user experience by offering more relevant and personalized suggestions.
+
+If buying patterns reveal emerging trends or preferences, we can consider implementing new features that align with these patterns. For example, if students consistently show interest in a particular type of product, we can think of  a new feature highlighting or expanding that category.  
 
 
 # Visualization-data Map
