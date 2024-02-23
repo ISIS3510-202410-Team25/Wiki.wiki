@@ -386,7 +386,7 @@ The context canvas help the team understand the context in which these Personas 
 
 Leveraging business questions is essential for understanding and optimizing the dynamics of the mobile ecosystem. By asking pertinent business questions, the team can discern the most viable features to integrate, ascertain the optimal platforms for deployment, and refine monetization strategies. In essence, integrating business questions into the development process enhances the app's competitiveness and its resonance within the mobile ecosystem.
 
-## Type 1:
+## Type 1: "App's telemetry: Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc."
 
 - What is the app feature that consistently causes crashes?
 This question is crucial for Type 1 as it helps identify stability issues in the application. It allows developers to diagnose and address technical issues that may negatively impact user experience and overall application functionality.
@@ -400,7 +400,7 @@ This question provides critical insights into the performance of the payment sys
 - What is the average number of app downloads per month?
 Measuring the average number of app downloads per month helps evaluate the popularity and adoption of the application over time. This metric is important for understanding the growth and trend of the application's user base.
 
-## Type 2: 
+## Type 2: "Direct user experience improvement: questions that focus on improving user experience in the daily usage/interaction."
 - How many clicks does the user make in the app to order a product?
 This question provides insights into the usability and efficiency of the purchasing process within the application. It helps identify potential points of friction and streamline navigation flow to enhance user experience.
 
@@ -413,7 +413,7 @@ This question provides valuable information about the accessibility and convenie
 - Which features did the user spend more time on in the app?
 By identifying the features users spend the most time on, we can better understand their preferences and priorities. This allows developers to focus efforts on improving and optimizing the most valued features.
 
-## Type 3:
+## Type 3: "Features analysis: questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one."
 
 - Which filters are usually selected together regarding their preferences?
 This question helps better understand user preferences when filtering results in the application. It aids in personalizing the user experience and offering more relevant and accurate recommendations.
@@ -427,14 +427,14 @@ This question provides insights into user browsing behavior within the applicati
 - How frequently do users reorder the same food or choose the same restaurant?
 By understanding how often users reorder the same food or choose the same restaurant, we can better understand their purchasing habits and preferences. This allows for personalized recommendations and promotions to increase user loyalty.
 
-## Type 4:
+## Type 4: "Benefits from data: questions that helps the business to understand how they can make profit or take advantage from its data with third party companies."
 - What are the geographical locations where many students converge at lunchtime?
 This question provides information about user behavior patterns based on their geographic location. It helps identify areas of high activity and demand, which can influence marketing strategies and application expansion.
 
 - How often do users pay with Nequi payment method?
 By measuring the frequency with which users use the Nequi payment method, we can assess the popularity and acceptance of this method among users. This helps optimize payment options and offer a more convenient and secure shopping experience.
 
-## Type *:
+## Type *: "questions that are meant to answer more than one topic from the other four types."
 - What are the user's buying patterns with the recommendations we show them?
 This question allows us to better understand user purchasing patterns and the effectiveness of recommendations provided by the application. It helps improve the relevance and personalization of recommendations to increase conversions and user satisfaction.
 
