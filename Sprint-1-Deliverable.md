@@ -5,6 +5,12 @@ We selected the problem of the gastronomic offer in the university because we th
 ## Proposed solution
 Our proposal prioritizes our users and their experience by creating an application with various features designed to provide users with comprehensive information about nearby restaurants and facilitate food ordering. Our goal is to empower students by offering a seamless and enjoyable food ordering experience.
 
+## Revenue model 
+The selected revenue model for our proposed solution is the Commission-based Model. Under this model, our application will charge a commission fee to restaurants for each transaction facilitated through the platform. This commission fee will be a percentage of the total order value. By adopting this model, we can generate revenue while providing a valuable service to both users and restaurants.
+
+## Value proposal
+Our application prioritizes user experience by offering comprehensive information about nearby restaurants and streamlining the food ordering process for students. By providing personalized recommendations, reducing queuing times, and supporting local businesses, our solution enhances convenience and enjoyment for users while generating revenue through a commission-based model.
+
 # PAS
 
 The PAS framework serves as a crucial methodology ensuring effective problem-solving and decision-making throughout the development lifecycle. By clearly defining the problem at hand, the team can understand user needs, technical challenges, and market demands more comprehensively.
