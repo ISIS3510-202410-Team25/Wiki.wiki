@@ -313,3 +313,6 @@ The visualization-data map involves the presentation of the app data using aggre
 |App status and context| The user attempts to log in to the app using their credentials to access |
 |Changes in the context | The user encounters authentication failure due to various reasons such as entering incorrect credentials|
 |System reaction|The app offers convenient account recovery options such as password reset|
+
+# Ethic Video
+https://youtu.be/-HmINBoXWA0
