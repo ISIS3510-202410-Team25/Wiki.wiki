@@ -76,9 +76,9 @@ iii. Juanita brings her own food from home, limiting her choices and missing out
 - Solution: Implement a digital payment feature in the app, enabling users to pay for their meals using various online payment methods, eliminating the need for cash transactions.
 
 **PAS 11**
-- Problem: "Peak hours make getting food from good restaurants very tedious and time-consuming."
-- Alternative: "Go to these restaurants earlier or later than usual."
-- Solution: "Provide a queuing service in the app to lower the demand of tables in the restaurants"
+- Problem: "Some users of the cafe make big orders for an event"
+- Alternative: "stop the main queue line and make the big order."
+- Solution: "Provide a queuing service in wich user can schedule big orders ahead of time"
 
 **PAS 12**
 - Problem: "Students tend to go to the same place to eat since they feel comfortable with the place they eat at"
