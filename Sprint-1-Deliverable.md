@@ -315,4 +315,4 @@ The visualization-data map involves the presentation of the app data using aggre
 |System reaction|The app offers convenient account recovery options such as password reset|
 
 # Ethic Video
-https://youtu.be/-HmINBoXWA0
+https://youtu.be/4lGRPogUt2g
