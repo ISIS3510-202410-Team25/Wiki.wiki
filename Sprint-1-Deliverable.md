@@ -194,7 +194,7 @@ The visualization-data map involves the presentation of the app data using aggre
 
 - As a user, I want to use the app. If it is the first time I will register with my email. If it is not the first time the I will log in . Then I will be able to acess all the features of the app
 
-- As a restaurant manager, I want to add a new offer to the restaurant menu. Therefore, I log in as a restaurant user, navigate to my restaurant menu, click on the "add a new offer" option, choose in which product i want to make the disccount and fill out the form with the offer information.
+- As a restaurant manager, I want to add a new coupon to the restaurant menu. Therefore, I log in as a restaurant user, navigate to my restaurant menu, click on the "add a new coupon" option, choose in which product i want to make the disccount and fill out the form with the offer information.
 
 - As a student, I want to save my favorite offers for future reference, so I open the app, browse through the list of offers and select the option to save my bookmark favorite offer. The app saved the offer allowing the student to easily access them later.
 
