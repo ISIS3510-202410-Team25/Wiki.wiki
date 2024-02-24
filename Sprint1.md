@@ -205,12 +205,17 @@ Journey maps in app development serve as visual representations of user experien
 
 ## Solution Prototype
 
-[Video of the solution prototype](https://uniandes-my.sharepoint.com/:f:/g/personal/j_rodriguezo_uniandes_edu_co/Ejl8ZPF1f6ROnh-3pGQTrgABqGXBTU1McC_jHqB_UXfoBg?e=sGQSib)
+We started by doing some sketches on paper and the whiteboard. Sketches is a good practice when we're wireframing because it helps use to identify the skeleton of our app and see the structure itself. The following are some sketeches we made:
+
+![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/7c68864f-7867-4ced-a681-5ee308fda1f4)
+
+![image](https://github.com/ISIS3510-202410-Team24/Wiki/assets/80436377/dabcf426-f6b3-402d-b49b-33ff1b5d30c7)
+
+It depends on the voting of each students we finally selected our sketeches on Figma:
 
 [Figma link of the solution prototype](https://www.figma.com/proto/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?page-id=0%3A1&type=design&node-id=91-21&viewport=110%2C275%2C0.4&t=BkvRowOdLVFxkQaO-1&scaling=scale-down&starting-point-node-id=91%3A21&mode=design)
 
-
-
+[Video of the solution prototype](https://uniandes-my.sharepoint.com/:f:/g/personal/j_rodriguezo_uniandes_edu_co/Ejl8ZPF1f6ROnh-3pGQTrgABqGXBTU1McC_jHqB_UXfoBg?e=sGQSib)
 
 # MS3
 
