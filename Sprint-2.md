@@ -2,6 +2,8 @@
 
 ## Value proposition
 
+<img width="4471" alt="Value Proposition Canvas - Template (Community)" src="https://github.com/ISIS3510-202410-Team24/Wiki/assets/61173188/28f01072-38ba-4973-aecb-6c889d955262">
+
 
 ## Aspects of the UI/UX design
 
