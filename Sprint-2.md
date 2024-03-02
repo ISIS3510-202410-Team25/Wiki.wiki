@@ -7,6 +7,8 @@
 
 ### Colour palette
 
+![PaletaDeColores](https://github.com/ISIS3510-202410-Team24/Wiki/assets/69644320/b05ba61d-aba8-45a8-b5c7-420dc223fc95)
+
 ### Fonts
 
 For iOS the subteam will use San Fransisco, San Francisco is an Apple designed typeface that provides a consistent, legible, and friendly typographic voice. Across all Apple products, the size-specific outlines and dynamic tracking ensure optimal legibility at every point size and screen resolution.This neutral, flexible, sans-serif typeface is the system font for iOS, iPadOS, macOS and tvOS. 
