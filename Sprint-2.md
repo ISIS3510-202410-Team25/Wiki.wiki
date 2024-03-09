@@ -59,4 +59,5 @@ Examples of smart features for our project:
 - Location-Based Recommendations: By utilizing GPS data, the application can determine the user's current location relative to nearby restaurants. This allows the app to offer real-time recommendations based on proximity, making it easier for users to discover nearby dining options without having to search extensively.
 
 ## UI Prototype
-[See Protytpe](https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=362%3A600&mode=design&t=1v32BDUFdCuTUBJ1-1)
+[See Mock-ups](https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=362%3A600&mode=design&t=1v32BDUFdCuTUBJ1-1)
+[See interactive prototype](https://www.figma.com/proto/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=374-4925&t=OZKNMIUtKSHxN0lL-0&scaling=scale-down&page-id=362%3A600&starting-point-node-id=374%3A4925)
