@@ -38,9 +38,19 @@ https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=des
 
 Features that make the user experience better mostly use data and automation. They use data to give personalized recommendations and make processes smoother. Automation is needed to analyze user data and make the experience seamless. By using data analysis and automation together, the app can customize its services for each user, making them happier and more engaged. This connection between data and automation helps the app keep improving, making sure users have a customized and easy experience
 
-One example of a smart feature for our project:
+Examples of a smart features for our project:
 
 - Personalized Recommendations: By leveraging user data and preferences, the app can provide tailored recommendations for restaurants and menu items. This not only enhances user satisfaction by suggesting options aligned with their tastes but also encourages exploration of new dining experiences.
+
+- Display detailed nutritional information for each dish, including calories, macronutrients (protein, carbs, fat), and key micronutrients like vitamins and minerals. This empowers users to make informed choices.
+
+- When a user adds an unhealthy item to their cart, our app suggest healthier alternatives with similar flavors or ingredients. This gently nudges users towards healthy choices without being restrictive.
+
+- Show users the estimated preparation time for their order and allow them to track its progress in real-time. This reduces waiting anxiety and improves the pick-up experience.
+
+- Allow users to schedule their pick-up time in advance, especially during peak hours. This ensures minimal wait times and a smooth pick-up process (considering)
+
+- Reward users for ordering healthy options by offering points or discounts redeemable on future healthy purchases. This incentivizes healthy choices.
 
 ### CAS Features
 
