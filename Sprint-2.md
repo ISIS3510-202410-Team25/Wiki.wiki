@@ -41,3 +41,5 @@ https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=des
 ## CAS Features
 
 **How do the CAS features help me to generate value**
+
+- Location-Based Recommendations: By utilizing GPS data, the application can determine the user's current location relative to nearby restaurants. This allows the app to offer real-time recommendations based on proximity, making it easier for users to discover nearby dining options without having to search extensively. 
