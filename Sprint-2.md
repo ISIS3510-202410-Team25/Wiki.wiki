@@ -36,7 +36,7 @@ https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=des
 
 **How do the smarth features help me to generate value?**
 
-Features designed to enhance user experience primarily rely on data-driven approaches, such as personalized recommendations and streamlined processes. These features necessitate automation to effectively analyze user data and deliver seamless experiences. By leveraging data analytics and automation, the application can tailor its services to individual user preferences, thus optimizing user satisfaction and engagement.
+Features that make the user experience better mostly use data and automation. They use data to give personalized recommendations and make processes smoother. Automation is needed to analyze user data and make the experience seamless. By using data analysis and automation together, the app can customize its services for each user, making them happier and more engaged. This connection between data and automation helps the app keep improving, making sure users have a customized and easy experience
 
 One example of a smart feature for our project:
 
