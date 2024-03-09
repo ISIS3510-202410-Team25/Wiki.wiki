@@ -60,4 +60,5 @@ Examples of smart features for our project:
 
 ## UI Prototype
 [See Mock-ups](https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=362%3A600&mode=design&t=1v32BDUFdCuTUBJ1-1)
+
 [See interactive prototype](https://www.figma.com/proto/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=374-4925&t=OZKNMIUtKSHxN0lL-0&scaling=scale-down&page-id=362%3A600&starting-point-node-id=374%3A4925)
