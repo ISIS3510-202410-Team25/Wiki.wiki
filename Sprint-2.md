@@ -36,4 +36,8 @@ https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=des
 
 **How do the smarth features help me to generate value?**
 
+- Personalized Recommendations: By leveraging user data and preferences, the app can provide tailored recommendations for restaurants and menu items. This not only enhances user satisfaction by suggesting options aligned with their tastes but also encourages exploration of new dining experiences.
+
+## CAS Features
+
 **How do the CAS features help me to generate value**
