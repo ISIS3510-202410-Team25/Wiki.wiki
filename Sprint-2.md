@@ -42,8 +42,11 @@ One example of a smart feature for our project:
 
 - Personalized Recommendations: By leveraging user data and preferences, the app can provide tailored recommendations for restaurants and menu items. This not only enhances user satisfaction by suggesting options aligned with their tastes but also encourages exploration of new dining experiences.
 
-## CAS Features
+### CAS Features
 
 **How do the CAS features help me to generate value**
 
 - Location-Based Recommendations: By utilizing GPS data, the application can determine the user's current location relative to nearby restaurants. This allows the app to offer real-time recommendations based on proximity, making it easier for users to discover nearby dining options without having to search extensively. 
+
+## UI Prototype
+[See Protytpe](https://www.figma.com/file/Psh1TBIyCYKmKv0xFRszw0/Software-Developtment?type=design&node-id=362%3A600&mode=design&t=1v32BDUFdCuTUBJ1-1)
