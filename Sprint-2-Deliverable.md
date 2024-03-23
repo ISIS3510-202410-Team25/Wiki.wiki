@@ -40,6 +40,9 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline.
 
 
 # Architectural design (AD) 
+For the architectural design we have implemented as for the style, a client-server style using native mobile applications for the client and Google's Firebase as out main server. As shown below
+
+
 The following diagram is the database diagram model. It was built considering every business question from the previous sprint, as well as the ease of implementation, clarity and entity decoupling. The database is hosted in Firebase's Firestore, which is a document oriented JSON database. As per the access to the data, we implemented a singleton pattern, ensuring that entities are created on a point of the application leaving making available to perform sanity checks and assertions over the data to ensure quality.
 
 ![WhatsApp Image 2024-03-20 at 8 17 28 PM](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/1207f409-d901-41ee-8b00-33252e2431b0)
