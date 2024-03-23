@@ -27,3 +27,4 @@ Problem 2:
 * * [MS6](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-2#ms6)
 * * [MS7](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-2#ms7)
 * * [MS8](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-2#ms8)
+** [Sprint 2 Deliverable ](https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-2-Deliverable)
