@@ -23,6 +23,29 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline.
 # Architectural design (AD) 
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
 
+## Patterns and Styles
+
+In the MVVM (Model-View-ViewModel) architecture, the Model represents the data and business logic, the View is the user interface, and the ViewModel acts as an intermediary between the Model and the View, managing presentation logic and user interaction.
+
+For our project we have:
+
+- Model: Firebase serves as the Model, as it provides the database and authentication for the application. It stores and manages user data such as emails, passwords, and order details.
+
+- View: The different views of the application, such as ordersView and PromotionsView, are the Views. They are responsible for displaying the user interface and responding to user interactions.
+
+- ViewModel: ViewModels, such as OrdersViewModel and LoginViewModel, act as intermediaries between the Model and the View. They manage presentation logic and user interaction. In this case, LoginViewModel handles the login and authentication logic using Firebase Auth, as well as the logic for local storage of credentials. It also provides information about the login status to the View through @Published properties.
+
+We use some patterns for our project:
+
+- Observer Pattern: It is used between the View and the ViewModel through the use of @Published properties. When these properties change, the View is notified and updates its content accordingly.
+
+- Repository Pattern: The FirestoreManager can be considered a repository, as it encapsulates the logic for interacting with the Firestore database. It provides methods for adding documents, querying data, etc., hiding the implementation details of Firebase Firestore from the ViewModel.
+
+- Singleton Pattern: It is implemented in the AnalyticsManager class, where a shared instance (shared) is used to perform Firebase Analytics event logging throughout the application.
+
+![patrones drawio](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/65ea95b2-fb1b-451f-8c05-d59be8b0dedb)
+
+
 ## Depolyment Diagram
 It showcases the interaction between the app and Firebase services, including Firestore, Core, Analytics, Analytics Swift, and Auth. Additionally, it depicts the connection between the app and a Cloud Firestore database via the HTTPS protocol.
 
