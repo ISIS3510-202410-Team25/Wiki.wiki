@@ -19,7 +19,7 @@ As well as three features, the orders view feature, login and authentication , a
 4. **Orders Rate (Type 3: Features and Type 1: App telemetry ):**
    - "What is the rate of orders added in relation to orders bought?" This question directly pertains to the functionality and performance of the Orders View feature. It aims to understand the effectiveness and utilization of the feature itself , and is type 1 since it gives us a value , in relation of the telemetry of the feature.
 
-**Display Coupons from Restaurants:**
+**Promotions View:**
 
 5. **Top Redeemed Restaurant (Type 1: App Telemetry and Type 4. ):**
    - "Which restaurant is the top restaurant which the students redeem the most coupons?" This question falls under app telemetry as it involves tracking and analyzing user behavior within the app. It focuses on collecting data about coupon redemption activities to identify patterns and trends, which is essential for optimizing the app's performance and marketing strategies. Also is type 4 since this is data that we can sell to companies , regarding their coupons strategy. 
