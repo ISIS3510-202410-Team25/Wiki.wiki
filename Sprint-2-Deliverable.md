@@ -10,9 +10,12 @@ As well as three features, the orders view feature, login and authentication , a
 
 3. **App Usage Patterns: Type 1**: How often do users log into the app and when do they log in? This can help identify busiest times and peak usage times.
 
-
 4. **Identification of technical problems: Type 1**: Are there recurring errors during the registration or login process? Identifying and resolving these technical issues can improve user retention and customer satisfaction.
 
+In order to show how we are going to work this, we made a model to satisfy all the needs we have and some more that will appear on a near future:
+![WhatsApp Image 2024-03-20 at 8 17 28 PM](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/1207f409-d901-41ee-8b00-33252e2431b0)
+
+As we can see we have our logic divided in three groups: Core, Analytics and Notifications. We built this in order to manipulate the different types of notifycations we are going to recieve and send, to make the searches to the firebase and all the data flow between the components we have.  
 
 # Analytics pipeline (AP).
 Describe and deliver a diagram of your design of your analytics stack/pipeline.
