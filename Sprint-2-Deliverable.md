@@ -21,8 +21,9 @@ As well as three features, the orders view feature, login and authentication , a
 
 **Display Coupons from Restaurants:**
 
-5. **Top Redeemed Restaurant (Type 1: App Telemetry):**
-   - "Which restaurant is the top restaurant which the students redeem the most coupons?" This question falls under app telemetry as it involves tracking and analyzing user behavior within the app. It focuses on collecting data about coupon redemption activities to identify patterns and trends, which is essential for optimizing the app's performance and marketing strategies.
+5. **Top Redeemed Restaurant (Type 1: App Telemetry and Type 4. ):**
+   - "Which restaurant is the top restaurant which the students redeem the most coupons?" This question falls under app telemetry as it involves tracking and analyzing user behavior within the app. It focuses on collecting data about coupon redemption activities to identify patterns and trends, which is essential for optimizing the app's performance and marketing strategies. Also is type 4 since this is data that we can sell to companies , regarding their coupons strategy. 
+
 
 6. **Coupon Redemption Data (Type 4: Data):**
    - "In average how much coupons redeem each student in relation to the coupons displayed?" This question delves into the data analysis aspect by examining coupon redemption metrics. It seeks to understand the relationship between the number of coupons displayed and the actual redemption rates, providing insights into the effectiveness of coupon offerings.
