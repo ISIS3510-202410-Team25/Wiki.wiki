@@ -93,6 +93,11 @@ List all the features implemented in this sprint.
 - Developed a feature to view the history of past orders.
 - Retrieved order data from Firebase Firestore and displayed it in a user-friendly format.
 
+### Promotions Displayed :
+
+- Implemented real-time updates for new restaurants promotion changes.
+- Utilized Firebase Firestore's real-time database capabilities to reflect status changes instantly in the app regarding Promotions offers. 
+
 ### Real-time Updates:
 
 - Implemented real-time updates for order status changes.
