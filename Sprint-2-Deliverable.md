@@ -16,3 +16,9 @@ It showcases the interaction between the app and Firebase services, including Fi
 
 # List of implemented features (IF).
 List all the features implemented in this sprint.
+
+### User Authentication:
+
+- Implemented user authentication using Firebase Auth.
+- Users can sign up, log in, and log out of the app securely.
+
