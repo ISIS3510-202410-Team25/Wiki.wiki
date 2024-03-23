@@ -39,12 +39,12 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline.
 
 
 # Architectural design (AD) 
-You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
+The following diagram is the database diagram model. It was built considering every business question from the previous sprint, as well as the ease of implementation, clarity and entity decoupling. The database is hosted in Firebase's Firestore, which is a document oriented JSON database. As per the access to the data, we implemented a singleton pattern, ensuring that entities are created on a point of the application leaving making available to perform sanity checks and assertions over the data to ensure quality.
 
-In order to show how we are going to work this, we made a model to satisfy all the needs we have and some more that will appear on a near future:
 ![WhatsApp Image 2024-03-20 at 8 17 28 PM](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/1207f409-d901-41ee-8b00-33252e2431b0)
 
-As we can see we have our logic divided in three groups: Core, Analytics and Notifications. We built this in order to manipulate the different types of notifycations we are going to recieve and send, to make the searches to the firebase and all the data flow between the components we have. 
+As we can see we have our data logic divided in three groups: Core, Analytics and Notifications. Core composes all the entities that are used to serve the minimum utilities for the app to function. Notifications composes all the types of notifications being sent to and from the users and restaurants, they are separate as in the future, the notifications should be handled in a separate module dedicated to messaging and notifications. Lastly, Analytics entities are data used  We built this in order to manipulate the different types of notifycations we are going to recieve and send, to make the searches to the firebase and all the data flow between the components we have. 
+
 
 ## Patterns and Styles
 
