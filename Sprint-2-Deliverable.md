@@ -43,7 +43,8 @@ We use some patterns for our project:
 
 - Singleton Pattern: It is implemented in the AnalyticsManager class, where a shared instance (shared) is used to perform Firebase Analytics event logging throughout the application.
 
-![patrones drawio](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/65ea95b2-fb1b-451f-8c05-d59be8b0dedb)
+![patrones drawio (1)](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/85d54928-3414-48ff-a6d6-c9e607729cb4)
+
 
 
 ## Depolyment Diagram
