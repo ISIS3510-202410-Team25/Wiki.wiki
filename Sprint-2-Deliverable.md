@@ -17,7 +17,7 @@ As well as three features, the orders view feature, login and authentication , a
 
 
 4. **Orders Rate (Type 3: Features and Type 1: App telemetry ):**
-   - "What is the rate of orders rate in relation to orders bought?" This question directly pertains to the functionality and performance of the Orders View feature. It aims to understand the effectiveness and utilization of the feature itself in facilitating order management and tracking.
+   - "What is the rate of orders added in relation to orders bought?" This question directly pertains to the functionality and performance of the Orders View feature. It aims to understand the effectiveness and utilization of the feature itself , and is type 1 since it gives us a value , in relation of the telemetry of the feature.
 
 **Display Coupons from Restaurants:**
 
