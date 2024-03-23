@@ -15,22 +15,19 @@ As well as three features, the orders view feature, login and authentication , a
 
 **Orders View:**
 
-5. **User Engagement and Satisfaction (Type 2: User Experience):**
-   - "Are users more likely to revisit the app after viewing their order history, and does this lead to increased retention rates?" This question focuses on the user experience aspect by assessing how the feature of viewing order history impacts user engagement and retention. It directly relates to the user's satisfaction and interaction with the app's functionality.
-   - "How many clicks are needed to redeem a coupon?" While this question seems related to coupon redemption, it's also crucial for the user experience of the Orders View feature. It examines the usability and efficiency of the feature, which falls under user experience.
 
-6. **Orders Rate (Type 3: Features and Type 1: App telemetry ):**
+4. **Orders Rate (Type 3: Features and Type 1: App telemetry ):**
    - "What is the rate of orders rate in relation to orders bought?" This question directly pertains to the functionality and performance of the Orders View feature. It aims to understand the effectiveness and utilization of the feature itself in facilitating order management and tracking.
 
 **Display Coupons from Restaurants:**
 
-7. **Top Redeemed Restaurant (Type 1: App Telemetry):**
+5. **Top Redeemed Restaurant (Type 1: App Telemetry):**
    - "Which restaurant is the top restaurant which the students redeem the most coupons?" This question falls under app telemetry as it involves tracking and analyzing user behavior within the app. It focuses on collecting data about coupon redemption activities to identify patterns and trends, which is essential for optimizing the app's performance and marketing strategies.
 
-8. **Coupon Redemption Data (Type 4: Data):**
+6. **Coupon Redemption Data (Type 4: Data):**
    - "In average how much coupons redeem each student in relation to the coupons displayed?" This question delves into the data analysis aspect by examining coupon redemption metrics. It seeks to understand the relationship between the number of coupons displayed and the actual redemption rates, providing insights into the effectiveness of coupon offerings.
 
-9. **Coupon Redemption Process (Type 1: App Telemetry):**
+7. **Coupon Redemption Process (Type 1: App Telemetry):**
    - "How many clicks are needed to redeem a coupon?" This question focuses on app telemetry as it involves tracking user interactions within the app to measure the efficiency and usability of the coupon redemption process. Understanding the number of clicks required provides valuable feedback for optimizing the user journey and enhancing the app's overall usability.
 
 
