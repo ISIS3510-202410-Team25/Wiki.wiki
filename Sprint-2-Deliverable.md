@@ -57,7 +57,6 @@ The following diagram is the database diagram model. It was built considering ev
 
 ![class-diagram](https://github.com/ISIS3510-202410-Team25/Wiki/assets/16673868/06107c09-8d81-456e-8e11-7c4ad64260f0)
 
-
 As we can see we have our data logic divided in three groups: Core, Analytics and Notifications. Core composes all the entities that are used to serve the minimum utilities for the app to function. Notifications composes all the types of notifications being sent to and from the users and restaurants, they are separate as in the future, the notifications should be handled in a separate module dedicated to messaging and notifications. Lastly, Analytics entities are data used solely for reporting and analytic purposes. We also heavily leverage the capabilities of Firebase's analytic utilities to further analyse every aspect of our app.
 
 Aside from that, this flexible model allows for fast querying when properly configured as indexing the data by the most important fields yields fast results. Also its flexibility allows for hot-swaps in the model without compromising the integrity of the model. If more information is required, the model can be extended by adding onto it rather than replacing the core of the model itself. If more analytics are required, entities can be added and still use the lightweight core as leverage.
@@ -129,4 +128,4 @@ List all the features implemented in this sprint.
 - Implemented biometric authentication using Face ID for enhanced security and convenience.
 
 ### Ethic Video
-[Ethic Video #2](https://www.canva.com/design/DAF9dbM6Q_c/cTZzo-VFDHx5lbaDDsQRvw/view?utm_content=DAF9dbM6Q_c&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+[Ethic Video #2](https://www.youtube.com/watch?v=2AJduNkcPsg&feature=youtu.be)
