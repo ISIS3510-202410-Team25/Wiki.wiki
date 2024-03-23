@@ -43,7 +43,7 @@ The following diagram is the database diagram model. It was built considering ev
 
 ![WhatsApp Image 2024-03-20 at 8 17 28 PM](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/1207f409-d901-41ee-8b00-33252e2431b0)
 
-As we can see we have our data logic divided in three groups: Core, Analytics and Notifications. Core composes all the entities that are used to serve the minimum utilities for the app to function. Notifications composes all the types of notifications being sent to and from the users and restaurants, they are separate as in the future, the notifications should be handled in a separate module dedicated to messaging and notifications. Lastly, Analytics entities are data used  We built this in order to manipulate the different types of notifycations we are going to recieve and send, to make the searches to the firebase and all the data flow between the components we have. 
+As we can see we have our data logic divided in three groups: Core, Analytics and Notifications. Core composes all the entities that are used to serve the minimum utilities for the app to function. Notifications composes all the types of notifications being sent to and from the users and restaurants, they are separate as in the future, the notifications should be handled in a separate module dedicated to messaging and notifications. Lastly, Analytics entities are data used solely for reporting and analytic purposes. We also heavily leverage the capabilities of Firebase's analytic utilities to further analyse every aspect of our app.
 
 
 ## Patterns and Styles
