@@ -38,6 +38,9 @@ For our project we have:
 
 - ViewModel: ViewModels, such as OrdersViewModel and LoginViewModel, act as intermediaries between the Model and the View. They manage presentation logic and user interaction. In this case, LoginViewModel handles the login and authentication logic using Firebase Auth, as well as the logic for local storage of credentials. It also provides information about the login status to the View through @Published properties.
 
+<img width="277" alt="Screenshot 2024-03-22 at 10 42 04 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/21d03dea-22ae-4d63-af5e-8f61633189de">
+
+
 We use some patterns for our project:
 
 - Observer Pattern: It is used between the View and the ViewModel through the use of @Published properties. When these properties change, the View is notified and updates its content accordingly.
