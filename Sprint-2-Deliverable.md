@@ -4,12 +4,14 @@ The implemented BQ should be part of the list you made for the Sprint 1 delivera
 
 We implemented an analytics in which we can see how many times the user logs in, and when they enter the application this helps us solve the following Business Questions.
 
-1. **Type 2 authentication success rate**: How many users trying to authenticate are successful? Type 2. This provides information about the user experience during the login process.
+As well as three features, the orders view feature, login and authentication , and promotions feature. 
+
+1. **Authentication success rate: Type 2**: How many users trying to authenticate are successful? Type 2. This provides information about the user experience during the login process.
 
 3. **App Usage Patterns: Type 1**: How often do users log into the app and when do they log in? This can help identify busiest times and peak usage times.
 
 
-4. **Identification of technical problems Type 1**: Are there recurring errors during the registration or login process? Identifying and resolving these technical issues can improve user retention and customer satisfaction.
+4. **Identification of technical problems: Type 1**: Are there recurring errors during the registration or login process? Identifying and resolving these technical issues can improve user retention and customer satisfaction.
 
 
 # Analytics pipeline (AP).
