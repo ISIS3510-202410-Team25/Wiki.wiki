@@ -20,5 +20,23 @@ List all the features implemented in this sprint.
 ### User Authentication:
 
 - Implemented user authentication using Firebase Auth.
-- Users can sign up, log in, and log out of the app securely.
+- Users can sign up and log in.
+
+### Order History:
+
+- Developed a feature to view the history of past orders.
+- Retrieved order data from Firebase Firestore and displayed it in a user-friendly format.
+
+### Real-time Updates:
+
+- Implemented real-time updates for order status changes.
+- Utilized Firebase Firestore's real-time database capabilities to reflect order status changes instantly in the app (Current order vs Historical Order).
+
+### Analytics Integration:
+
+- Integrated Firebase Analytics to track user interactions and app usage.
+- Implemented custom events to monitor user engagement, such as order placements and user sign-ups.
+
+### Biometric Authentication (Face ID) Only for iOS:
+- Implemented biometric authentication using Face ID for enhanced security and convenience.
 
