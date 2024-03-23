@@ -56,7 +56,7 @@ As we can see we have our data logic divided in three groups: Core, Analytics an
 Aside from that, this flexible model allows for fast querying when properly configured as indexing the data by the most important fields yields fast results. Also its flexibility allows for hot-swaps in the model without compromising the integrity of the model. If more information is required, the model can be extended by adding onto it rather than replacing the core of the model itself. If more analytics are required, entities can be added and still use the lightweight core as leverage.
 
 
-## Patterns and Styles
+## Patterns and Techniques
 
 In the MVVM (Model-View-ViewModel) architecture, the Model represents the data and business logic, the View is the user interface, and the ViewModel acts as an intermediary between the Model and the View, managing presentation logic and user interaction.
 
@@ -83,7 +83,7 @@ We use some patterns for our project:
 
 
 
-## Depolyment Diagram
+## Deployment Diagram
 It showcases the interaction between the app and Firebase services, including Firestore, Core, Analytics, Analytics Swift, and Auth. Additionally, it depicts the connection between the app and a Cloud Firestore database via the HTTPS protocol.
 
 ![arquitecturaSwift drawio](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/2c3fc033-756c-47f0-90f7-d0f51720629d)
@@ -94,8 +94,8 @@ List all the features implemented in this sprint.
 
 ### User Authentication:
 
-- Implemented user authentication using Firebase Auth.
-- Users can sign up and log in.
+- Implemented secure login via Firebase Auth, allowing complete trust between the user and the Firebase's servers.
+- Users can sign up and log in with basic account creation.
 
 ### Order History:
 
@@ -116,6 +116,7 @@ List all the features implemented in this sprint.
 
 - Integrated Firebase Analytics to track user interactions and app usage.
 - Implemented custom events to monitor user engagement, such as order placements and user sign-ups.
+- Implemented crash analytics to track application failure points.
 
 ### Biometric Authentication (Face ID) Only for iOS:
 - Implemented biometric authentication using Face ID for enhanced security and convenience.
