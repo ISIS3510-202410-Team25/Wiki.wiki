@@ -40,14 +40,20 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline.
 
 
 # Architectural design (AD) 
-For the architectural design we have implemented as for the style, a client-server style using native mobile applications for the client and Google's Firebase as out main server. As shown below
+For the architectural design we have implemented as for the style, a client-server style using native mobile applications for the client and Google's Firebase as out main server as shown below.
 
+![serverclient](https://github.com/ISIS3510-202410-Team25/Wiki/assets/16673868/3531a376-b7d7-4506-babd-6ba79de06ea5)
+
+More specifically, Firebase allows us to use a serverless model in an almost seamless way with high availability, auto scaling and high cohesion and low coupling. This is achieved by using each server component as a facade where Google allows us to consume on-demand their resources without worrying about specific implementation. Behind the curtains, these facades are calling the modules via REST HTTP requests.
 
 The following diagram is the database diagram model. It was built considering every business question from the previous sprint, as well as the ease of implementation, clarity and entity decoupling. The database is hosted in Firebase's Firestore, which is a document oriented JSON database. As per the access to the data, we implemented a singleton pattern, ensuring that entities are created on a point of the application leaving making available to perform sanity checks and assertions over the data to ensure quality.
 
-![WhatsApp Image 2024-03-20 at 8 17 28 PM](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/1207f409-d901-41ee-8b00-33252e2431b0)
+![class-diagram](https://github.com/ISIS3510-202410-Team25/Wiki/assets/16673868/06107c09-8d81-456e-8e11-7c4ad64260f0)
+
 
 As we can see we have our data logic divided in three groups: Core, Analytics and Notifications. Core composes all the entities that are used to serve the minimum utilities for the app to function. Notifications composes all the types of notifications being sent to and from the users and restaurants, they are separate as in the future, the notifications should be handled in a separate module dedicated to messaging and notifications. Lastly, Analytics entities are data used solely for reporting and analytic purposes. We also heavily leverage the capabilities of Firebase's analytic utilities to further analyse every aspect of our app.
+
+Aside from that, this flexible model allows for fast querying when properly configured as indexing the data by the most important fields yields fast results. Also its flexibility allows for hot-swaps in the model without compromising the integrity of the model. If more information is required, the model can be extended by adding onto it rather than replacing the core of the model itself. If more analytics are required, entities can be added and still use the lightweight core as leverage.
 
 
 ## Patterns and Styles
