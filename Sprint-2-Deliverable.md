@@ -76,7 +76,6 @@ For our project we have:
 
 <img width="277" alt="Screenshot 2024-03-22 at 10 42 04 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/21d03dea-22ae-4d63-af5e-8f61633189de">
 
-
 We use some patterns for our project:
 
 - Observer Pattern: It is used between the View and the ViewModel through the use of @Published properties. When these properties change, the View is notified and updates its content accordingly.
@@ -87,13 +86,10 @@ We use some patterns for our project:
 
 ![patrones drawio (1)](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/85d54928-3414-48ff-a6d6-c9e607729cb4)
 
-
-
 ## Deployment Diagram
 It showcases the interaction between the app and Firebase services, including Firestore, Core, Analytics, Analytics Swift, and Auth. Additionally, it depicts the connection between the app and a Cloud Firestore database via the HTTPS protocol.
 
 ![arquitecturaSwift drawio](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/2c3fc033-756c-47f0-90f7-d0f51720629d)
-
 
 # List of implemented features (IF).
 List all the features implemented in this sprint.
@@ -126,6 +122,9 @@ List all the features implemented in this sprint.
 
 ### Biometric Authentication (Face ID) Only for iOS:
 - Implemented biometric authentication using Face ID for enhanced security and convenience.
+
+### Biometric Authentication (Fingerprint) Only for Android
+- Implemented biometric authentication using Fingerprint for enhanced security and convenience.
 
 ### Ethic Video
 [Ethic Video #2](https://www.youtube.com/watch?v=2AJduNkcPsg&feature=youtu.be)
