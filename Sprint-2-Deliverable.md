@@ -1,17 +1,12 @@
-# Business questions (BQs). List all the business questions that you
-will implement, in this sprint, with their respective type (and rationale if necessary).
-The implemented BQ should be part of the list you made for the Sprint 1
-deliverable.
+# Business questions (BQs).
+List all the business questions that you will implement, in this sprint, with their respective type (and rationale if necessary).
+The implemented BQ should be part of the list you made for the Sprint 1 deliverable.
 
-# Analytics pipeline (AP). Describe and deliver a diagram of your
-design of your analytics stack/pipeline.
+# Analytics pipeline (AP).
+Describe and deliver a diagram of your design of your analytics stack/pipeline.
 
-# Architectural design (AD), You should provide a complete
-architecture design that shows us the Architecture design, architecture, and
-design patterns and tactics that you are going to use. To show these architecture
-design choices use as many diagrams as needed. Remember that all the artifacts
-should have a rationale that helps the reader understand the diagram. A diagram
-without rationale will not be valid.
+# Architectural design (AD) 
+You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid.
 
-# List of implemented features (IF). List all the features implemented
-in this sprint.
+# List of implemented features (IF).
+List all the features implemented in this sprint.
