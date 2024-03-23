@@ -121,3 +121,5 @@ List all the features implemented in this sprint.
 ### Biometric Authentication (Face ID) Only for iOS:
 - Implemented biometric authentication using Face ID for enhanced security and convenience.
 
+### Ethic Video
+[Ethic Video #2](https://www.canva.com/design/DAF9dbM6Q_c/cTZzo-VFDHx5lbaDDsQRvw/view?utm_content=DAF9dbM6Q_c&utm_campaign=designshare&utm_medium=link&utm_source=editor)
