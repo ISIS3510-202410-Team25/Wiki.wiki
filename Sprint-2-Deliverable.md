@@ -39,7 +39,7 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline.
 ![Pipeline](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/8f7d4cf6-6cbc-4fdf-8c63-c2485c36e68a)
 
 - Data layer: Our applications are based on an architecture where all your raw data reside in this layer, it is important to make clear that the data is unstructured. This setup allows us to efficiently manage and process information, providing a solid foundation for our solutions. The data comes from the users and the restaurants.
-- Ingestion & Integration layer: Here's the paragraph: Reading the data from data sources into data processing involves giving the data the format used by the pipeline using REST endpoints and the Firebase REST API.
+- Ingestion & Integration layer: Reading the data from data sources into data processing involves giving the data the format used by the pipeline using REST endpoints and the Firebase REST API.
 - Storage layer:Saves data in a format that is understandable by the system. In this case we are using a no sql database that uses JSON documents that is called firebase.
 - CAP: This is basically the consistency, availability and partition tolerance that the app should implement.
 - Processing layer: this layer implements functionalities such as: Aggregation, mix data sources, pre-calculate data... This could use on real time or batch processing. So this will help us to build the features of our app and update them.
