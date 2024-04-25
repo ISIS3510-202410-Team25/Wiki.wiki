@@ -1,1 +1,1 @@
-ola
+# Eventual Connectivity Strategies 
