@@ -29,4 +29,4 @@ Problem 2:
 * * [MS8](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-2#ms8)
 * * [Sprint 2 Deliverable ](https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-2-Deliverable)
 
-2. [Sprint 3](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint-2)
+2. [Sprint 3](https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-3)
