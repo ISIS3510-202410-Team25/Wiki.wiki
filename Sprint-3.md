@@ -1,33 +1,43 @@
-# Eventual Connectivity Strategies 
+# Eventual Connectivity Strategies
 
+### Implemented Eventual Connectivity Strategy:
 
-### Estrategia de Conectividad Eventual Implementada:
+1. **Initial Connectivity Check:**
+   - When the `promotionsView` appears (`onAppear`), the application checks for internet connectivity using the `isConnectedToNetwork()` function from the `Reachability` class.
+   - If there is connectivity, the application proceeds to load the coupons from Firestore.
+   - If there is no connectivity, an alert is shown to the user indicating the lack of connection.
 
-1. **Verificación de Conectividad al Inicio:**
-   - Cuando la vista `promotionsView` aparece (`onAppear`), la aplicación verifica la conectividad a Internet utilizando la función `isConnectedToNetwork()` de la clase `Reachability`.
-   - Si hay conectividad, la aplicación procede a cargar los cupones desde Firestore.
-   - Si no hay conectividad, se muestra una alerta al usuario indicando la falta de conexión.
+2. **Handling Connectivity during Data Loading:**
+   - Loading coupons from Firestore is only done if connectivity is available.
+   - If the connection is lost during data loading, there is no specific handling in this code to attempt automatic reconnection.
 
-2. **Manejo de Conectividad durante la Carga de Datos:**
-   - La carga de los cupones desde Firestore se realiza solo si hay conectividad disponible.
-   - Si la conexión se pierde durante la carga de datos, no hay un manejo específico en este código para intentar reconectar automáticamente.
+### Managed Eventual Connectivity Scenarios:
 
-### Escenarios de Conectividad Eventual Manejados:
+1. **Initial Connectivity:**
+   - The application checks connectivity at the start to determine if it can load coupons from Firestore.
 
-1. **Conectividad Inicial:**
-   - La aplicación verifica la conectividad al inicio para determinar si puede cargar los cupones desde Firestore.
+2. **Connectivity During Data Loading:**
+   - The application ensures there is connectivity available before attempting to load coupons. If the connection is lost during this operation, data loading stops, and there are no attempts at automatic reconnection.
 
-2. **Conectividad Durante la Carga de Datos:**
-   - La aplicación asegura que haya conectividad disponible antes de intentar cargar los cupones. Si la conexión se pierde durante esta operación, la carga de datos se detiene y no se hace ningún intento de reconexión automática.
+### Possible Improvements:
 
-### Mejoras Posibles:
+1. **Automatic Reconnection Handling:**
+   - We could implement logic to attempt automatic reconnection if the connection is lost during data loading. This could enhance the user experience by allowing the application to continue trying to load data when the connection is restored.
 
-1. **Manejo de Reconexión Automática:**
-   - Podríamos implementar una lógica para intentar reconectar automáticamente si se pierde la conexión durante la carga de datos. Esto podría mejorar la experiencia del usuario al permitir que la aplicación continúe intentando cargar los datos cuando la conexión se restablezca.
+2. **Connection Status Indicators:**
+   - Adding visual indicators to inform the user about the connection status, such as an icon that changes color to indicate connectivity status.
 
-2. **Indicadores de Estado de Conexión:**
-   - Podríamos agregar indicadores visuales para informar al usuario sobre el estado de la conexión, como un ícono que cambia de color para indicar si hay o no conectividad.
+3. **Data Caching Mechanism:**
+   - We implemented a caching mechanism for previously loaded coupons. This would allow the application to display locally cached data when there is no connectivity, providing a smoother user experience.
 
-3. **Almacenamiento en Caché de Datos:**
-   - También implementar un mecanismo de almacenamiento en caché para los cupones previamente cargados. Esto permitiría que la aplicación muestre datos almacenados localmente cuando no haya conectividad, proporcionando una experiencia más fluida al usuario.
+a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
 
+- Show coupons of the restaurants
+- Display a map showing restaurants near the user 
+- Display in the map which restaurants have better score
+
+b. Specify what are your BQs for this sprint.
+c. Specify what is your eventual connectivity strategy(ies).
+d. Specify what is your local storage strategy(ies).
+e. Specify what is your multi-threading strategy(ies).
+f. Specify what is your caching strategy(ies).
