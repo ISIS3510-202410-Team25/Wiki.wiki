@@ -30,6 +30,8 @@
 3. **Data Caching Mechanism:**
    - We implemented a caching mechanism for previously loaded coupons. This would allow the application to display locally cached data when there is no connectivity, providing a smoother user experience.
 
+# TODO
+
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
 
 - Show coupons of the restaurants
