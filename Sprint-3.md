@@ -26,7 +26,18 @@
 - Images are fetched from the database and cached upon request.
 - A placeholder is displayed while the system checks for internet connectivity. If there is no internet connection, the application retrieves the images from the cache. If there is connectivity, it fetches the images from the database.
 
-### Multithreading Strategy
+### Possible Improvements:
+
+1. **Automatic Reconnection Handling:**
+   - We could implement logic to attempt automatic reconnection if the connection is lost during data loading. This could enhance the user experience by allowing the application to continue trying to load data when the connection is restored.
+
+2. **Connection Status Indicators:**
+   - Adding visual indicators to inform the user about the connection status, such as an icon that changes color to indicate connectivity status.
+
+3. **Data Caching Mechanism:**
+   - We implemented a caching mechanism for previously loaded coupons. This would allow the application to display locally cached data when there is no connectivity, providing a smoother user experience.
+
+## Multithreading Strategy
 **Firestore Read and Write Operations:**
 
 - Background threads are used to perform read and write operations in Firestore. This is done to avoid blocking the user interface while waiting for the database response.
@@ -43,16 +54,7 @@
 - During data loading, a progress indicator (ProgressView) is shown to indicate to the user that data is being loaded.
 - This allows the user interface to remain responsive even while network operations are being performed.
 
-### Possible Improvements:
 
-1. **Automatic Reconnection Handling:**
-   - We could implement logic to attempt automatic reconnection if the connection is lost during data loading. This could enhance the user experience by allowing the application to continue trying to load data when the connection is restored.
-
-2. **Connection Status Indicators:**
-   - Adding visual indicators to inform the user about the connection status, such as an icon that changes color to indicate connectivity status.
-
-3. **Data Caching Mechanism:**
-   - We implemented a caching mechanism for previously loaded coupons. This would allow the application to display locally cached data when there is no connectivity, providing a smoother user experience.
 
 # TODO
 
