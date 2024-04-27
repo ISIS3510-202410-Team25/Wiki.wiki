@@ -21,9 +21,10 @@
 
 ### Caching Strategy:
 **Caching Images with Kingfisher:**
-The application utilizes the Kingfisher library to cache images of orders stored in the database.
-Images are fetched from the database and cached upon request.
-A placeholder is displayed while the system checks for internet connectivity. If there is no internet connection, the application retrieves the images from the cache. If there is connectivity, it fetches the images from the database.
+
+- The application utilizes the Kingfisher library to cache images of orders stored in the database.
+- Images are fetched from the database and cached upon request.
+- A placeholder is displayed while the system checks for internet connectivity. If there is no internet connection, the application retrieves the images from the cache. If there is connectivity, it fetches the images from the database.
 
 ### Possible Improvements:
 
