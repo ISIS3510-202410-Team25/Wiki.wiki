@@ -26,6 +26,23 @@
 - Images are fetched from the database and cached upon request.
 - A placeholder is displayed while the system checks for internet connectivity. If there is no internet connection, the application retrieves the images from the cache. If there is connectivity, it fetches the images from the database.
 
+### Multithreading Strategy
+**Firestore Read and Write Operations:**
+
+- Background threads are used to perform read and write operations in Firestore. This is done to avoid blocking the user interface while waiting for the database response.
+- In the fetchData method, the Firestore query is executed on a background thread using DispatchQueue.global(qos: .background).async.
+- In the deleteOrder method, deleting a document from Firestore is also done on a background thread.
+
+**User Interface Update:**
+
+- After background operations are completed, DispatchQueue.main.async is used to update the user interface with the obtained results.
+- For example, after retrieving documents from Firestore in fetchData, self.documents is updated on the main thread so that the user interface reflects the changes.
+
+**Preventing UI Blocking:**
+
+- During data loading, a progress indicator (ProgressView) is shown to indicate to the user that data is being loaded.
+- This allows the user interface to remain responsive even while network operations are being performed.
+
 ### Possible Improvements:
 
 1. **Automatic Reconnection Handling:**
@@ -44,6 +61,9 @@ a. List all the features that you will deliver in this sprint (including those t
 - Show coupons of the restaurants
 - Display a map showing restaurants near the user 
 - Display in the map which restaurants have better score
+- Display of Current Orders.
+- Display of Historical Orders.
+- 
 
 b. Specify what are your BQs for this sprint.
 c. Specify what is your eventual connectivity strategy(ies).
