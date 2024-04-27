@@ -87,4 +87,4 @@ Last consulted restaurants will be cached, allowing the user to fetch the restau
 
 
 ## Ethic Video
-Link: [Video](https://www.canva.com/design/DAF9dbM6Q_c/W_lpfXBXpENvaJuUsPNh-g/edit)
+Link: [Video][(https://youtu.be/zcV0fRyqC6w)]
