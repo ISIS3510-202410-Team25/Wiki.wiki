@@ -56,7 +56,6 @@
 
 
 
-# TODO
 
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
 
@@ -65,13 +64,27 @@ a. List all the features that you will deliver in this sprint (including those t
 - Display in the map which restaurants have better score
 - Display of Current Orders.
 - Display of Historical Orders.
-- 
 
 b. Specify what are your BQs for this sprint.
+- Amount of clicks until order creation
+- Amount of current and historical orders
+
 c. Specify what is your eventual connectivity strategy(ies).
+
+In the case the user lacks internet connection, the last restaurants consulted will be shown as they will be stored locally. Alongside this, a message will be displayed announcing to the user about the status of the application.
+
 d. Specify what is your local storage strategy(ies).
+
+Restaurant and product images will be stored locally to reduce the overall overhead of consulting them from Firestore every single time.
+
 e. Specify what is your multi-threading strategy(ies).
+
+As for the multithreading strategy, every single call to Firebase's Firestore is done on separate threads, thus allowing the application to fetch data asynchronously. This is done via Kotlin's suspend/await API and delegating the coroutines to separate threads.
+
 f. Specify what is your caching strategy(ies).
 
-## Etic Video
-Link:
+Last consulted restaurants will be cached, allowing the user to fetch the restaurant information much quicker and, in the case of a disconnection from the internet, allow for eventual connectivity.
+
+
+## Ethic Video
+Link: [Video](https://www.canva.com/design/DAF9dbM6Q_c/W_lpfXBXpENvaJuUsPNh-g/edit)
