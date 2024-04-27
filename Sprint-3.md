@@ -19,6 +19,12 @@
 2. **Connectivity During Data Loading:**
    - The application ensures there is connectivity available before attempting to load coupons. If the connection is lost during this operation, data loading stops, and there are no attempts at automatic reconnection.
 
+### Caching Strategy:
+**Caching Images with Kingfisher:**
+The application utilizes the Kingfisher library to cache images of orders stored in the database.
+Images are fetched from the database and cached upon request.
+A placeholder is displayed while the system checks for internet connectivity. If there is no internet connection, the application retrieves the images from the cache. If there is connectivity, it fetches the images from the database.
+
 ### Possible Improvements:
 
 1. **Automatic Reconnection Handling:**
