@@ -21,6 +21,10 @@ Our application underwent multiple restructuring phases to incorporate best prac
 Before:
 https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/7d941b00-3fa1-40cc-95fa-11e714a178ff
 
+After:
+https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/40bbef60-087c-41b5-881f-236016c857ed
+
+
 Initially, our app navigation strategy involved stacking screens on top of each other, which led to memory leaks and consequent app crashes. To address this issue, we transitioned to a more efficient stack-based navigation model. Now, each new screen navigated to is placed atop the home screen, and when the user returns, the previous screen is popped from the stack. This new approach significantly improved app stability and performance.
 
 Before:
