@@ -16,10 +16,28 @@ We could analyze there are no leaks. In the gpu rendering we could observer sobr
 
 ## Android
 
-Our application has been re-estructured multiple times in order to implement the best practices to improve the performance of every action. We have created 4 different repositories, so you can see the evolution of our progress. The most significant chances in to optimice the app were the change of the navigation of the app, the change of the structure of every entity and screen and the connectivity and communication with firebase. We have a video to illustrate the performance of the app some months ago:
+Our application underwent multiple restructuring phases to incorporate best practices aimed at enhancing performance across all functionalities. We segmented our development process into four distinct repositories, allowing for a transparent view of our progress over time. The most significant improvements were made in the realm of navigation, entity and screen structure, and Firebase connectivity and communication.
 
+Initially, our app navigation strategy involved stacking screens on top of each other, which led to memory leaks and consequent app crashes. To address this issue, we transitioned to a more efficient stack-based navigation model. Now, each new screen navigated to is placed atop the home screen, and when the user returns, the previous screen is popped from the stack. This new approach significantly improved app stability and performance.
 
+Before:
 https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/7d941b00-3fa1-40cc-95fa-11e714a178ff
+
+After:
+
+
+In terms of entity management, we overhauled our previous structure to implement a use-case-based approach for each entity, facilitating more streamlined and efficient data handling throughout the app.
+
+Before:
+
+After:
+
+Furthermore, we introduced a dedicated repository to manage data received from Firebase. By optimizing data retrieval and manipulation operations within our CRUD operations, we significantly enhanced query performance, resulting in a faster and more responsive user experience.
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ce6472a5-6097-405e-bfc5-6b8631c123f0)
+Before:
+ 
+After:
 
 
 # Video Etica
