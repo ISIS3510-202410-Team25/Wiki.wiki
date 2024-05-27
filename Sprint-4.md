@@ -24,7 +24,7 @@
 
 - User Interface Optimization: Continued optimization of the user interface ensures a seamless and intuitive experience, including improvements to navigation and information presentation on the restaurant map.
 - Implementation of Review Sharing Feature: While the review sharing feature is already implemented, additional enhancements can be made to further encourage user participation and community-building within the app.
-- With these features in place and ongoing improvements, the app provides a valuable solution for the university community, addressing their needs for convenient dining options while fostering engagement and community interaction.
+
 
 # Micro-optimization
 
