@@ -28,7 +28,6 @@
 # Swift
 # Micro-optimization
 
-## SWIFT 
 
 ### Current Performance
 
@@ -97,6 +96,7 @@ Feature: Shopping Cart View
 
 
 # Android
+# Micro-optimization
 
 Our application underwent multiple restructuring phases to incorporate best practices aimed at enhancing performance across all functionalities. We segmented our development process into four distinct repositories, allowing for a transparent view of our progress over time. The most significant improvements were made in the realm of navigation, entity and screen structure, and Firebase connectivity and communication.
 
