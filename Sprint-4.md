@@ -40,6 +40,17 @@ And here's how we can improve it using DispatchQueue:
 
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/0405b1cf-abff-4115-accb-eddd9788f435)
 
+Another micro-optimization that could be done in the code is to avoid unnecessary repetition of document filtering to count active and inactive orders. Currently, we're filtering viewModel.documents twice within the DispatchQueue closure blocks. Instead, we could perform the filtering once and then use the results to update both counters. This would reduce code duplication and improve program efficiency.
+
+Here's the current code where filtering is repeated:
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/ddb85534-d7cb-4fe5-9788-f2f8d47923cc)
+
+And here's how we can optimize it by removing the filtering duplication:
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/262f9670-c541-403f-a040-24f8f80c38a3)
+
+
 
 
 ## Android
