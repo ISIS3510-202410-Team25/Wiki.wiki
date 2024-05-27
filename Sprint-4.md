@@ -25,7 +25,7 @@
 - User Interface Optimization: Continued optimization of the user interface ensures a seamless and intuitive experience, including improvements to navigation and information presentation on the restaurant map.
 - Implementation of Review Sharing Feature: While the review sharing feature is already implemented, additional enhancements can be made to further encourage user participation and community-building within the app.
 
-
+# Swift
 # Micro-optimization
 
 ## SWIFT 
@@ -96,7 +96,7 @@ Feature: Order Placement from Home
 Feature: Shopping Cart View
 
 
-## Android
+# Android
 
 Our application underwent multiple restructuring phases to incorporate best practices aimed at enhancing performance across all functionalities. We segmented our development process into four distinct repositories, allowing for a transparent view of our progress over time. The most significant improvements were made in the realm of navigation, entity and screen structure, and Firebase connectivity and communication.
 
