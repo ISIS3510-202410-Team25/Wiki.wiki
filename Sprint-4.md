@@ -29,6 +29,7 @@ After:
 In terms of entity management, we overhauled our previous structure to implement a use-case-based approach for each entity, facilitating more streamlined and efficient data handling throughout the app.
 
 Before:
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ae7a455e-4ba3-4a38-b163-2b7383763f7b)
 
 After:
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ce6472a5-6097-405e-bfc5-6b8631c123f0)
