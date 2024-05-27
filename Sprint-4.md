@@ -1,5 +1,31 @@
 # Value proposition
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69703123/ac041177-21a8-4610-8f8e-62f06f5f3e42)
+
+## Justified Value Proposition:
+
+### Implemented Features:
+
+- Restaurant Map: Users can visualize the location of restaurants on a map, providing them with an overview of the available options around the university campus.
+- Visual Restaurant Rating: Through a smart feature, restaurants are highlighted on the map with different colors based on their rating, allowing users to quickly identify top-rated options.
+- Share Reviews: Users have the ability to share their experiences and reviews of restaurants with friends through the app, fostering engagement and community within the platform.
+
+### Addressed Business Questions:
+
+- Customer Needs: The app addresses the need to discover new dining locations by providing users with a visual view of nearby restaurants on a map, along with the ability to quickly identify top-rated options.
+- Competitive Advantage: The visual restaurant rating feature on the map provides a competitive edge by enabling users to make informed decisions about where to eat based on other users' ratings, potentially influencing the overall user experience.
+- Market Demand: Continued monitoring of user interactions and market trends suggests a high demand among university students and staff for a convenient and efficient dining experience, especially when quick access to information about the quality of nearby restaurants is available.
+
+### Collected Data:
+
+- User Engagement: Ongoing analysis of user interactions with the app informs future updates and user engagement strategies, ensuring the app continues to meet user needs and preferences effectively.
+- Market Trends: Continuous monitoring of dining preferences and ordering trends allows for timely adjustments to offerings and promotions, ensuring they align with user demand.
+
+### Pending Enhancements:
+
+- User Interface Optimization: Continued optimization of the user interface ensures a seamless and intuitive experience, including improvements to navigation and information presentation on the restaurant map.
+- Implementation of Review Sharing Feature: While the review sharing feature is already implemented, additional enhancements can be made to further encourage user participation and community-building within the app.
+- With these features in place and ongoing improvements, the app provides a valuable solution for the university community, addressing their needs for convenient dining options while fostering engagement and community interaction.
+
 # Micro-optimization
 
 ## SWIFT 
