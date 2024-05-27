@@ -4,7 +4,7 @@
 
 ## SWIFT 
 
-### Desempeño Actual
+### Current Performance
 
 INSTRUMENTS
 <img width="870" alt="Screenshot 2024-05-26 at 9 51 25 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/ae2581d5-872e-482a-b473-e6db09a00444">
@@ -13,11 +13,29 @@ We could analyze there are no leaks.
 
 
 <img width="906" alt="Screenshot 2024-05-26 at 9 51 55 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/075880a8-236e-48df-9c6b-e3fde201acdc">
+
 In the gpu rendering we could observer sobre red areas that indicates the are  views which are redenreded several times
 
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/b9dac73f-c37a-4eb7-88ce-4fc40c96841b)
 
+New Version
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/e36676eb-24e8-462a-be66-bdb00e17038c)
+
+
 We can simplify state management and prevent unnecessary recreation of the view by moving states that don't change frequently out of the main view. Additionally, let's use @ObservedObject instead of @StateObject for the viewModel if it's injected from a parent view and doesn't need to be recreated when the view changes.
+
+In the body of the view, we're handling data loading and updating the counters for active and inactive orders. However, these tasks can be resource-intensive and might block the main thread, affecting the UI responsiveness.
+
+Currently, we're updating the counters directly on the main thread after loading the data. Instead of doing it this way, we can use DispatchQueue to move the counter updating logic off the main thread, reducing the workload in the view body and keeping the UI responsive.
+
+Here's the part of the current code where we're updating the counters:
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/6b327d43-605a-42ab-b3b8-f280de2574db)
+
+And here's how we can improve it using DispatchQueue:
+
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/0405b1cf-abff-4115-accb-eddd9788f435)
 
 
 
