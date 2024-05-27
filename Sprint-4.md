@@ -32,6 +32,7 @@ After:
 In terms of entity management, we overhauled our previous structure to implement a use-case-based approach for each entity, facilitating more streamlined and efficient data handling throughout the app.
 
 Before:
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/766851ec-5117-4f46-99f3-6754cd6bf5a9)
 
 After:
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/0c8e1880-6689-443b-b582-3157e71bd668)
@@ -39,7 +40,8 @@ After:
 Furthermore, we introduced a dedicated repository to manage data received from Firebase. By optimizing data retrieval and manipulation operations within our CRUD operations, we significantly enhanced query performance, resulting in a faster and more responsive user experience.
 
 Before:
- 
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ae8e7b8d-cc97-4568-9e9a-a349ca0eb5f2)
+
 After:
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/c1e77142-81ef-464f-a674-0249f6229810)
 
