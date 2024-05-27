@@ -31,10 +31,10 @@ In terms of entity management, we overhauled our previous structure to implement
 Before:
 
 After:
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ce6472a5-6097-405e-bfc5-6b8631c123f0)
 
 Furthermore, we introduced a dedicated repository to manage data received from Firebase. By optimizing data retrieval and manipulation operations within our CRUD operations, we significantly enhanced query performance, resulting in a faster and more responsive user experience.
 
-![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/ce6472a5-6097-405e-bfc5-6b8631c123f0)
 Before:
  
 After:
