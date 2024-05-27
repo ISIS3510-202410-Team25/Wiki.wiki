@@ -16,6 +16,7 @@ Problem 2:
 
 0. Contract
 1. [Sprint 1](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1)
+
 * * [MS1](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms1)
 * * [MS2](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms2)
 * * [MS3](https://github.com/ISIS3510-202410-Team24/Wiki/wiki/Sprint1#ms3)
@@ -30,3 +31,4 @@ Problem 2:
 * * [Sprint 2 Deliverable ](https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-2-Deliverable)
 
 2. [Sprint 3](https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-3)
+3. [Sprint 4] (https://github.com/ISIS3510-202410-Team25/Wiki/wiki/Sprint-4)
