@@ -14,7 +14,7 @@ INSTRUMENTS
 
 ## Android
 
-Our application has been 
+Our application has been re-estructured multiple times in order to implement the best practices to improve the performance of every action. We have created 4 different repositories, so you can see the evolution of our progress. The most significant chances in to optimice the app were the change of the navigation of the app, the change of the structure of every entity and screen and the connectivity and communication with firebase. We have a video to illustrate the performance of the app some months ago:
  
 # Video Etica
 video: https://youtu.be/Keoadqe0N8Q
