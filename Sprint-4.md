@@ -12,6 +12,8 @@ INSTRUMENTS
 
 <img width="906" alt="Screenshot 2024-05-26 at 9 51 55 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/075880a8-236e-48df-9c6b-e3fde201acdc">
 
+We could analyze there are no leaks. In the gpu rendering we could observer sobre red areas that indicates the are  views which are redenreded several times
+
 ## Android
 
 Our application has been re-estructured multiple times in order to implement the best practices to improve the performance of every action. We have created 4 different repositories, so you can see the evolution of our progress. The most significant chances in to optimice the app were the change of the navigation of the app, the change of the structure of every entity and screen and the connectivity and communication with firebase. We have a video to illustrate the performance of the app some months ago:
