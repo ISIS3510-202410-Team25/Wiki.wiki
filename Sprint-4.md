@@ -79,7 +79,21 @@ And here's how we can optimize it by removing the filtering duplication:
 
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/262f9670-c541-403f-a040-24f8f80c38a3)
 
+## New Features and BQs
 
+### Business Questions:
+
+- How can we improve the user interface to enhance user engagement and facilitate easy access to key sections of the app, such as restaurant discovery, ordering, and account management?
+
+Feature: Home Screen Redesign
+
+- How can we streamline the ordering process to allow users to place orders quickly and efficiently without the need to navigate through multiple screens, thereby improving user convenience and satisfaction?
+
+Feature: Order Placement from Home
+
+- How can we empower users with greater control over their orders and minimize errors during the ordering process by introducing a feature that allows them to review and manage their orders before finalizing them?
+
+Feature: Shopping Cart View
 
 
 ## Android
@@ -117,21 +131,7 @@ Before:
 After:
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/69644320/c1e77142-81ef-464f-a674-0249f6229810)
 
-## New Features and BQs
 
-### Business Questions:
-
-- How can we improve the user interface to enhance user engagement and facilitate easy access to key sections of the app, such as restaurant discovery, ordering, and account management?
-
-Feature: Home Screen Redesign
-
-- How can we streamline the ordering process to allow users to place orders quickly and efficiently without the need to navigate through multiple screens, thereby improving user convenience and satisfaction?
-
-Feature: Order Placement from Home
-
-- How can we empower users with greater control over their orders and minimize errors during the ordering process by introducing a feature that allows them to review and manage their orders before finalizing them?
-
-Feature: Shopping Cart View
 
 # Video Etica
 video: https://youtu.be/Keoadqe0N8Q
