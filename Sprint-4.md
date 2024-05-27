@@ -7,6 +7,9 @@
 ### Current Performance
 
 INSTRUMENTS
+
+For application analysis, we ran Xcode's profiling tool called Instruments, through which we could analyze various metrics in detail. Specifically, we focused on RAM usage and graphical performance. By leveraging Instruments, we gained insights into how the application utilized memory and how efficiently it rendered graphics, allowing us to identify areas for optimization and enhance overall performance.
+
 <img width="870" alt="Screenshot 2024-05-26 at 9 51 25 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/ae2581d5-872e-482a-b473-e6db09a00444">
 
 We could analyze there are no leaks. 
