@@ -16,6 +16,10 @@ We could analyze there are no leaks.
 
 In the gpu rendering we could observer sobre red areas that indicates the are  views which are redenreded several times
 
+- Improvements
+
+We can simplify state management and prevent unnecessary recreation of the view by moving states that don't change frequently out of the main view. Additionally, let's use @ObservedObject instead of @StateObject for the viewModel if it's injected from a parent view and doesn't need to be recreated when the view changes.
+
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/b9dac73f-c37a-4eb7-88ce-4fc40c96841b)
 
 New Version
@@ -23,7 +27,6 @@ New Version
 ![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/e36676eb-24e8-462a-be66-bdb00e17038c)
 
 
-We can simplify state management and prevent unnecessary recreation of the view by moving states that don't change frequently out of the main view. Additionally, let's use @ObservedObject instead of @StateObject for the viewModel if it's injected from a parent view and doesn't need to be recreated when the view changes.
 
 In the body of the view, we're handling data loading and updating the counters for active and inactive orders. However, these tasks can be resource-intensive and might block the main thread, affecting the UI responsiveness.
 
