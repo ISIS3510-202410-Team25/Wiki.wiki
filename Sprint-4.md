@@ -9,10 +9,17 @@
 INSTRUMENTS
 <img width="870" alt="Screenshot 2024-05-26 at 9 51 25 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/ae2581d5-872e-482a-b473-e6db09a00444">
 
+We could analyze there are no leaks. 
+
 
 <img width="906" alt="Screenshot 2024-05-26 at 9 51 55 PM" src="https://github.com/ISIS3510-202410-Team25/Wiki/assets/78167781/075880a8-236e-48df-9c6b-e3fde201acdc">
+In the gpu rendering we could observer sobre red areas that indicates the are  views which are redenreded several times
 
-We could analyze there are no leaks. In the gpu rendering we could observer sobre red areas that indicates the are  views which are redenreded several times
+![image](https://github.com/ISIS3510-202410-Team25/Wiki/assets/61173188/b9dac73f-c37a-4eb7-88ce-4fc40c96841b)
+
+We can simplify state management and prevent unnecessary recreation of the view by moving states that don't change frequently out of the main view. Additionally, let's use @ObservedObject instead of @StateObject for the viewModel if it's injected from a parent view and doesn't need to be recreated when the view changes.
+
+
 
 ## Android
 
